@@ -296,7 +296,7 @@ print(len(events), "events,", sum(bool(e["people"]) for e in events), "with peop
 # One HTML file per page, all from shell.html. app.js reads data-page and data-id and fills it in.
 SITE = "Sidegate"
 SITE_URL = ""   # the public address, like https://sidegate.vercel.app, once there is one. Link previews need it.
-REPO_URL = ""   # the public GitHub address, once the repo is public. Turns on "Send a correction" in the footer.
+REPO_URL = "https://github.com/Parik022/sidegate"   # the public GitHub address, once the repo is public. Turns on "Send a correction" in the footer.
 INTRO = "Hackathons, contests and programs by big companies that students can enter off campus, month by month, with stories from people who got in."
 SEARCH = ('<meta name="claude:search" content="Sidegate, a light, white and orange website of big-company hackathons, coding contests and student programs '
           'that engineering students in India can enter off campus, with what each can lead to. The events page lists them by month. Every event, story and list '
