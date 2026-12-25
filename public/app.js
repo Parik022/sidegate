@@ -337,6 +337,13 @@ function drawRemind() {
 
 /* On claude.ai the site is only files. There the account pages can be looked at but not used. */
 const preview = /claude|frame\.localhost$/.test(location.hostname);
+
+/* Visits are counted by Vercel Web Analytics: no cookies, and nothing that names a person. */
+if (!preview && location.protocol === "https:") {
+  const counter = document.createElement("script");
+  counter.defer = true; counter.src = "/_vercel/insights/script.js";
+  document.head.append(counter);
+}
 let server = null, me = null;   // server is null until it has answered
 const call = (path, method = "GET", body) => fetch(`api/${path}`, {method, headers: body ? {"content-type": "application/json"} : {}, body: body && JSON.stringify(body)});
 const signedIn = () => read("localStorage", "signed-in", false);

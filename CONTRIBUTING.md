@@ -49,4 +49,6 @@ Import the repo in Vercel. The site works straight away, and signing in stays hi
 | `MAIL_FROM` | The sender people see, like `Sidegate <reminders@example.com>` |
 | `CRON_SECRET` | Any random text of 16 characters or more. It keeps strangers from starting the daily run |
 
+To count visitors, press Enable on the project's Analytics page in Vercel. It uses no cookies.
+
 If the address changes, set `SITE_URL` near the end of `data/make_data.py` so shared links show their picture, and build again.
