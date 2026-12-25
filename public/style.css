@@ -46,7 +46,10 @@ em{font-style:normal;color:var(--orange)}
 .bar nav a{display:grid;place-items:center;min-height:2.75rem;color:var(--soft);font-weight:500;font-size:.95rem;text-decoration:none;box-shadow:inset 0 0 0 transparent}
 .bar nav a:hover{color:var(--ink)}
 .bar nav a[aria-current]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--orange)}
-.bar .btn{justify-self:end}
+.mine{display:flex;align-items:center;gap:1.25rem;justify-self:end}
+.mine>a:not(.btn){display:grid;place-items:center;min-height:2.75rem;color:var(--soft);font-weight:500;font-size:.95rem;text-decoration:none;white-space:nowrap}
+.mine>a:not(.btn):hover{color:var(--ink)}
+.mine>a[aria-current]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--orange)}
 
 /* Front page: a sheet of calendar days, fading in from two corners */
 .hero{position:relative;isolation:isolate;overflow:clip;border-bottom:1px solid var(--line)}
@@ -253,15 +256,24 @@ select:hover,input[type=search]:hover,input[type=email]:hover{border-color:var(-
 .date span{display:block;color:var(--soft);font-size:.95rem;line-height:1.5;margin-top:.2rem}
 /* The highlight sticks out a little past its text. */
 .date .sure{background:#ffd9c9;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.14em .4em;margin-inline:-.4em;border-radius:3px}
-.remind{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:1.25rem 3rem;align-items:end;margin-block:2rem 0;padding:1.75rem;background:var(--wash);border-radius:8px}
+.remind{display:flex;flex-wrap:wrap;gap:1.25rem 3rem;align-items:center;justify-content:space-between;margin-top:2rem;padding:1.5rem 1.75rem;background:var(--wash);border-radius:8px}
 .remind h2{font-weight:700;font-size:1.35rem;line-height:1.25;letter-spacing:-.02em;margin-bottom:.4rem}
-.ask{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem .75rem;align-items:end}
-.ask label{font-weight:600;font-size:.95rem}
-.ask .btn{min-height:3rem}
-.ask .btn:disabled{opacity:.6;cursor:default}
-#r-said{grid-column:1/-1;font-weight:600;color:var(--deep)}
-#r-said:empty{display:none}
-@media (max-width:480px){.ask{grid-template-columns:1fr}}
+.remind p{max-width:40rem}
+#login-form label{display:block;margin-top:1.75rem;font-weight:600}
+#login-form .btn{width:100%;margin-top:1rem}
+#login-form,#link-sent{max-width:27rem}
+#link-sent:focus,#bye:focus{outline:0}
+#link-sent .lead+.lead{margin-top:1rem}
+.btn:disabled{opacity:.55;cursor:default}
+.said{min-height:1.6rem;margin-top:.75rem;font-weight:600;color:var(--deep)}
+.linkish{min-height:2.75rem;padding:0;border:0;background:none;color:var(--deep);font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.switch{display:flex;align-items:start;gap:1rem;margin-top:2rem;font-weight:600;cursor:pointer}
+.switch small{display:block;font-weight:400;font-size:1rem;color:var(--soft)}
+.switch input{appearance:none;flex:none;width:3.25rem;height:1.9rem;margin:.1rem 0 0;border:1px solid var(--edge);border-radius:1rem;background:var(--tint);cursor:pointer;transition:background-color .18s}
+.switch input::before{content:"";display:block;width:1.4rem;height:1.4rem;margin:.18rem;border-radius:50%;background:var(--soft);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.switch input:checked{background:var(--button);border-color:var(--button)}
+.switch input:checked::before{background:#fff;transform:translateX(1.35rem)}
+.sure-delete{margin-top:1.5rem;padding:1.5rem;background:var(--wash);border-radius:8px;max-width:34rem}
 .empty{padding-block:3.5rem 4.5rem;font-size:1.15rem;color:var(--soft)}
 
 /* One event */

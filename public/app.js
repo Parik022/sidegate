@@ -6,7 +6,8 @@
      flipkart-grid-stories.html      its stories
      flipkart-grid-resources.html    its resources
      story-prathamesh-parit.html     one story
-     stories.html, resources.html    everything in one place            */
+     stories.html, resources.html    everything in one place
+     login.html, account.html        signing in, and what is kept        */
 {
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const $ = id => document.getElementById(id);
@@ -81,17 +82,18 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)");
 function pulse(el, ring) {
   if (!calm.matches) el.animate([{transform: "scale(1)", boxShadow: "0 0 0 0 rgb(255 90 31/.55)"}, {transform: "scale(1.07)", offset: .35}, {transform: "scale(1)", boxShadow: `0 0 0 ${ring}px rgb(255 90 31/0)`}], {duration: 420, easing: "ease-out"});
 }
+function markSave(b) {
+  const on = saved.includes(b.dataset.save), word = on ? "Saved" : "Save";
+  b.querySelector(".word").textContent = word; b.setAttribute("aria-pressed", on);
+  b.setAttribute("aria-label", `${word} ${EVENTS.find(e => e.id === b.dataset.save).name}`);
+}
 function toggleSave(id) {
   const on = !saved.includes(id);
   saved = on ? [...saved, id] : saved.filter(x => x !== id);
   write("localStorage", "saved-events", saved);
-  countSaved();
+  countSaved(); if (me) queueSync();
   if ($("list") && filters.saved) return drawList();
-  document.querySelectorAll(`[data-save="${id}"]`).forEach(b => {
-    b.querySelector(".word").textContent = on ? "Saved" : "Save"; b.setAttribute("aria-pressed", on);
-    b.setAttribute("aria-label", `${on ? "Saved" : "Save"} ${EVENTS.find(e => e.id === id).name}`);
-    if (on) pulse(b, 14);
-  });
+  document.querySelectorAll(`[data-save="${id}"]`).forEach(b => { markSave(b); if (on) pulse(b, 14); });
   if (on) pulse($("nav-saved"), 10);
 }
 const countSaved = () => { $("nav-saved").textContent = saved.length ? `Saved (${saved.length})` : "Saved"; };
@@ -321,27 +323,107 @@ function drawList() {
   markMonth();
 }
 
-/* Reminders by email, shown above the saved events. Only when the site's own server says they are switched on. */
-let reminders = false, asked = "";
+/* Above the saved events: how to get reminders, or where they go. */
 function drawRemind() {
-  const box = $("remind"), n = saved.length;
-  box.hidden = !(reminders && filters.saved && n);
-  if (box.hidden || box.contains(document.activeElement)) return;
-  box.innerHTML = asked ? `<div class="remind"><h2>Check your inbox</h2><p>We sent a link to <b>${esc(asked)}</b>. Reminders start once you press it. If it isn't there, look in spam.</p></div>`
-    : `<form class="remind"><div><h2>Get an email before they close</h2><p>One when an event opens, gets a date or is about to close. We use your address for nothing else, and every email has a link to stop.</p></div>
-      <div class="ask"><label for="r-email">Your email<input id="r-email" type="email" autocomplete="email" required maxlength="254" aria-describedby="r-said"></label>
-      <button class="btn">Remind me about ${n === 1 ? "this event" : `these ${n}`}</button><p id="r-said" role="alert"></p></div></form>`;
+  const box = $("remind"); if (!box) return;
+  box.hidden = !(server && filters.saved && saved.length);
+  if (box.hidden) return;
+  box.innerHTML = me ? `<div class="remind"><p>${me.reminders ? `Reminders go to <b>${esc(me.email)}</b> when an event opens, gets a date or is about to close.` : "Your reminders are off."}</p><a class="btn line" href="account.html">${me.reminders ? "Change this" : "Turn them on"}</a></div>`
+    : `<div class="remind"><div><h2>Get an email before they close</h2><p>Sign in and we'll write to you when an event you saved opens, gets a date or is about to close.</p></div><a class="btn" href="login.html">Sign in for reminders</a></div>`;
 }
-async function askForReminders(form) {
-  const button = form.querySelector("button"), email = $("r-email").value.trim();
-  button.disabled = true; $("r-said").textContent = "";
-  let error = "";
+
+/* ---------- accounts ---------- */
+
+/* On claude.ai the site is only files. There the account pages can be looked at but not used. */
+const preview = /claude|frame\.localhost$/.test(location.hostname);
+let server = null, me = null;   // server is null until it has answered
+const call = (path, method = "GET", body) => fetch(`api/${path}`, {method, headers: body ? {"content-type": "application/json"} : {}, body: body && JSON.stringify(body)});
+const signedIn = () => read("localStorage", "signed-in", false);
+function forget() { me = null; saved = []; for (const key of ["signed-in", "saved-events", "unsent"]) localStorage.removeItem(key); }
+
+/* The account's list wins, except for changes made here that haven't reached it yet. */
+async function syncSaved() {
+  if (!me) return;
+  write("localStorage", "unsent", true);
   try {
-    const res = await fetch("api/subscribe", {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({email, events: saved})});
-    if (!res.ok) error = (await res.json()).error;
-  } catch { error = "That didn't go through. Check your connection and try again."; }
-  if (error) { $("r-said").textContent = error; button.disabled = false; return; }
-  asked = email; button.blur(); document.activeElement?.blur(); drawRemind(); pulse($("remind").firstChild, 14);
+    const res = await call("me", "PUT", {events: saved});
+    if (res.ok) localStorage.removeItem("unsent"); else if (res.status === 401) { me = null; localStorage.removeItem("signed-in"); drawAccountLink(); }
+  } catch {}
+}
+let syncing = Promise.resolve();
+const queueSync = () => { syncing = syncing.then(syncSaved); };
+
+function drawAccountLink() {
+  const a = $("nav-account");
+  a.hidden = !server && !preview;
+  a.textContent = me ? "Account" : "Sign in"; a.href = me ? "account.html" : "login.html";
+  if (PAGE === "login" || PAGE === "account") a.setAttribute("aria-current", "page");
+}
+async function startAccounts() {
+  if (PAGE === "login" && !preview) drawLogin();
+  if (!preview) try {
+    server = !!(await (await call("login")).json()).ready;
+    /* Only ask who this is when someone has signed in here, or has just come from a sign-in link. */
+    if (server && (signedIn() || PAGE === "account")) {
+      const res = await call("me");
+      if (res.ok) {
+        me = await res.json(); write("localStorage", "signed-in", true);
+        if (read("localStorage", "unsent", false)) queueSync(); else { saved = me.events; write("localStorage", "saved-events", saved); }
+      } else if (res.status === 401) localStorage.removeItem("signed-in");
+    }
+  } catch { server ??= false; }
+  drawAccountLink(); countSaved();
+  document.querySelectorAll("[data-save]").forEach(markSave);
+  if (PAGE === "events") { if (me && filters.saved) drawList(); else drawRemind(); }
+  if (PAGE === "login" && (me || !server) && !sentTo) drawLogin();
+  if (PAGE === "account") drawAccount();
+}
+
+const loginPage = () => `${head([], "Sign in")}<main><section class="part first"><div class="wrap split" id="login"></div></section></main>`;
+let sentTo = "";
+function drawLogin() {
+  const n = saved.length;
+  $("login").innerHTML = `${sentTo ? `<div id="link-sent" tabindex="-1"><h2>Check your inbox</h2><p class="lead">We sent a link to <b>${esc(sentTo)}</b>. Open it to finish signing in. It works for 30 minutes.</p>
+      <p class="lead">Not there? Look in spam, or <button class="linkish" id="again">try another address</button>.</p></div>`
+    : me ? `<div><h2>You're signed in</h2><p class="lead">As ${esc(me.email)}.</p><p class="buttons"><a class="btn big" href="account.html">Go to your account</a></p></div>`
+    : `<form id="login-form"><h2>Get a sign-in link by email</h2><p class="lead">There's no password. The first time, this makes your account.</p>
+      <label for="l-email">Your email</label><input id="l-email" type="email" autocomplete="email" required maxlength="254" aria-describedby="l-said">
+      <button class="btn big"${server !== false && !preview ? "" : " disabled"}>Send me a link</button><p class="said" id="l-said" role="alert">${server !== false && !preview ? "" : preview ? "This is a preview. Sign-in starts working once Sidegate is online." : "Sign-in isn't available right now. Try again later."}</p></form>`}
+    <div><h2>What an account does</h2>${items([n ? `Keeps ${n === 1 ? "the event" : `the ${n} events`} you saved here, on every device.` : "Keeps the events you save, on every device.", "Emails you when one opens, gets a date or is about to close.", "Keeps your email address and saved events. It never asks for your name or a password.", "Can be deleted by you at any time."])}</div>`;
+}
+async function askForLink(form) {
+  const button = form.querySelector("button"), email = $("l-email").value.trim();
+  button.disabled = true; $("l-said").textContent = "";
+  let error = "";
+  try { const res = await call("login", "POST", {email, events: saved}); if (!res.ok) error = (await res.json()).error; }
+  catch { error = "That didn't go through. Check your connection and try again."; }
+  if (error) { $("l-said").textContent = error; button.disabled = false; return; }
+  sentTo = email; drawLogin(); $("link-sent").focus();
+}
+
+const accountPage = () => `${head([], "Your account")}<main><section class="part first"><div class="wrap" id="account"><p class="lead">Getting your account…</p></div></section></main>`;
+function drawAccount() {
+  if (!me) { $("account").innerHTML = `<p class="lead">${server ? "You're not signed in." : preview ? "This is a preview. Accounts start working once Sidegate is online." : "Accounts aren't available right now. Try again later."}</p><p class="buttons"><a class="btn big" href="login.html">Sign in</a></p>`; return; }
+  $("account").innerHTML = `${facts([["Email", esc(me.email)], ["Saved events", `<a href="events.html#saved">${me.events.length ? `See your ${me.events.length === 1 ? "saved event" : `${me.events.length} saved events`}` : "None yet"}</a>`]])}
+    <label class="switch" for="a-reminders"><input id="a-reminders" type="checkbox" role="switch"${me.reminders ? " checked" : ""}><span>Email me about my saved events<small>When one opens, gets a date or is about to close. At most one email a day.</small></span></label>
+    <p class="said" id="a-said" role="status"></p>
+    <div class="buttons"><button class="btn line" id="sign-out">Sign out</button><button class="btn line" id="delete">Delete my account</button></div>
+    <div class="sure-delete" id="sure" hidden><p>This deletes your email address and saved events for good.</p><div class="buttons"><button class="btn" id="delete-yes">Yes, delete it</button><button class="btn line" id="delete-no">Keep it</button></div></div>`;
+}
+async function leave(everything) {
+  await syncing;
+  const said = $("a-said");
+  try { const res = await call(everything ? "me?account" : "me", "DELETE"); if (!res.ok && res.status !== 401) throw 0; }
+  catch { said.textContent = "That didn't go through. Try again."; return; }
+  forget(); countSaved(); drawAccountLink();
+  $("account").innerHTML = `<p class="lead" tabindex="-1" id="bye">${everything ? "Your account and everything in it has been deleted." : "You're signed out. Your saved events are kept in your account."}</p><p class="buttons"><a class="btn big" href="events.html">Browse events</a></p>`;
+  $("bye").focus();
+}
+async function setReminders(box) {
+  box.disabled = true;
+  try { const res = await call("me", "PUT", {reminders: box.checked}); if (!res.ok) throw 0; me = await res.json(); $("a-said").textContent = me.reminders ? "Reminders are on." : "Reminders are off."; }
+  catch { box.checked = !box.checked; $("a-said").textContent = "That didn't save. Try again."; }
+  box.disabled = false; box.focus();
 }
 
 /* ---------- one event ---------- */
@@ -427,11 +509,11 @@ if (PAGE === "events") filtersFromAddress();
 $("page").innerHTML = {
   home: homePage, events: eventsPage, stories: storiesPage, resources: resourcesPage,
   event: () => eventPage(theEvent), "event-stories": () => eventStoriesPage(theEvent), "event-resources": () => eventResourcesPage(theEvent),
-  story: () => storyPage(theStory),
+  story: () => storyPage(theStory), login: loginPage, account: accountPage,
 }[PAGE]();
 countSaved();
 $("checked").textContent = `Last checked ${day(DATA.checked)}.`;
-const section = PAGE === "story" || PAGE === "stories" ? "stories" : PAGE === "resources" ? "resources" : PAGE === "home" ? "" : "events";
+const section = PAGE === "story" || PAGE === "stories" ? "stories" : PAGE === "resources" ? "resources" : ["home", "login", "account"].includes(PAGE) ? "" : "events";
 document.querySelector(`[data-nav="${section}"]`)?.setAttribute("aria-current", ["events", "stories", "resources"].includes(PAGE) ? "page" : "true");
 
 $("page").addEventListener("click", ev => {
@@ -469,17 +551,25 @@ for (const type of ["pointerover", "touchstart", "focusin"]) document.addEventLi
 
 /* The entrance plays on the first page of a visit only. */
 if (!read("sessionStorage", "been-here", 0)) { document.body.classList.add("first-look"); write("sessionStorage", "been-here", 1); }
+if (PAGE === "login") $("page").addEventListener("submit", ev => { ev.preventDefault(); askForLink(ev.target); });
+if (PAGE === "login") $("page").addEventListener("click", ev => { if (ev.target.id === "again") { sentTo = ""; drawLogin(); $("l-email").focus(); } });
+if (PAGE === "account") {
+  $("page").addEventListener("change", ev => { if (ev.target.id === "a-reminders") setReminders(ev.target); });
+  $("page").addEventListener("click", ev => {
+    const id = ev.target.id;
+    if (id === "sign-out") leave(false);
+    if (id === "delete") { $("sure").hidden = false; $("delete-no").focus(); }
+    if (id === "delete-no") { $("sure").hidden = true; $("delete").focus(); }
+    if (id === "delete-yes") leave(true);
+  });
+}
 if (PAGE === "home") startDeck();
 if (PAGE === "stories") { drawStories(); $("page").addEventListener("input", drawStories); }
 if (PAGE === "events") {
   addEventListener("keydown", ev => { const row = ev.key === "Escape" && document.querySelector(".row.is-open"); if (row) { openRow(row, false); row.querySelector(".open").focus(); } });
   const redraw = () => { $("page").innerHTML = eventsPage(); drawList(); };
-  $("page").addEventListener("submit", ev => { ev.preventDefault(); askForReminders(ev.target); });
-  /* On claude.ai the site is only files, so there is no server to ask. */
-  if (!/claude|frame\.localhost$/.test(location.hostname)) fetch("api/subscribe").then(r => r.ok ? r.json() : {}).then(r => { reminders = !!r.ready; drawRemind(); }).catch(() => {});
   drawList();
   $("page").addEventListener("input", ev => {
-    if (ev.target.closest("#remind")) return;
     const key = ev.target.name || ev.target.id.split("-")[1];
     filters[key] = ev.target.type === "checkbox" ? ev.target.checked : ev.target.value;
     drawList();
@@ -493,4 +583,5 @@ if (PAGE === "events") {
   const toMonth = () => document.querySelector(".month" + (location.hash || "#none"))?.scrollIntoView({behavior: "instant"});
   if (fresh) { toMonth(); const y = scrollY; document.fonts.ready.then(() => { if (Math.abs(scrollY - y) < 5) toMonth(); }); }
 }
+startAccounts();
 }

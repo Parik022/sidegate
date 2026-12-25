@@ -20,8 +20,9 @@ Your college may not get a campus drive from Google, Amazon or Flipkart. Their h
 
 1. Pick your year of study.
 2. Press an event to see the basics, or open its page for the rounds, prizes and tips.
-3. Press **Save** on the ones you like.
-4. Check the event's own page before you apply. Dates and rules can change.
+3. Press **Save** on the ones you like. You don't need an account for this.
+4. Sign in with your email if you want your saved events on every device, and an email before they close. There's no password, and you can delete your account at any time.
+5. Check the event's own page before you apply. Dates and rules can change.
 
 ## Can I trust the dates?
 

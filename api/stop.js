@@ -1,10 +1,10 @@
 import {db} from "../lib/db.js";
 import {page} from "../lib/page.js";
 
-export const GET = () => page("Stop the reminders?", "We'll delete your email address and stop writing to you.", {button: "Stop reminders"});
+export const GET = () => page("Stop the reminders?", "Your account and saved events stay as they are.", {button: "Stop reminders"});
 
-/* Mail apps with their own unsubscribe button post here too. */
+/* Works without signing in. Mail apps with their own unsubscribe button post here too. */
 export async function POST(request) {
-  await (await db()).query("delete from people where token = $1", [new URL(request.url).searchParams.get("t") || ""]);
-  return page("Reminders are off", "Your email address has been deleted. The events you saved are still in this browser.");
+  await (await db()).query("update people set reminders = false where stop_token = $1", [new URL(request.url).searchParams.get("t") || ""]);
+  return page("Reminders are off", "We won't email you about events any more. You can turn them back on, or delete your account, on your account page.", {link: ["/account.html", "Go to your account"]});
 }
