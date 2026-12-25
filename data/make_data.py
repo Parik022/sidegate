@@ -7,6 +7,7 @@ study, and the people whose public write-ups we point to.
 import html, json, re
 from pathlib import Path
 
+import checks
 import focus
 from details import EVENTS, SETS, SETS_FOR_EVENT, SETS_FOR_TYPE, STORIES
 
@@ -270,6 +271,9 @@ for e in events:
     e["about"] = d.get("about") or e["about"]
     for k in ("team", "cost", "rounds", "prizes", "tips", "own"):
         e[k] = d.get(k) or ([] if k in ("rounds", "prizes", "tips", "own") else "")
+    e.update(checks.FIXES.get(e["id"], {}))
+    page = checks.CHECKED.get(e["id"])
+    e["check"] = dict(url=page, on=checks.DAY, open=checks.STILL_OPEN.get(e["id"], "")) if page else None
     e["learn"] = d.get("learn") or SETS_FOR_EVENT.get(e["id"], SETS_FOR_TYPE[e["type"]])
     have = {o[1] for o in e["own"]}
     e["own"] += [["Guide on " + re.sub(r"^www\\.", "", u.split("/")[2]), u, ""] for u in e.pop("prepare") if u not in have]
@@ -277,7 +281,7 @@ for e in events:
         p["id"] = "story-" + slug(p.get("short") or p["name"])
         p["sections"] = p.get("sections") or STORIES.get(p["story"]) or [["What they did", p["did"]]]
 
-missing = set(EVENTS) - {e["id"] for e in events}
+missing = (set(EVENTS) | set(checks.FIXES) | set(checks.CHECKED) | set(checks.STILL_OPEN)) - {e["id"] for e in events}
 assert not missing, missing
 ids = [e["id"] for e in events] + [p["id"] for e in events for p in e["people"]]
 assert len(ids) == len(set(ids)), "two pages share an id"

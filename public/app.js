@@ -357,6 +357,7 @@ function eventPage(e) {
     <main>
     ${part("", facts([["Can lead to", esc(e.lead)], ["Dates", dateHtml(e)], ["Who can apply", esc(e.who) + (e.group ? `. For ${e.group}` : e.women ? ". Women only" : "") + (e.colleges ? ". Selected colleges only" : "")],
       ["Team", esc(e.team)], ["Cost", esc(e.cost)], ["Good to know", e.note ? esc(e.note) : ""],
+      ["Checked", e.check ? `Against ${link(e.check.url, "the official page", "src")} on ${day(e.check.on)}. ${esc(e.check.open)}` : "Not against an official page yet. These facts come from other sites, so confirm them before you apply."],
       ["Source", src.map(([h, u]) => link(u, h, "src")).join(", ")]]), "first")}
     ${e.rounds.length ? part("How it works", `<ol class="stages">${e.rounds.map(([t, d]) => `<li class="card"><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("")}</ol>`)
       : part("Still to add", `<p class="lead">We haven't found how people are chosen yet. ${e.official ? "Check the event's own page for now." : ""}</p>`)}
