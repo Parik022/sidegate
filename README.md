@@ -2,6 +2,8 @@
 
 **Off-campus routes into big companies, for engineering students in India.**
 
+**[Open Sidegate](https://sidegate-six.vercel.app)**
+
 Your college may not get a campus drive from Google, Amazon or Flipkart. Their hackathons, contests and student programs are often open to you anyway. The hard part is knowing when they open and how people got through. Sidegate puts both in one place.
 
 ![The front page, with a calendar card for each month](docs/home.png)
