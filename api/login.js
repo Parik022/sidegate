@@ -1,11 +1,11 @@
 import {db} from "../lib/db.js";
 import {hash, json, known, newToken} from "../lib/account.js";
-import {isReady, mailer, signInMail} from "../lib/mail.js";
+import {isReady, mailer, missing, signInMail} from "../lib/mail.js";
 
 const EMAIL = /^[^\s@<>,;:"()[\]\\]+@[^\s@<>,;:"()[\]\\]+\.[^\s@<>,;:"()[\]\\]{2,}$/;
 
-/* The site asks this before it offers to sign people in. */
-export const GET = () => json({ready: isReady()});
+/* The site asks this before it offers to sign people in. It names the settings still to add, never their values. */
+export const GET = () => json(isReady() ? {ready: true} : {ready: false, missing: missing()});
 
 /* Sends a sign-in link. The answer is the same whether or not there is an account. */
 export async function POST(request) {
