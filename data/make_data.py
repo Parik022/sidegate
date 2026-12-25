@@ -69,6 +69,7 @@ ANNOUNCED = {
     "Quantile (IQCS, with IIT Kanpur's Programming Club)": {"event": ["2027-01-17"], "eventName": "First round"},
     "IICPC Global CodeFest": {"event": ["2027-01-31"], "eventName": "Prelims", "extra": "Finals 9 to 12 April in Chennai"},
     "Amazon Future Engineer scholarship": {"opens": "2026-08-01", "closes": "2026-12-31"},
+    "LFX Mentorship": {"opens": "2027-02-03", "closes": "2027-02-16"},
     "Tata Crucible Campus Quiz": {"closes": "2027-01-23", "unofficial": True},
 }
 
@@ -278,7 +279,7 @@ for e in events:
     have = {o[1] for o in e["own"]}
     e["own"] += [["Guide on " + re.sub(r"^www\\.", "", u.split("/")[2]), u, ""] for u in e.pop("prepare") if u not in have]
     for p in e["people"]:
-        p["id"] = "story-" + slug(p.get("short") or p["name"])
+        p["id"] = "story-" + slug(p.pop("page", None) or p.get("short") or p["name"])
         p["sections"] = p.get("sections") or STORIES.get(p["story"]) or [["What they did", p["did"]]]
 
 missing = (set(EVENTS) | set(checks.FIXES) | set(checks.CHECKED) | set(checks.STILL_OPEN)) - {e["id"] for e in events}

@@ -11,7 +11,7 @@ Your college may not get a campus drive from Google, Amazon or Flipkart. Their h
 - **See what opens each month.** 33 events, from Flipkart GRiD to Google Summer of Code. Announced dates are highlighted. The rest are marked as expected.
 - **Know what it can lead to.** A job, an internship, an interview or experience, written on every event.
 - **Filter by your year.** First years and final years can enter very different things.
-- **Read how others did it.** 20 short stories from people who won or got in, with links to their own posts and profiles.
+- **Read how others did it.** 31 short stories from people who won or got in, with links to their own posts and profiles.
 - **Prepare.** Every event has its own list of free resources, past questions and winners' code.
 
 ![An event opened inside the list, showing who can apply and the first round](docs/events.png)

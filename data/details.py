@@ -240,7 +240,6 @@ SETS = {
     ("How to contribute", "https://opensource.guide/how-to-contribute/", "How to find a project and talk to its maintainers."),
     ("GSoC contributor guide", "https://google.github.io/gsocguides/student/", "Useful for any program that asks for a proposal.")]),
 "build": ("Building at a hackathon", [
-    ("MLH hacker guide", "https://guide.mlh.io/", "What to do before, during and after."),
     ("Zero to hero in 36 hours", "https://medium.com/@nicholasmwalsh/zero-to-hero-in-36-hours-a-hackathon-project-guide-e7aeb5989c74", "How to plan a project for a short build."),
     ("Eight tips for a good demo", "https://medium.com/@hackupstate/8-tips-to-a-successful-hackathon-demo-and-presentation-4d1ae83415ad", "Presenting to judges.")]),
 "security": ("Security", [
