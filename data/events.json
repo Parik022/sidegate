@@ -1,0 +1,826 @@
+{
+  "last_checked": "2026-12-25",
+  "events": [
+    {
+      "name": "LFX Mentorship",
+      "kind": "open source program",
+      "usual_month": "January and August, with a middle term",
+      "who_last_time": "Any year of study",
+      "windows": [
+        {
+          "opens": "2026-01-26",
+          "closes": "2026-02-10",
+          "source": "https://contribute.cncf.io/blog/2026/01/07/cncf-lfx-2026-term-1-announcement"
+        },
+        {
+          "opens": "2026-08-03",
+          "closes": "2026-08-18",
+          "source": "https://www.kubeflow.org/events/upcoming-events/lfx-2026-term-3/"
+        }
+      ],
+      "stories": [
+        {
+          "result": "selected after a rejection",
+          "url": "https://medium.com/@janvithakkar.583/the-lfx-mentorship-journey-from-rejection-to-selection-ea14f9326a18"
+        }
+      ]
+    },
+    {
+      "name": "Jane Street FTTP (Hong Kong)",
+      "kind": "study-year program",
+      "usual_month": "January deadline",
+      "who_last_time": "First-year undergraduates",
+      "official": "https://janestreet.com/fttp",
+      "windows": [
+        {
+          "closes": "2027-01-31",
+          "unofficial": true,
+          "source": "https://everythingquant.com/guides/jane-street-fttp/"
+        },
+        {
+          "event": "2027-03-21 to 2027-03-24",
+          "source": "https://janestreet.com/apply-fttp-hkg"
+        }
+      ],
+      "notes": "The official page does not say whether students in India can apply.",
+      "stories": [
+        {
+          "year": 2021,
+          "result": "participant, one paragraph",
+          "url": "https://nmishra459.github.io/personal.html"
+        }
+      ]
+    },
+    {
+      "name": "JPMorgan Code for Good (India)",
+      "kind": "hackathon",
+      "usual_month": "January to March",
+      "who_last_time": "2026 and 2027 graduates (final and pre-final year)",
+      "unofficial": true,
+      "windows": [
+        {
+          "opens": "2026-01 to 2026-03",
+          "event": "2026-06 to 2026-07",
+          "unofficial": true,
+          "source": "https://thenewviews.com/jpmorgan-chase-code-for-good/"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2021,
+          "result": "winner",
+          "url": "https://medium.com/@adititiwari_02/jpmc-code-for-good-hackathon-b13dd26b8078"
+        },
+        {
+          "year": 2022,
+          "result": "winner",
+          "url": "https://hashnode-hub.vercel.app/posts/62ab0d082b2b09182b655ac9"
+        },
+        {
+          "result": "winner",
+          "url": "https://hack-mnc.vercel.app/blogs/code-for-good-the-journey-that-changed-everything"
+        },
+        {
+          "result": "winner",
+          "url": "https://hack-mnc.vercel.app/blogs/winning-code-for-good"
+        },
+        {
+          "year": 2023,
+          "result": "participant",
+          "url": "https://www.geeksforgeeks.org/?p=1069281"
+        }
+      ]
+    },
+    {
+      "name": "Summer of Bitcoin",
+      "kind": "open source program",
+      "usual_month": "February deadline",
+      "who_last_time": "University students",
+      "windows": [
+        {
+          "closes": "2026-02-15",
+          "source": "https://guide.summerofbitcoin.org/about/how-it-works"
+        }
+      ],
+      "also_see": [
+        "https://bitcoinmagazine.com/news/summer-of-bitcoin-2026-opens-applications"
+      ],
+      "stories": [
+        {
+          "year": 2025,
+          "result": "selected",
+          "url": "https://blog.summerofbitcoin.org/how-i-got-selected-in-summer-of-bitcoin25"
+        },
+        {
+          "year": 2024,
+          "result": "selected, design track",
+          "url": "https://blog.summerofbitcoin.org/my-summer-of-bitcoin-journey-how-i-got-selected"
+        }
+      ]
+    },
+    {
+      "name": "HackWithInfy",
+      "kind": "coding contest",
+      "usual_month": "February",
+      "who_last_time": "2027 graduates (pre-final year), 18 or older",
+      "official": "https://www.infosys.com/careers/hackwithinfy/2026/hwi-terms-conditions.pdf",
+      "windows": [
+        {
+          "opens": "2025-02-06",
+          "source": "https://www.talentd.in/articles/hackwithinfy"
+        },
+        {
+          "opens": "2026-02-06",
+          "source": "https://www.infosys.com/careers/hackwithinfy/2026/hwi-terms-conditions.pdf"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2025,
+          "result": "finalist, top 100",
+          "url": "https://medium.com/@harshitha.s.m.33/my-hackwithinfy-journey-part-1-the-qualifier-test-and-the-interview-26b5b12fdeaa"
+        },
+        {
+          "year": 2025,
+          "result": "finalist, part 2",
+          "url": "https://medium.com/@harshitha.s.m.33/my-hackwithinfy-journey-part-2-the-grand-finale-in-pune-%EF%B8%8F-33e1f37aafbc"
+        },
+        {
+          "year": 2022,
+          "result": "interview round",
+          "url": "https://www.geeksforgeeks.org/?p=857295"
+        }
+      ]
+    },
+    {
+      "name": "Google's Big Code",
+      "kind": "coding contest",
+      "usual_month": "February",
+      "who_last_time": "First, second and pre-final year, 18 or older",
+      "windows": [
+        {
+          "opens": "2026-02-20",
+          "closes": "2026-03-12",
+          "source": "https://www.hackerearth.com/lp/challenges/the-big-code"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2026,
+          "result": "round 1 participant",
+          "url": "https://medium.com/@kaushalprakash/the-big-code-challenge-round-1-faecd27370d3"
+        },
+        {
+          "year": 2026,
+          "result": "round 1 participant",
+          "url": "https://medium.com/@venkatahemanth42d/i-took-on-googles-big-code-challenge-8a7a0e9688e7"
+        }
+      ]
+    },
+    {
+      "name": "Google Summer of Code",
+      "kind": "open source program",
+      "usual_month": "March",
+      "who_last_time": "Anyone 18 or older",
+      "windows": [
+        {
+          "opens": "2026-03-16",
+          "closes": "2026-03-31",
+          "source": "https://developers.google.com/open-source/gsoc/timeline"
+        },
+        {
+          "opens": "2027-03-15",
+          "closes": "2027-03-30",
+          "source": "https://developers.google.com/open-source/gsoc/timeline"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2025,
+          "result": "accepted proposals",
+          "url": "https://github.com/SammanSarkar/GSoC_archive_2025"
+        }
+      ]
+    },
+    {
+      "name": "Explore HRT, Mumbai",
+      "kind": "study-year program",
+      "usual_month": "Before April",
+      "who_last_time": "First and second years",
+      "windows": [
+        {
+          "event": "2027-04-04 to 2027-04-06",
+          "source": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676"
+        }
+      ],
+      "notes": "The listing gives no application deadline.",
+      "stories": []
+    },
+    {
+      "name": "HackOn with Amazon",
+      "kind": "hackathon",
+      "usual_month": "May deadline",
+      "who_last_time": "2027 and 2028 graduates, CGPA 6.5 or more",
+      "windows": [
+        {
+          "closes": "2026-05-28",
+          "finale": "2026-07-07",
+          "source": "https://unstop.com/blog/hackon-with-amazon"
+        },
+        {
+          "event": "2021-04-02 to 2021-06-11",
+          "source": "https://bysaninavaneeth.medium.com/hackon-with-amazon-my-experience-fc270dc09684"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2021,
+          "result": "finalist, top 10 of more than 700 teams",
+          "url": "https://bysaninavaneeth.medium.com/hackon-with-amazon-my-experience-fc270dc09684"
+        }
+      ]
+    },
+    {
+      "name": "Amazon ML Summer School",
+      "kind": "summer program",
+      "usual_month": "May to July",
+      "who_last_time": "2027 and 2028 graduates",
+      "windows": [
+        {
+          "opens": "2024-05-31",
+          "closes": "2024-06-21",
+          "source": "https://www.talentd.in/articles/amazon-ml-summer-school"
+        },
+        {
+          "opens": "2025-07-21",
+          "closes": "2025-07-31",
+          "source": "https://www.talentd.in/articles/amazon-ml-summer-school"
+        },
+        {
+          "opens": "2026-05-20",
+          "closes": "2026-06-14",
+          "source": "https://www.talentd.in/articles/amazon-ml-summer-school"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2023,
+          "result": "selected",
+          "url": "https://medium.com/@raviramgv/my-experience-with-amazon-ml-summer-school-2023-d99b7610fcda"
+        }
+      ]
+    },
+    {
+      "name": "Flipkart GRiD",
+      "kind": "hackathon",
+      "usual_month": "June or July",
+      "who_last_time": "2027 to 2030 graduates (any year)",
+      "windows": [
+        {
+          "opens": "2024-07-05",
+          "source": "https://www.talentd.in/articles/flipkart-grid"
+        },
+        {
+          "opens": "2025-06-16",
+          "source": "https://www.talentd.in/articles/flipkart-grid"
+        },
+        {
+          "opens": "2026-06-19",
+          "closes": "2026-07-12",
+          "source": "https://www.talentd.in/articles/flipkart-grid"
+        }
+      ],
+      "also_see": [
+        "https://mycareernet.co/events/flipkart-earlycareers-grid-8-0/"
+      ],
+      "prepare": [
+        "https://github.com/cu-sanjay/Flipkart-GRiD-8.0-2026",
+        "https://unstop.com/blog/how-to-win-flipkart-grid"
+      ],
+      "stories": [
+        {
+          "year": 2023,
+          "result": "winner",
+          "url": "https://prathameshparit.medium.com/flipkart-grid-5-0-winning-experience-sde-track-e04004e2c22b"
+        }
+      ]
+    },
+    {
+      "name": "Adobe University Hackathon",
+      "kind": "hackathon",
+      "usual_month": "June or July",
+      "who_last_time": "Any year of an engineering degree",
+      "official": "https://careers.adobe.com/us/en/adobe-hackathon",
+      "windows": [
+        {
+          "opens": "2025-06-09",
+          "closes": "2025-07-10",
+          "source": "https://www.talentd.in/articles/adobe-india-hackathon"
+        },
+        {
+          "opens": "2026-07-08",
+          "closes": "2026-08-08",
+          "source": "https://www.talentd.in/articles/adobe-india-hackathon"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2024,
+          "result": "winner (Adobe GenSolve)",
+          "url": "https://medium.com/nybles/adobe-gensolve-hackathon-fryday-all-india-winners-d426124ebf45"
+        }
+      ]
+    },
+    {
+      "name": "Smart India Hackathon",
+      "kind": "hackathon",
+      "usual_month": "August to October, finale in December",
+      "who_last_time": "Teams of six from one college, at least one woman",
+      "windows": [
+        {
+          "launched": "2026-08-21",
+          "source": "https://blogs.reskilll.com/smart-india-hackathon-2026-launched-timeline-registration-how-to-participate/"
+        },
+        {
+          "closes": "2026-10-09",
+          "source": "https://www.masaischool.com/blog/smart-india-hackathon-guide/"
+        },
+        {
+          "finale": "2025-12-08",
+          "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201244"
+        },
+        {
+          "finale": "2024-12-11",
+          "source": "https://www.narendramodi.in/pm-to-interact-with-participants-of-smart-india-hackathon-2024-on-11th-december"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2023,
+          "result": "winner",
+          "url": "https://shubhamkulkarni.me/blog/sih-win-2023.html"
+        },
+        {
+          "year": 2024,
+          "result": "winner (MathWorks problem)",
+          "url": "https://blogs.mathworks.com/student-lounge/?p=12588"
+        }
+      ]
+    },
+    {
+      "name": "TCS CodeVita",
+      "kind": "coding contest",
+      "usual_month": "August or September to mid November",
+      "who_last_time": "2027 to 2030 graduates (any year), 18 or older",
+      "windows": [
+        {
+          "pattern": "opens August or September, closes about mid November, final in February or March",
+          "source": "https://www.talentd.in/articles/tcs-codevita"
+        },
+        {
+          "finale": "2026-02-26",
+          "source": "https://www.talentd.in/articles/tcs-codevita"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2024,
+          "result": "global rank 143 in round 1, season 12",
+          "url": "https://leetcode.com/discuss/post/6662317/"
+        }
+      ]
+    },
+    {
+      "name": "Amazon ML Challenge",
+      "kind": "hackathon",
+      "usual_month": "August or September",
+      "who_last_time": "2027 and 2028 graduates",
+      "windows": [
+        {
+          "opens": "2024-08-26",
+          "closes": "2024-09-09",
+          "source": "https://www.talentd.in/articles/amazon-ml-challenge"
+        },
+        {
+          "opens": "2025-09-29",
+          "closes": "2025-10-09",
+          "source": "https://www.talentd.in/articles/amazon-ml-challenge"
+        },
+        {
+          "opens": "2026-09-07",
+          "closes": "2026-09-22",
+          "source": "https://www.talentd.in/articles/amazon-ml-challenge"
+        }
+      ],
+      "also_see": [
+        "https://unstop.com/hackathons/crp-amazon-ml-challenge-2026-amazon-1743604/amp"
+      ],
+      "stories": [
+        {
+          "year": 2024,
+          "result": "finalist, 6th place",
+          "url": "https://github.com/arnav10goel/Amazon-ML-Challenge-24"
+        },
+        {
+          "year": 2026,
+          "result": "top 9 percent",
+          "url": "https://builder.aws.com/content/3JxoSEVZfIc0XliiDHGIbug8qME/resolving-12-million-business-records-in-72-hours-our-amazon-ml-challenge-2026-journey"
+        }
+      ]
+    },
+    {
+      "name": "EY Techathon",
+      "kind": "hackathon",
+      "usual_month": "December to January",
+      "who_last_time": "Any college student in India, 18 or older",
+      "windows": [
+        {
+          "opens": "2026-12-08",
+          "closes": "2027-01-17",
+          "source": "https://www.ey.com/en_in/techathon-7"
+        }
+      ],
+      "stories": []
+    },
+    {
+      "name": "Flipkart Girls Wanna Code",
+      "kind": "study-year program",
+      "usual_month": "December to January",
+      "who_last_time": "2028 graduates",
+      "windows": [
+        {
+          "opens": "2025-12-21",
+          "closes": "2026-01-15",
+          "source": "https://www.talentd.in/articles/flipkart-girls-wanna-code-7-0-program-26-complete-guide-eligibility-dates-benefits-application"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "Quantile (IQCS, with IIT Kanpur's Programming Club)",
+      "kind": "quant contest",
+      "usual_month": "January",
+      "who_last_time": "2027 to 2031 graduates",
+      "windows": [
+        {
+          "event": "2027-01-17 (first round)",
+          "source": "https://quantile.iqcs.in/"
+        }
+      ],
+      "stories": [],
+      "notes": ""
+    },
+    {
+      "name": "IICPC Global CodeFest",
+      "kind": "coding contest",
+      "usual_month": "January",
+      "who_last_time": "Any undergraduate or master's student",
+      "windows": [
+        {
+          "event": "2027-01-31 (prelims), finals 2027-04-09 to 2027-04-12, Chennai",
+          "source": "https://codeforces.com/blog/entry/159985"
+        }
+      ],
+      "stories": []
+    },
+    {
+      "name": "Cisco Women Internship Program",
+      "kind": "internship program",
+      "usual_month": "January",
+      "who_last_time": "Women in their 4th semester",
+      "windows": [
+        {
+          "opens": "January, through the college placement cell",
+          "source": "https://careers.cisco.com/global/en/india/cwip"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "BNY Code Divas",
+      "kind": "contest",
+      "usual_month": "February to March",
+      "who_last_time": "2026 graduates (final year)",
+      "windows": [
+        {
+          "opens": "2026-02-27",
+          "closes": "2026-03-31",
+          "source": "https://www.talentd.in/articles/bny-code-divas-eligibility-syllabus-last-date-22-lpa-job"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "LinkedIn CoachIn",
+      "kind": "study-year program",
+      "usual_month": "March",
+      "who_last_time": "Women in second year",
+      "windows": [
+        {
+          "opens": "March, expected",
+          "unofficial": true,
+          "source": "https://pulseigdtuw.github.io/pulse/Linkedin Coachin.html"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "WiSE@TI (Texas Instruments)",
+      "kind": "hackathon",
+      "usual_month": "April",
+      "who_last_time": "2028 graduates",
+      "windows": [
+        {
+          "opens": "2026-04-05",
+          "closes": "2026-04-29",
+          "source": "https://www.talentd.in/articles/wise-ti-hackathon-eligibility-prizes-internship"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "Goldman Sachs India Hackathon",
+      "kind": "hackathon",
+      "usual_month": "April to May",
+      "who_last_time": "2027 and 2028 graduates from listed colleges",
+      "windows": [
+        {
+          "opens": "2025-04-21",
+          "closes": "2025-05-04",
+          "source": "https://www.talentd.in/articles/goldman-sachs-india-hackathon-eligibility-application-process-prizes-eligible-colleges"
+        },
+        {
+          "opens": "April to May 2026",
+          "source": "https://jugaldb.github.io/faang-interview-prep/internships/programs/"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "ET AI Hackathon",
+      "kind": "hackathon",
+      "usual_month": "May",
+      "who_last_time": "Anyone",
+      "windows": [
+        {
+          "closes": "2026-06-01",
+          "source": "https://unstop.com/blog/et-ai-hackathon/amp"
+        }
+      ],
+      "stories": []
+    },
+    {
+      "name": "Code with Cisco",
+      "kind": "hackathon",
+      "usual_month": "June",
+      "who_last_time": "Final year, selected universities",
+      "windows": [
+        {
+          "opens": "2026-06-01",
+          "source": "https://internshala.com/competitions/code-with-cisco-2026/"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "Cisco Ideathon",
+      "kind": "hackathon",
+      "usual_month": "June",
+      "who_last_time": "Final-year Cisco Networking Academy students",
+      "windows": [
+        {
+          "opens": "2026-06-08",
+          "closes": "2026-06-12",
+          "source": "https://careers.cisco.com/global/en/india/etr/ideathon"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "Meesho ScriptedByHer",
+      "kind": "hackathon",
+      "usual_month": "June",
+      "who_last_time": "2027 graduates (final year)",
+      "windows": [
+        {
+          "opens": "2026-06-08",
+          "closes": "2026-06-19",
+          "source": "https://internshala.com/competitions/meesho-scripted-by-her-2-0/"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "Myntra HackerRamp WeForShe",
+      "kind": "hackathon",
+      "usual_month": "June",
+      "who_last_time": "Third and final years",
+      "windows": [
+        {
+          "opens": "2026-06-15",
+          "closes": "2026-07-01",
+          "source": "https://www.talentd.in/articles/myntra-hackerramp"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "American Express Campus Challenge",
+      "kind": "case and product challenge",
+      "usual_month": "June to July",
+      "who_last_time": "Listed campuses only",
+      "windows": [
+        {
+          "closes": "2026-07-09",
+          "source": "https://unstop.com/competitions/crp-strategy-track-the-american-express-campus-challenge-2026-the-american-express-campus-challenge-2026-americ-1688123/amp"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "American Express CodeStreet",
+      "kind": "hackathon",
+      "usual_month": "July",
+      "who_last_time": "Final year, invited colleges",
+      "windows": [
+        {
+          "opens": "2026-07-13",
+          "closes": "2026-07-27",
+          "source": "https://www.talentd.in/articles/american-express-codestreet-hackathon"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "Meesho DICE Challenge",
+      "kind": "hackathon",
+      "usual_month": "August",
+      "who_last_time": "Partner colleges only",
+      "windows": [
+        {
+          "opens": "August 2024",
+          "source": "https://www.meesho.io/early-careers/dice-hackathon"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "Tata Imagination Challenge",
+      "kind": "case challenge",
+      "usual_month": "August",
+      "who_last_time": "Any student in India",
+      "windows": [
+        {
+          "opens": "August",
+          "source": "https://hirastra.com/hackathons"
+        }
+      ],
+      "stories": [],
+      "notes": "Official page: https://www.tata.com/tic"
+    },
+    {
+      "name": "IICPC Global QuantFest",
+      "kind": "quant contest",
+      "usual_month": "August",
+      "who_last_time": "Any student in India",
+      "windows": [
+        {
+          "event": "2026-08-23 (first round)",
+          "source": "https://internshala.com/competitions/about-iicpc-global-quantfest-2026/"
+        }
+      ],
+      "stories": []
+    },
+    {
+      "name": "Amazon Future Engineer scholarship",
+      "kind": "scholarship",
+      "usual_month": "August to December",
+      "who_last_time": "First years, family income below 4 lakh rupees",
+      "windows": [
+        {
+          "opens": "2026-08-01",
+          "closes": "2026-12-31",
+          "source": "https://internshala.com/competitions/amazon-future-engineer-scholarship/"
+        }
+      ],
+      "stories": [],
+      "women_only": true
+    },
+    {
+      "name": "DESIS Ascend Educare (D. E. Shaw)",
+      "kind": "study-year program",
+      "usual_month": "August to September",
+      "who_last_time": "Second and third years",
+      "windows": [
+        {
+          "closes": "13 September, 2025 cycle",
+          "unofficial": true,
+          "source": "https://choodoukv.pages.dev/posts/pubbqbhxi-ascend-educare-program-2025"
+        }
+      ],
+      "stories": [
+        {
+          "year": 2021,
+          "result": "selected",
+          "url": "https://medium.com/codess-cafe/desis-ascend-educare-program-2c3755e98fc1"
+        }
+      ],
+      "women_only": true
+    },
+    {
+      "name": "AMS Ascent",
+      "kind": "C++ and systems contest",
+      "usual_month": "September",
+      "who_last_time": "Listed colleges; others by profile",
+      "windows": [
+        {
+          "opens": "2026-09-24",
+          "event": "2026-10-24 (first round)",
+          "source": "https://internshala.com/competitions/ams-ascent-26-c-systems-programming-competition/"
+        }
+      ],
+      "stories": []
+    },
+    {
+      "name": "Walmart Sparkplug",
+      "kind": "coding challenge",
+      "usual_month": "October",
+      "who_last_time": "24 listed colleges",
+      "windows": [
+        {
+          "opens": "October",
+          "source": "https://hirastra.com/hackathons"
+        }
+      ],
+      "stories": [],
+      "selected_colleges_only": true
+    },
+    {
+      "name": "TCS HackQuest",
+      "kind": "security contest",
+      "usual_month": "November deadline",
+      "who_last_time": "2027 graduates",
+      "windows": [
+        {
+          "closes": "2026-11-16",
+          "source": "https://internshala.com/competitions/tcs-hackquest-season-11/"
+        }
+      ],
+      "stories": []
+    },
+    {
+      "name": "Tata Crucible Campus Quiz",
+      "kind": "quiz",
+      "usual_month": "December to January",
+      "who_last_time": "Full-time students, 18 or older",
+      "windows": [
+        {
+          "closes": "2027-01-23",
+          "unofficial": true,
+          "source": "https://www.alvaar.in/2026/11/tata-crucible-campus-quiz-2026.html"
+        }
+      ],
+      "stories": []
+    }
+  ],
+  "not_running_lately": [
+    {
+      "name": "Google STEP",
+      "notes": "No India role on Google Careers on 19 December 2026.",
+      "source": "https://www.masaischool.com/resources/google-step-internship-2027-india"
+    },
+    {
+      "name": "Walmart Sparkathon",
+      "notes": "No 2026 edition; last opened 5 June 2025.",
+      "source": "https://www.talentd.in/articles/walmart-sparkathon"
+    },
+    {
+      "name": "Juspay Hiring Challenge",
+      "notes": "No 2026 edition found; last ran 11 June to 15 July 2025.",
+      "source": "https://www.talentd.in/articles/juspay-hiring-challenge"
+    },
+    {
+      "name": "Amazon WoW",
+      "notes": "2026 edition not confirmed.",
+      "source": "https://papersadda.com/article/amazon-wow-2026-women-hiring-program/"
+    },
+    {
+      "name": "Code to Give (Morgan Stanley)",
+      "notes": "2026 Asia page lists only Hong Kong and Singapore.",
+      "source": "https://codetogive.bemyapp.com/"
+    }
+  ]
+}

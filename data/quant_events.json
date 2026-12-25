@@ -1,0 +1,273 @@
+[
+ {
+  "type": "Quant",
+  "women": false,
+  "colleges": false,
+  "about": "The International Quant Championship. Teams build trading signals on WorldQuant's BRAIN platform.",
+  "next": null,
+  "last": "Stage 1 ran 17 Mar to 18 May 2026, stage 2 to mid July, finals in September",
+  "note": null,
+  "official": "https://www.worldquant.com/ideas/worldquants-international-quant-championship-returns-for-its-sixth-year-following-record-global-participation-in-2025/",
+  "sources": [
+   "https://internshala.com/competitions/international-quant-championship-2026-stage-1/"
+  ],
+  "prepare": [],
+  "people": [
+   {
+    "name": "Vaibhav Gupta",
+    "result": "Won the championship, 2023 (IIT Delhi, third year at the time)",
+    "did": [
+     "Started from their own intuition, then checked it against published papers.",
+     "Used varied data and unusual ideas to build better signals.",
+     "Kept to the basics and left out complexity that added nothing."
+    ],
+    "story": "https://www.worldquant.com/ideas/2023iqc-finalist-spotlightvaibhav-gupta/",
+    "links": []
+   }
+  ],
+  "more": [],
+  "id": "worldquant-iqc",
+  "name": "WorldQuant IQC",
+  "months": [
+   3
+  ],
+  "years": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "who": "18 or older, teams of 1 to 4 from the same university"
+ },
+ {
+  "type": "Quant",
+  "women": false,
+  "colleges": false,
+  "about": "An online trading game over about two weeks. You write a Python bot and solve a manual puzzle each round.",
+  "next": null,
+  "last": "14 to 30 Apr 2026",
+  "note": null,
+  "official": "https://prosperity.imc.com/",
+  "sources": [
+   "https://quantvault.org/quant-trading-competitions-2026.html"
+  ],
+  "prepare": [],
+  "people": [
+   {
+    "name": "Timo Diehm and Arne Witt",
+    "short": "team Frankfurt Hedgehogs",
+    "result": "2nd in the world, 2025 (team Frankfurt Hedgehogs)",
+    "quote": "Having the right tools prepared before the competition is critical for maximum efficiency",
+    "did": [
+     "Practised on the public data from the year before.",
+     "Built their own dashboard to see the order book clearly.",
+     "Used an open source backtester alongside the official one."
+    ],
+    "story": "https://github.com/TimoDiehm/imc-prosperity-3",
+    "links": [
+     [
+      "Timo on GitHub",
+      "https://github.com/TimoDiehm"
+     ],
+     [
+      "Timo on LinkedIn",
+      "https://www.linkedin.com/in/timo-diehm"
+     ],
+     [
+      "Arne on LinkedIn",
+      "https://www.linkedin.com/in/arne-witt"
+     ]
+    ]
+   },
+   {
+    "name": "Jerry Chang, Eric Liu, Sreekar Bathula and Nathan Liu",
+    "short": "team Linear Utility",
+    "result": "2nd in the world, 2024 (team Linear Utility)",
+    "did": [
+     "Built a backtester very early, then used it to search for the best settings.",
+     "Read their logs to find good trades the bot had missed."
+    ],
+    "story": "https://github.com/ericcccsliu/imc-prosperity-2",
+    "links": [
+     [
+      "Eric on GitHub",
+      "https://github.com/ericcccsliu"
+     ],
+     [
+      "Jerry on GitHub",
+      "https://github.com/jcgs2503"
+     ],
+     [
+      "Sreekar on GitHub",
+      "https://github.com/sreekar-bathula"
+     ],
+     [
+      "Nathan on GitHub",
+      "https://github.com/liu-nathan"
+     ]
+    ]
+   }
+  ],
+  "more": [
+   [
+    "from Prosperity to an IMC internship, Anant Consul",
+    null,
+    "https://www.imc.com/ap/articles/from-prosperity-to-imc-internship-anant-consul-s-journey"
+   ],
+   [
+    "top 3 percent, team report",
+    2026,
+    "https://github.com/bhavyakansal1/IMC-UT-Prosperity-Team-Report"
+   ]
+  ],
+  "id": "imc-prosperity",
+  "name": "IMC Prosperity",
+  "months": [
+   4
+  ],
+  "years": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "who": "Students. Prizes need university enrolment, age 18 or older and an eligible region"
+ },
+ {
+  "type": "Quant",
+  "women": false,
+  "colleges": false,
+  "about": "Run by the quant clubs of IIT Delhi, IIT Guwahati and IIT Bombay. You submit a Python bot that trades against others.",
+  "next": null,
+  "last": "Bots were due 18 Aug 2026, then a live round at IIT Bombay",
+  "note": null,
+  "official": "https://unstop.com/hackathons/quantstorm-iit-guwahati-1733840",
+  "sources": [
+   "https://github.com/vishwasmiddha/quantstorm-ps",
+   "https://priyanshupriyank14.substack.com/p/8-quant-competitions-for-college"
+  ],
+  "prepare": [],
+  "people": [],
+  "more": [],
+  "id": "quantstorm",
+  "name": "QuantStorm",
+  "months": [
+   8
+  ],
+  "years": null,
+  "who": "College students, not checked in detail"
+ },
+ {
+  "type": "Quant",
+  "women": false,
+  "colleges": false,
+  "about": "By Techfest, IIT Bombay, with Jane Street. An online round, then a final at Techfest.",
+  "next": null,
+  "last": "September to December 2026",
+  "note": null,
+  "official": "https://techfest.org/competitions/qcc",
+  "sources": [
+   "https://unstop.com/competitions/the-quantitative-code-conflux-iit-bombay-1747629",
+   "https://priyanshupriyank14.substack.com/p/8-quant-competitions-for-college"
+  ],
+  "prepare": [],
+  "people": [],
+  "more": [],
+  "id": "quantitative-code-conflux",
+  "name": "Quantitative Code Conflux",
+  "months": [
+   9
+  ],
+  "years": null,
+  "who": "Teams of 1 to 3"
+ },
+ {
+  "type": "Quant",
+  "women": false,
+  "colleges": false,
+  "about": "By Techfest, IIT Bombay. A probability test online, then a final at Techfest. No coding needed.",
+  "next": null,
+  "last": "Registration closed 30 Oct 2026, final on 16 Dec",
+  "note": null,
+  "official": "https://techfest.org/competitions/npc",
+  "sources": [
+   "https://quantvault.org/quant-trading-competitions-2026.html",
+   "https://unstop.com/competitions/national-probability-challenge-techfest-2026-27-iit-bombay-1744836"
+  ],
+  "prepare": [],
+  "people": [],
+  "more": [],
+  "id": "national-probability-challenge",
+  "name": "National Probability Challenge",
+  "months": [
+   10
+  ],
+  "years": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "who": "Students of any year. The final is in teams of up to 3"
+ },
+ {
+  "type": "Quant",
+  "women": false,
+  "colleges": false,
+  "about": "A machine learning contest that predicts the stock market, with new rounds all year.",
+  "next": null,
+  "last": "Runs all year",
+  "note": null,
+  "official": "https://docs.numer.ai/",
+  "sources": [
+   "https://quantvault.org/quant-trading-competitions-2026.html"
+  ],
+  "prepare": [],
+  "people": [],
+  "more": [
+   [
+    "one year of taking part, 7 lessons",
+    null,
+    "https://medium.com/@ferrerabertran/one-year-participating-in-the-numerai-machine-learning-competition-7-lessons-learned-d540318bd2c7"
+   ]
+  ],
+  "id": "numerai",
+  "name": "Numerai Tournament",
+  "months": [
+   0
+  ],
+  "years": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "who": "Anyone. Staking its cryptocurrency is optional"
+ },
+ {
+  "type": "Student program",
+  "women": false,
+  "colleges": false,
+  "about": null,
+  "next": null,
+  "last": "Open all year",
+  "note": null,
+  "official": "https://developer.nvidia.com/6g-program",
+  "sources": [],
+  "prepare": [],
+  "people": [],
+  "more": [],
+  "id": "nvidia-6g",
+  "name": "NVIDIA 6G Developer Program",
+  "months": [
+   0
+  ],
+  "years": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "who": "Needs an email address from your college or company"
+ }
+]

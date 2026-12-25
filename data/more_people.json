@@ -1,0 +1,45 @@
+{
+ "JPMorgan Code for Good (India)": [
+  {
+   "name": "Sreekesh Iyer",
+   "result": "Won, 2022",
+   "did": [
+    "Learned what each teammate was good at, then picked the tools and roles.",
+    "Pushed to GitHub often, so work was safe and mentors could follow it.",
+    "Kept the demo video inside the time limit and explained the approach, not only features."
+   ],
+   "story": "https://hashnode-hub.vercel.app/posts/62ab0d082b2b09182b655ac9",
+   "links": []
+  }
+ ],
+ "TCS CodeVita": [
+  {
+   "name": "Ram Mohan",
+   "result": "Rank 143 worldwide in round 1, season 12, then a TCS Prime offer",
+   "did": [
+    "Practised data structures and algorithms every day instead of looking for quick fixes.",
+    "Kept going after a poor round."
+   ],
+   "story": "https://leetcode.com/discuss/post/6662317/",
+   "links": [
+    [
+     "LeetCode",
+     "https://leetcode.com/u/nunerammohan/"
+    ]
+   ]
+  }
+ ],
+ "Tata Imagination Challenge": [
+  {
+   "name": "Amirthavarshini LJ and Sohan Gadre",
+   "result": "Two of the winners, 2021",
+   "did": [
+    "Asked earlier winners what a good pitch includes.",
+    "Tested the idea on friends and changed it.",
+    "Recorded the video pitch many times."
+   ],
+   "story": "https://unstop.com/blog/tata-imagination-challenge-winners/amp",
+   "links": []
+  }
+ ]
+}

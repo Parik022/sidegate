@@ -1,0 +1,26 @@
+name: Add your story
+description: You won, placed high or got in, and wrote about it in public
+title: "Story: "
+body:
+  - type: markdown
+    attributes: {value: "Issues are public. Only share links you are happy for anyone to open, and only for your own story."}
+  - type: input
+    id: event
+    attributes: {label: Which event, and which year?}
+    validations: {required: true}
+  - type: input
+    id: post
+    attributes: {label: Link to what you wrote}
+    validations: {required: true}
+  - type: textarea
+    id: helped
+    attributes: {label: What helped you most?}
+  - type: input
+    id: links
+    attributes: {label: Profiles you want shown, description: LinkedIn, GitHub, LeetCode or your own site. Leave empty for none.}
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Permission
+      options:
+        - {label: This is my own story and you can link to it., required: true}

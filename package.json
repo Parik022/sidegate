@@ -1,0 +1,14 @@
+{
+  "name": "sidegate",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "build": "python3 data/make_data.py",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "nodemailer": "^9.0.0",
+    "pg": "^8.16.0"
+  }
+}

@@ -1,0 +1,326 @@
+"""Longer details for the event, story and resource pages. Written by hand from the sources listed on each event.
+
+rounds:  (title, what happens)       prizes, tips: short sentences
+team, cost: one line                 learn: which resource sets fit the event
+own:     resources made for this event (title, url, why)
+"""
+
+EVENTS = {
+"flipkart-grid": dict(
+    about="Flipkart's yearly hiring challenge for engineering students, with tracks in software development, AI engineering and data science.",
+    team="You register alone. Finalists are put in teams of four.", cost="Free",
+    rounds=[("Profile screening", "Flipkart looks at your marks, projects and achievements."),
+            ("Coding test", "90 minutes online and proctored. The 2025 test had three questions."),
+            ("Case study", "Build and submit a working solution to a Flipkart business problem."),
+            ("National finals", "The top 48, 16 from each track, build a prototype live at Flipkart's office in Bengaluru. Travel and stay are paid.")],
+    prizes=["Interviews for internships and full-time roles.", "The 2025 finals gave 6 lakh rupees in vouchers across six teams. No prize money was announced for 2026."],
+    tips=["Keep your resume and coding profiles tidy before June, since the first cut is your profile.", "Practise three questions in 90 minutes, mainly graphs, greedy, strings and arrays.", "For the case study, list every requirement in the problem PDF before you build."],
+    learn=["dsa", "ml", "build"],
+    own=[("GRiD past questions", "https://github.com/cu-sanjay/Flipkart-GRiD-8.0-2026", "A student-made collection of earlier coding questions, sorted by topic."),
+         ("How to win Flipkart GRiD", "https://unstop.com/blog/how-to-win-flipkart-grid", "Unstop's guide to the rounds.")]),
+"amazon-ml-challenge": dict(
+    about="A three-day machine learning contest on real Amazon product data.",
+    team="2 to 4 people. Cross-college teams are allowed.", cost="Free",
+    rounds=[("Register", "Make an AWS Builder Center profile first, then register your team on Unstop."),
+            ("72-hour hackathon", "The problem and data come out on day one. You get up to five submissions a day on a live leaderboard."),
+            ("Top 100 check", "Shortlisted teams send their method, model design and features."),
+            ("Grand finale", "The top 10 teams present online to Amazon scientists.")],
+    prizes=["1 lakh, 75,000 and 50,000 rupees for the top three teams.", "The top 50 teams get interviews for Applied Scientist Intern."],
+    tips=["A private leaderboard decides the final rank, so don't tune only for the public one.", "Practise on large e-commerce datasets on Kaggle.", "Keep a log of every submission and what changed."],
+    learn=["ml"],
+    own=[("6th place code, 2024", "https://github.com/arnav10goel/Amazon-ML-Challenge-24", "Team DBkaScam's full approach with results for each model they tried."),
+         ("2024 dataset on Kaggle", "https://www.kaggle.com/datasets/abhishekgautam12/amazon-ml-challenge-2024", "The real data from that year, to practise on."),
+         ("A 2026 team's notes", "https://builder.aws.com/content/3JxoSEVZfIc0XliiDHGIbug8qME/resolving-12-million-business-records-in-72-hours-our-amazon-ml-challenge-2026-journey", "How a top 9 percent team spent the 72 hours.")]),
+"amazon-ml-summer-school": dict(
+    about="Four weekends of free online machine learning classes by Amazon scientists. The top 3,000 applicants get seats.",
+    team="Alone", cost="Free, with no stipend",
+    rounds=[("Apply", "Send a one-page resume and a 500-word statement of purpose."),
+            ("Test", "60 minutes: 20 multiple choice questions and two coding questions."),
+            ("Classes", "Eight modules over four weekends in July, each with a live Q&A.")],
+    prizes=["A letter from Amazon when you finish.", "No interview or internship is promised."],
+    tips=["Study probability, statistics and linear algebra first.", "Practise easy and medium coding questions.", "Put at least one machine learning project on your resume."],
+    learn=["ml", "probability", "dsa"], own=[]),
+"tcs-codevita": dict(
+    about="TCS's worldwide coding contest, open to science and engineering students of any year.",
+    team="Alone, as far as we could find", cost="No fee listed",
+    rounds=[("MockVita", "Practice rounds to get used to the platform."),
+            ("Round 1", "Three hours. Solving one problem is enough to move on."),
+            ("Round 2", "Three hours, with a harder set."),
+            ("Final", "About the top 25 solve problems at a TCS campus in India.")],
+    prizes=["20,000 US dollars shared by the top three.", "The top three also get a chance at a TCS research internship."],
+    tips=["You can use C, C++, Java or Python.", "It is open book, but you must declare the exact link of any code you take from the web.", "Learn the platform in MockVita, because sessions time out after 15 minutes of no activity."],
+    learn=["dsa"],
+    own=[("Past CodeVita questions", "https://unstop.com/blog/tcs-codevita-previous-year-questions/amp", "Questions from earlier seasons with answers.")]),
+"hackwithinfy": dict(
+    about="Infosys's coding contest for pre-final years, and a route to its Specialist Programmer role.",
+    team="Alone. Infosys forms the teams for the finale.", cost="Free",
+    rounds=[("Round 1", "A three-hour online coding test in March."),
+            ("Round 2", "A three-hour coding test in person, in April or May."),
+            ("Grand finale", "The top 100 meet in November for four days, with a 40-hour hackathon.")],
+    prizes=["3,300, 1,650 and 1,100 US dollars for the top three teams in 2026.", "Interviews for Specialist Programmer and other roles."],
+    tips=["Registration goes through your placement officer. If your college isn't sharing the link, write to hackwithinfy@infosys.com.", "Expect contest-style questions with large inputs, so practise efficient solutions.", "Write clean code. Efficiency and test cases both count."],
+    learn=["dsa"],
+    own=[("Sample questions from Infosys", "https://www.infosys.com/careers/hackwithinfy/2024/images/sample-questions_hwi.pdf", "The official sample paper."),
+         ("Past questions and answers", "https://prepinsta.com/hackwithinfy/", "Worked questions from earlier years.")]),
+"adobe-university-hackathon": dict(
+    about="Adobe's hackathon for engineering students of any year or branch.",
+    team="2 or 3 people from the same college", cost="Free",
+    rounds=[("Online test", "60 minutes: 15 multiple choice questions and two coding questions."),
+            ("Case study", "45 minutes on the year's theme. In 2026 it was AI agents and brand visibility."),
+            ("Build", "About two weeks to build your solution and submit the code."),
+            ("Prototype", "The team leader submits the working prototype."),
+            ("Grand finale", "Present to Adobe's leaders in Noida. Travel and stay are paid.")],
+    prizes=["A MacBook Pro for each member of the winning team.", "A chance at internship interviews for the top 50. In 2026 this was for 2028 graduates."],
+    tips=["Everyone in the team should be comfortable with data structures for the first test.", "Read a few recent papers or posts on the theme before the case study.", "Write notes as you build, so the presentation is quick to make."],
+    learn=["dsa", "ml", "build"],
+    own=[("GenSolve 2024 round 2 code", "https://github.com/Jarviss77/Adobe-Gensolve", "The winning team's code for the shape problem."),
+         ("GenSolve 2024 finale code", "https://github.com/0mBudsMann/GameSense-Adobe", "The winning sports video project."),
+         ("Their round 2 demo video", "https://youtu.be/0-AD3taWdGs", "See what a winning demo looks like.")]),
+"ey-techathon": dict(
+    about="EY's yearly tech challenge. The 2026–27 theme is voice-first AI for businesses, workers and citizens.",
+    team="1 to 5 people. Cross-college teams are allowed.", cost="",
+    rounds=[("Send an idea", "8 December 2026 to 17 January 2027. Pick one of three problems and send a proposal. You can edit it until the deadline."),
+            ("Build the solution", "26 January to 28 February 2027, for shortlisted teams."),
+            ("Grand finale", "15 March 2027, in person, in front of a jury.")],
+    prizes=["3 lakh rupees for the winners and 2 lakh for the runners-up.", "A people's choice award, voted among the top 10 ideas.", "National finalists may be considered for interviews."],
+    tips=["Cover the four things they ask for: the problem, the solution, key features and how you will build it.", "Send an early version, then improve it before the deadline.", "Pick the problem where you can talk to a real user."],
+    learn=["build", "ml"], own=[]),
+"quantile": dict(
+    about="A quant contest by IQCS with IIT Kanpur's Programming Club, where problems have no answer key. You work out how a hidden system behaves and are scored on your decisions.",
+    team="Alone", cost="Free",
+    rounds=[("Spark", "17 January 2027, online."), ("Orbit", "February 2027, at IIT centres."), ("Nova", "The final, in March 2027 at IIT Kanpur.")],
+    prizes=["A prize pool of 2.5 lakh rupees.", "Sponsors include Jane Street and Optiver."],
+    tips=["You don't need a finance background.", "Contest or olympiad practice helps more than old papers.", "Practise expected value and betting games."],
+    learn=["probability", "quant"], own=[("Apply to Quantile 2027", "https://quantile.iqcs.in/apply", "The official application page.")]),
+"hackon-with-amazon": dict(
+    about="Amazon's hackathon for second and third years, ending with a final in front of Amazon's leaders.",
+    team="2 or 3 people. Cross-college teams are allowed.", cost="Free",
+    rounds=[("Coding challenge", "100 minutes, alone and proctored. Every member of the team must clear it."),
+            ("48-hour hackathon", "Online, in mid June. Submit a document, a demo video and a working prototype."),
+            ("Mentorship", "Selected teams work with Amazon engineers for a week."),
+            ("Grand finale", "In person in July, in front of a jury from AWS, Amazon Devices and Amazon Pay.")],
+    prizes=["1 lakh, 75,000 and 50,000 rupees for the top three teams.", "Awards for the top 75 coders and top 50 women coders.", "Interview chances and mentoring."],
+    tips=["Pick teammates who can clear the coding round, because one miss ends it for everyone.", "Revise arrays, trees, graphs and dynamic programming, plus the basics of language models.", "Start the demo video and document early in the 48 hours."],
+    learn=["dsa", "build", "ml"], own=[("Unstop's HackOn guide", "https://unstop.com/blog/hackon-with-amazon", "Rounds, dates and rules for 2026.")]),
+"smart-india-hackathon": dict(
+    about="The government's national hackathon. Student teams solve problems set by ministries and other organisations.",
+    team="Six people from one college, with at least one woman", cost="Free. Don't pay any site that offers to confirm a seat.",
+    rounds=[("College hackathon", "Your college runs its own round and nominates its best teams, about 30."),
+            ("Idea submission", "Nominated teams send their idea on the official portal. In 2026 this closed on 9 October."),
+            ("Grand finale", "Shortlisted teams build for 36 hours at a host college in December.")],
+    prizes=["Cash prizes of about one lakh rupees per problem in 2025. Later years are not confirmed."],
+    tips=["Ask your college's SIH contact about the internal round in August.", "Choose a problem close to something you have already built.", "Finish one complete flow before adding features, and prepare an offline demo."],
+    learn=["build"],
+    own=[("Official SIH portal", "https://sih.gov.in", "Problem statements and results."),
+         ("E-Zero, the 2023 winner's code", "https://github.com/kulkarnishub377/e_waste", "Shubham Kulkarni's e-waste project.")]),
+"summer-of-bitcoin": dict(
+    about="A summer program where students work on open source Bitcoin projects, with a developer track and a design track.",
+    team="Alone", cost="Free",
+    rounds=[("Apply", "By mid February, with your portfolio and open source work."),
+            ("Challenges", "Weekly coding or design challenges until about 20 March."),
+            ("Proposal", "Project ideas come out by the end of March. Proposals are due about 20 April.")],
+    prizes=["A summer of mentored work on a real Bitcoin project."],
+    tips=["Learn how Bitcoin works before the challenges start.", "Pick a project idea that fits what you already know.", "Start contributing before results, because it counts in selection."],
+    learn=["opensource"],
+    own=[("Learn Me a Bitcoin", "https://learnmeabitcoin.com", "The clear guide a selected student used."),
+         ("How the program works", "https://guide.summerofbitcoin.org/about/how-it-works", "The official guide with dates.")]),
+"flipkart-girls-wanna-code": dict(
+    about="Flipkart's learning program for women in engineering, with a route to internships.",
+    team="Alone", cost="Free",
+    rounds=[("Profile screening", "Marks, achievements and overall profile."),
+            ("Coding test", "Three questions in 90 minutes, on a laptop or desktop."),
+            ("Scholar cohort", "Classes, assignments and live sessions with Flipkart engineers. The top 200 get mentors."),
+            ("Networking", "Top performers visit Flipkart's office in Bengaluru."),
+            ("Internship interviews", "Online, for those who qualify.")],
+    prizes=["A chance at SDE internships.", "Mentors for the top 200."],
+    tips=["The test takes Go, Java, C or C++, so practise in one of those.", "Check your academic details twice, because errors can disqualify you."],
+    learn=["dsa"], own=[]),
+"google-summer-of-code": dict(
+    about="Google pays new contributors to work on open source projects with a mentor.",
+    team="Alone", cost="Free",
+    rounds=[("Find a project", "Organisations are announced in February. Pick one and start with small fixes."),
+            ("Write a proposal", "Applications are open from 15 to 30 March 2027."),
+            ("Code with a mentor", "Selected contributors work through the summer.")],
+    prizes=["A stipend from Google.", "Merged code in a project people use."],
+    tips=["Talk to the community well before March.", "Get at least one small change merged before you apply.", "Show a draft of your proposal to a mentor early."],
+    learn=["opensource"],
+    own=[("Writing a proposal", "https://google.github.io/gsocguides/student/writing-a-proposal", "The official contributor guide."),
+         ("Google's advice for applicants", "https://developers.google.com/open-source/gsoc/help/student-advice", "Short and practical."),
+         ("Accepted proposals, 2025", "https://github.com/SammanSarkar/GSoC_archive_2025", "43 real proposals that were accepted.")]),
+"lfx-mentorship": dict(
+    about="Paid mentorships on Linux Foundation projects, including many CNCF projects such as Kubernetes. There are three terms a year.",
+    team="Alone", cost="Free",
+    rounds=[("Pick a project", "Projects for the next term are listed on the LFX site."),
+            ("Apply", "Send a resume and cover letter, plus any task the project sets."),
+            ("Work with a mentor", "Terms run from March to May, June to August and September to November.")],
+    prizes=["A stipend.", "A mentor from the project."],
+    tips=["Join the project's Slack and say hello to the mentors before you apply.", "Start with small issues.", "If you are rejected, use the feedback in the next term."],
+    learn=["opensource"],
+    own=[("CNCF's LFX guide", "https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship", "Terms, eligibility and past projects.")]),
+"jpmorgan-code-for-good-india": dict(
+    about="A hackathon where student teams build for non-profits, with JPMorgan engineers as mentors.",
+    team="4 to 6 people, chosen by JPMorgan", cost="Free",
+    rounds=[("Apply", "A one-page resume on JPMorgan's careers site. Each city's form is open only for about three days."),
+            ("Coding test", "About 90 minutes on HackerRank, with three easy to medium questions."),
+            ("Video interview", "Two or three recorded questions about you. You get two minutes for each answer."),
+            ("Skills form", "Shortlisted students list what they can build with, so teams are balanced."),
+            ("Hackathon", "Build for a non-profit in about 24 hours, in person, then pitch to the judges.")],
+    prizes=["Internship and full-time offers for strong performers. Mentors' feedback counts as much as winning."],
+    tips=["Learn what each teammate is good at before choosing tools.", "Speak up and listen. Mentors watch how you work with others.", "Push to GitHub often, and keep the demo inside the time limit."],
+    learn=["dsa", "build"],
+    own=[("A past team's code", "https://github.com/IndiaCFG2/team-24", "One India team's hackathon repo.")]),
+"imc-prosperity": dict(
+    team="Up to five people under the 2025 rules", cost="Free",
+    rounds=[("Tutorial", "Try the platform and sample data."),
+            ("Five rounds in about two weeks", "New products appear each round. You upload an improved Python bot and answer a manual puzzle.")],
+    prizes=["Cash prizes for the top teams. Second place in 2024 took home 10,000 US dollars."],
+    tips=["Prepare a backtester and a way to see the order book before it starts.", "Practise on last year's public data.", "Improve a strategy that works instead of starting again each round."],
+    learn=["quant", "probability"],
+    own=[("2nd place write-up, 2025", "https://github.com/TimoDiehm/imc-prosperity-3", "Every round explained, written for beginners too."),
+         ("2nd place write-up, 2024", "https://github.com/ericcccsliu/imc-prosperity-2", "Code, tools and research notes."),
+         ("Open source backtester", "https://github.com/jmerle/imc-prosperity-3-backtester", "Test your bot on your own laptop.")]),
+"worldquant-iqc": dict(
+    team="1 to 4 people from the same university", cost="Free",
+    rounds=[("Stage 1", "March to May, online. Build signals and climb the leaderboard."), ("Stage 2", "National rounds, May to July."), ("Global final", "In person, in September. The 2026 final was in Singapore.")],
+    prizes=[], tips=["Start from a simple idea you can explain.", "Use different kinds of data, not only price.", "Finish making your team before the May deadline, when teams lock."],
+    learn=["quant", "probability"],
+    own=[("Learn2Quant", "https://www.worldquant.com/learn2quant/", "WorldQuant's own free lessons."),
+         ("101 Formulaic Alphas", "https://arxiv.org/pdf/1601.00991", "Real examples of trading signals written as formulas.")]),
+"quantstorm": dict(
+    team="", cost="", rounds=[("Bot round", "Write one Python file that plays a pricing and bidding game against other bots."), ("Live round", "At IIT Bombay.")],
+    prizes=["Sponsors in 2026 included Jane Street, Optiver and QRT."],
+    tips=["The organisers say a bot that bids well beats one that only prices well.", "Test against the sample bots before you submit, because the final upload is one time only.", "Only Python's standard library is allowed."],
+    learn=["probability", "quant"],
+    own=[("Official 2026 problem and starter code", "https://github.com/vishwasmiddha/quantstorm-ps", "The rulebook, sample bots and a backtester.")]),
+"quantitative-code-conflux": dict(
+    team="1 to 3 people", cost="", rounds=[("Online round", "From September."), ("Final", "At Techfest, IIT Bombay, in December.")],
+    prizes=[], tips=["Practise both contest coding and probability."], learn=["dsa", "probability"], own=[]),
+"national-probability-challenge": dict(
+    team="Alone at first, then teams of up to three in the final", cost="",
+    rounds=[("Online test", "Probability questions. No coding needed."), ("Final", "At Techfest, IIT Bombay, in December.")],
+    prizes=[], tips=["Go through one full probability course, then do puzzles against a clock."], learn=["probability"], own=[]),
+"numerai": dict(
+    team="Alone", cost="Free. Staking money is optional and you can lose it.",
+    rounds=[("Get the data", "Numerai gives you free, cleaned market data."), ("Train a model", "Use any method you like."), ("Submit predictions", "New rounds open through the year.")],
+    prizes=["Payouts only if you stake its cryptocurrency."], tips=["Start with the official notebook and submit without staking."], learn=["ml", "quant"],
+    own=[("Official example notebooks", "https://github.com/numerai/example-scripts", "Hello Numerai builds your first model."), ("Numerai docs", "https://docs.numer.ai/", "Rules and scoring.")]),
+"iicpc-global-codefest": dict(
+    about="A large competitive programming contest, with an on-site final in Chennai.", team="", cost="",
+    rounds=[("Prelims", "31 January 2027, online."), ("Finals", "9 to 12 April 2027, in Chennai.")],
+    prizes=[], tips=["Do two or three timed contests a week in January.", "After each one, solve the problems you missed."], learn=["dsa"],
+    own=[("Register for CodeFest", "https://codefest.iicpc.com/register", "The official registration page."), ("Announcement on Codeforces", "https://codeforces.com/blog/entry/159985", "Rounds, dates and discussion.")]),
+"tcs-hackquest": dict(rounds=[], prizes=[], tips=["Practise web security and basic cryptography first.", "Write down how you solve each challenge."], learn=["security"], own=[], team="", cost=""),
+"tata-imagination-challenge": dict(about="Tata's yearly contest for new ideas, open to any student in India.", rounds=[], prizes=["In 2021, winners got 2 lakh rupees and an interview with Tata Administrative Services."], tips=["Test your idea on friends before you record the pitch.", "Expect to record the video more than once."], learn=["case"], own=[("Official page", "https://www.tata.com/tic", "Dates and rules.")], team="", cost=""),
+"ams-ascent": dict(rounds=[], prizes=[], tips=["Know C++ memory, templates and concurrency well, not only algorithms."], learn=["cpp", "dsa"], own=[], team="", cost=""),
+}
+
+# Resource sets used across events: (title, url, why)
+SETS = {
+"dsa": ("Coding contests and data structures", [
+    ("CSES problem set", "https://cses.fi/problemset/", "300 or so problems in a good order. Start here."),
+    ("USACO Guide", "https://usaco.guide/", "Free lessons from bronze to platinum, with practice for each topic."),
+    ("Competitive Programmer's Handbook", "https://cses.fi/book/book.pdf", "A short free book that covers most contest topics."),
+    ("CP-Algorithms", "https://cp-algorithms.com/", "Clear explanations with code. Use it to look things up."),
+    ("YouKn0wWho's topic list", "https://youkn0wwho.academy/topic-list", "A long list of topics with problems, for after the basics."),
+    ("NeetCode roadmap", "https://neetcode.io/roadmap", "Interview-style topics in order, useful for company tests.")]),
+"ml": ("Machine learning", [
+    ("Google's Machine Learning Crash Course", "https://developers.google.com/machine-learning/crash-course", "The basics in about 15 hours."),
+    ("Kaggle Learn", "https://www.kaggle.com/learn", "Short lessons where you code from the first page."),
+    ("Practical Deep Learning", "https://course.fast.ai/", "fast.ai's free course. You train real models early.")]),
+"probability": ("Probability", [
+    ("Harvard Stat 110", "https://stat110.hsites.harvard.edu/", "Free lectures, problems and the full book."),
+    ("Brainstellar", "https://brainstellar.com/", "Probability puzzles like the ones in quant interviews."),
+    ("Jane Street puzzles", "https://www.janestreet.com/puzzles/", "One new puzzle a month, with an archive.")]),
+"quant": ("Quant and trading", [
+    ("Learn2Quant", "https://www.worldquant.com/learn2quant/", "Free lessons on finding trading signals."),
+    ("Prosperity 2025 write-up", "https://github.com/TimoDiehm/imc-prosperity-3", "Market making and arbitrage explained with a real contest."),
+    ("Numerai examples", "https://github.com/numerai/example-scripts", "Build a first model on market data.")]),
+"opensource": ("Open source", [
+    ("First Contributions", "https://github.com/firstcontributions/first-contributions", "Make your first pull request in a few minutes."),
+    ("How to contribute", "https://opensource.guide/how-to-contribute/", "How to find a project and talk to its maintainers."),
+    ("GSoC contributor guide", "https://google.github.io/gsocguides/student/", "Useful for any program that asks for a proposal.")]),
+"build": ("Building at a hackathon", [
+    ("MLH hacker guide", "https://guide.mlh.io/", "What to do before, during and after."),
+    ("Zero to hero in 36 hours", "https://medium.com/@nicholasmwalsh/zero-to-hero-in-36-hours-a-hackathon-project-guide-e7aeb5989c74", "How to plan a project for a short build."),
+    ("Eight tips for a good demo", "https://medium.com/@hackupstate/8-tips-to-a-successful-hackathon-demo-and-presentation-4d1ae83415ad", "Presenting to judges.")]),
+"security": ("Security", [
+    ("picoCTF", "https://picoctf.org/", "Beginner challenges, open all year."),
+    ("OverTheWire", "https://overthewire.org/wargames/", "Learn Linux and security one level at a time."),
+    ("Web Security Academy", "https://portswigger.net/web-security", "Free labs on web attacks.")]),
+"cpp": ("C++ and systems", [
+    ("LearnCpp", "https://www.learncpp.com/", "A full free course."),
+    ("cppreference", "https://en.cppreference.com/", "The reference to check details.")]),
+"case": ("Case contests", [
+    ("11 tips for case contests", "https://unstop.com/blog/the-only-11-tips-you-need-to-crack-case-competitions-by-ankit-thakur-from-xlri-part-ii", "From a student who has done many."),
+    ("How to win a case contest", "https://insideiim.com/amp/case-competitions-the-winning-strategy", "A simple way to structure your answer.")]),
+}
+
+# Used when an event has no list of its own.
+SETS_FOR_TYPE = {"Hackathon": ["build", "dsa"], "Coding contest": ["dsa"], "Quant": ["probability", "quant"],
+                 "Open source": ["opensource"], "Student program": ["dsa"], "Case or quiz": ["case"]}
+SETS_FOR_EVENT = {"meesho-dice-challenge": ["build", "ml"], "et-ai-hackathon": ["ml", "build"], "razorpay-ai-buildathon": ["ml", "build"],
+                  "build-for-ai-hackathon": ["ml", "build"], "google-s-big-code": ["dsa"], "tata-crucible-campus-quiz": [], "zs-campus-beats": ["case", "ml"]}
+
+# Longer story pages, keyed by the link to the original. Sections: (heading, points)
+STORIES = {
+"https://medium.com/nybles/adobe-gensolve-hackathon-fryday-all-india-winners-d426124ebf45": [
+    ("The problem", ["Round 2, Curvetopia: straighten hand-drawn curves, find their line of symmetry and complete hidden shapes.",
+                     "Finale, GameSense: read a sports video and work out players, shots and scores."]),
+    ("What they built", ["For shapes, they combined curve fitting with classic image matching methods.",
+                         "For the finale, they trained their own object detection model on a GPU borrowed from their college.",
+                         "It handled a 10-second clip in about two minutes, when other teams took 20 to 30."]),
+    ("How the rounds went", ["A coding screen came first, then the build round.", "A surprise interview with Adobe scientists picked the top six teams.",
+                             "In Noida, each team had 8 minutes to present and 7 for questions."]),
+    ("What they got", ["MacBook Airs, an Amazon Echo and Creative Cloud, plus internship offers without a further interview."]),
+    ("Their advice", ["Ask your college for a real GPU.", "Go to professors when a research problem gets stuck.", "Read papers for the basics, so you can change a method to fit.", "Write notes all the way through."])],
+"https://shubhamkulkarni.me/blog/sih-win-2023.html": [
+    ("What they built", ["E-Zero, a system that helps cities collect electronic waste.", "It had a working sensor as well as a website, so judges could see it react."]),
+    ("What worked", ["They finished one full flow first, then added to it.", "They dropped any feature that didn't answer the problem statement."]),
+    ("Their advice", ["Reread the problem statement often.", "Show hardware if you have it, since it lands faster than slides.", "Prepare a demo that works without internet.", "Make sure every teammate can explain the whole system."])],
+"https://github.com/arnav10goel/Amazon-ML-Challenge-24": [
+    ("The problem", ["Read a value such as weight or voltage from a product photo.", "There were about 230,000 training images and 130,000 test images."]),
+    ("What they built", ["Three routes that voted on each answer: a plain prompt, a prompt with examples and a fine-tuned model.",
+                         "The examples were picked from mistakes the model kept making.", "Rules at the end fixed fractions, ranges and units."]),
+    ("What the numbers showed", ["The best single route scored 70.9 on F1. Voting raised it to 71.8.", "Simple clean-up rules alone added about 3 points."]),
+    ("What to copy", ["Work on a small sample of the data first.", "Study the errors before trying a bigger model."])],
+"https://github.com/TimoDiehm/imc-prosperity-3": [
+    ("The contest", ["Five rounds over fifteen days, against more than 12,000 teams.", "Products grew from 3 to 15, including basket and option style ones."]),
+    ("How they prepared", ["They used the previous year's public data to set up and test everything before day one.", "They built their own dashboard, made for speed and not looks."]),
+    ("What they built", ["Bots for market making, arbitrage between related products and option trading.", "They tested with an open source backtester as well as the official site."]),
+    ("Good to know", ["They share their final code and explain every round, with links for beginners."])],
+"https://github.com/ericcccsliu/imc-prosperity-2": [
+    ("The contest", ["Fifteen days against more than 9,000 teams.", "They were third after round one and finished second."]),
+    ("What they built", ["Their own backtester, which replayed old data exactly as the contest would.", "A dashboard where one click lined up every chart to the same moment."]),
+    ("What worked", ["They noticed one steady market maker in the order book and used its price as the fair price.", "They made zero-profit trades to free up their position limit, which raised profit by about 3 percent."]),
+    ("What to copy", ["Build tools first.", "Look at the trades your bot didn't make."])],
+"https://medium.com/@harshitha.s.m.33/my-hackwithinfy-journey-part-1-the-qualifier-test-and-the-interview-26b5b12fdeaa": [
+    ("The test", ["Three problems in three hours."]),
+    ("The interview", ["Their written notes on each solution made the interview easier.", "They were selected for the Specialist Programmer role."]),
+    ("The finale", ["The top 100 met in Pune for a 40-hour hackathon. Part 2 of the story covers it."]),
+    ("Their advice", ["Note your approach while you solve.", "Keep code neat and commented.", "Treat the test as a puzzle, and work smart."])],
+"https://medium.com/@raviramgv/my-experience-with-amazon-ml-summer-school-2023-d99b7610fcda": [
+    ("The test in 2023", ["20 multiple choice questions and two coding questions in 75 minutes. In 2026 it was 60 minutes."]),
+    ("How they prepared", ["School and first-year engineering maths was enough for the questions.", "Easy and medium LeetCode problems on arrays and maths covered the coding part."]),
+    ("What came after", ["They finished the course and got a letter from Amazon, then a survey about job interest."])],
+"https://blog.summerofbitcoin.org/how-i-got-selected-in-summer-of-bitcoin25": [
+    ("The project", ["They were selected to work on Caravan, an open source Bitcoin project."]),
+    ("How they prepared", ["Read Grokking Bitcoin and the Learn Me a Bitcoin site.", "Did every assignment and asked a lot of questions on Discord."]),
+    ("Their advice", ["Choose a project you understand and care about.", "Start contributing early.", "Use more than one source until an idea makes sense."])],
+"https://medium.com/codess-cafe/desis-ascend-educare-program-2c3755e98fc1": [
+    ("Getting in", ["A letter of intent, then a timed online test on aptitude and data structures."]),
+    ("What happened", ["The program started in October 2021. Their group's project won first prize among second years."]),
+    ("Their advice", ["Write several drafts of the letter.", "Tell it as your own story.", "Practise aptitude questions against a clock."])],
+"https://bysaninavaneeth.medium.com/hackon-with-amazon-my-experience-fc270dc09684": [
+    ("How the rounds went", ["Teams had about 28 days to send ideas, and could send more than one.", "After the shortlist, they built a prototype with a demo video and a repo.", "The top 10 presented to the judges."]),
+    ("What they got", ["They missed the top three, but the author got an interview opportunity at Amazon."]),
+    ("Good to know", ["This was the 2021 format. It now starts with a coding test."])],
+"https://prathameshparit.medium.com/flipkart-grid-5-0-winning-experience-sde-track-e04004e2c22b": [
+    ("The problem", ["A fashion assistant that suggests outfits in a chat, using generative AI. It was one of three problems to choose from."]),
+    ("How the rounds went", ["Two online quizzes on computer science basics, databases and Flipkart itself. The second came without notice.", "Then under two weeks to build a prototype, slides and a demo video.", "Nine teams presented in Bengaluru in September, with questions from the judges."]),
+    ("Their advice", ["Write down everything the problem PDF asks for, then split it into small parts.", "Read the latest papers on each part, even as a beginner.", "If open source code doesn't run, build it from the paper.", "Update your teammates about twice a day.", "Practise the talk, and make slides that are easy to look at."]),
+    ("Good to know", ["This was the 2023 format. GRiD now starts with a profile check and a coding test."])],
+"https://unstop.com/blog/tata-imagination-challenge-winners/amp": [
+    ("What they proposed", ["Amirthavarshini: a community-built platform that helps people learn about government schemes.", "Sohan: wellness centres inside city schools, open when classes are over."]),
+    ("What worked", ["They asked earlier winners what a good pitch includes.", "They tested ideas on friends and changed them.", "When stuck between two ideas, they asked someone outside.", "They recorded the video pitch many times."]),
+    ("What they got", ["2 lakh rupees each and an interview with Tata Administrative Services."])],
+}
