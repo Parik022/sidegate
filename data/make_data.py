@@ -308,6 +308,7 @@ pages = {"index": ("home", "", f"{SITE}: off-campus routes into big companies", 
          "stories": ("stories", "", "Stories", "How people won, placed high or got in, with links to their full write-ups."),
          "login": ("login", "", "Sign in", "Keep your saved events on every device, and get an email before they close."),
          "account": ("account", "", "Your account", "Your saved events and reminders."),
+         "404": ("lost", "", "Page not found", INTRO),
          "resources": ("resources", "", "Resources", "Free places to learn and practise for hackathons, contests and student programs.")}
 for e in events:
     pages[e["id"]] = ("event", e["id"], e["name"], e["about"] or f"Dates and details for {e['name']}.")
@@ -326,6 +327,8 @@ for name, (page, ident, title, description) in pages.items():
     text = shell.replace("{search}", SEARCH if name == "index" else "")
     for key, value in dict(title=title if name == "index" else f"{title} | {SITE}", description=description, page=page, id=ident).items():
         text = text.replace("{" + key + "}", html.escape(value))
+    if name == "404":   # shown at any wrong address, however deep
+        text = text.replace("<head>\n", '<head>\n<base href="/">\n')
     (PUBLIC / f"{name}.html").write_text(text)
 print(len(pages), "pages")
 

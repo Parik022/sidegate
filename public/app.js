@@ -7,7 +7,8 @@
      flipkart-grid-resources.html    its resources
      story-prathamesh-parit.html     one story
      stories.html, resources.html    everything in one place
-     login.html, account.html        signing in, and what is kept        */
+     login.html, account.html        signing in, and what is kept
+     404.html                        shown at any wrong address          */
 {
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const $ = id => document.getElementById(id);
@@ -379,6 +380,8 @@ async function startAccounts() {
   if (PAGE === "account") drawAccount();
 }
 
+const lostPage = () => `${head([], "Page not found")}<main><section class="part first"><div class="wrap"><p class="lead">The address may be mistyped, or the page may have moved.</p><p class="buttons"><a class="btn big" href="events.html">See all events</a></p></div></section></main>`;
+
 const loginPage = () => `${head([], "Sign in")}<main><section class="part first"><div class="wrap split" id="login"></div></section></main>`;
 let sentTo = "";
 function drawLogin() {
@@ -509,11 +512,11 @@ if (PAGE === "events") filtersFromAddress();
 $("page").innerHTML = {
   home: homePage, events: eventsPage, stories: storiesPage, resources: resourcesPage,
   event: () => eventPage(theEvent), "event-stories": () => eventStoriesPage(theEvent), "event-resources": () => eventResourcesPage(theEvent),
-  story: () => storyPage(theStory), login: loginPage, account: accountPage,
+  story: () => storyPage(theStory), lost: lostPage, login: loginPage, account: accountPage,
 }[PAGE]();
 countSaved();
 $("checked").textContent = `Last checked ${day(DATA.checked)}.`;
-const section = PAGE === "story" || PAGE === "stories" ? "stories" : PAGE === "resources" ? "resources" : ["home", "login", "account"].includes(PAGE) ? "" : "events";
+const section = PAGE === "story" || PAGE === "stories" ? "stories" : PAGE === "resources" ? "resources" : ["home", "lost", "login", "account"].includes(PAGE) ? "" : "events";
 document.querySelector(`[data-nav="${section}"]`)?.setAttribute("aria-current", ["events", "stories", "resources"].includes(PAGE) ? "page" : "true");
 
 $("page").addEventListener("click", ev => {
