@@ -394,7 +394,8 @@ let sentTo = "";
 function drawLogin() {
   const n = saved.length;
   $("login").innerHTML = `${sentTo ? `<div id="link-sent" tabindex="-1"><h2>Check your inbox</h2><p class="lead">We sent a link to <b>${esc(sentTo)}</b>. Open it to finish signing in. It works for 30 minutes.</p>
-      <p class="lead">Not there? Look in spam, or <button class="linkish" id="again">try another address</button>.</p></div>`
+      <p class="lead"><b>Not there in a minute? Look in spam</b> and press "Not spam", so your reminders reach your inbox too.</p>
+      <p><button class="linkish" id="again">Use another address</button></p></div>`
     : me ? `<div><h2>You're signed in</h2><p class="lead">As ${esc(me.email)}.</p><p class="buttons"><a class="btn big" href="account.html">Go to your account</a></p></div>`
     : `<form id="login-form"><h2>Get a sign-in link by email</h2><p class="lead">There's no password. The first time, this makes your account.</p>
       <label for="l-email">Your email</label><input id="l-email" type="email" autocomplete="email" required maxlength="254" aria-describedby="l-said">
