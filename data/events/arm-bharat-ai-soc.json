@@ -1,0 +1,88 @@
+{
+  "name": "Bharat AI-SoC Challenge by Arm",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "Five months with Arm and IIT Delhi, and a chance of a trip to the UK",
+  "about": "Make an AI model run on a phone or a small board, without the internet, for a real problem in India. Arm runs it with IIT Delhi, the government's Chips to Startup program and Meta.",
+  "who": "Indian citizens: students in any year, and people with jobs",
+  "years": [1, 2, 3, 4],
+  "team": "One to three people. A student team comes from one college, with a teacher as mentor and the college's nomination.",
+  "cost": "Free",
+  "months": [9],
+  "before": [
+    ["opens", "2026-09-19"],
+    ["closes", "2026-10-19"],
+    ["First version due", "2026-11-25"],
+    ["Proof of concept due", "2027-02-05"],
+    ["Finals", "2027-02-15", "2027-02-16"]
+  ],
+  "last": "Closed 19 Oct 2026, finals 15 to 16 Feb 2027",
+  "official": "https://arm-education.github.io/Arm-Developer-Labs/Bharat_AI_SoC_2026_27.html",
+  "check": {
+    "url": "https://arm-education.github.io/Arm-Developer-Labs/Bharat_AI_SoC_2026_27.html",
+    "on": "2026-12-28",
+    "open": "The 2026 to 2027 round is running, with 106 teams left. Arm hasn't said when the next one opens."
+  },
+  "sources": ["https://arm-education.github.io/Arm-Developer-Labs/Bharat_AI_SoC_2026_27.html"],
+  "rounds": [
+    ["Register", "The team leader signs up and picks one of five problems, such as spotting crop disease or phone scams."],
+    ["First version", "About five weeks. Send a report, your code and a demo. 106 teams went on in 2026."],
+    ["Proof of concept", "About seven weeks, with mentors."],
+    ["Finals", "A live demo online and questions from the jury. One winner for each problem."]
+  ],
+  "prizes": [
+    "A cash award from IIT Delhi for each winning team. It was ₹1 lakh in the first round.",
+    "A chance of a trip to the UK for one leader in each winning team.",
+    "Certificates for everyone who finishes."
+  ],
+  "tips": [
+    "You need an Arm device: an Android phone or a Raspberry Pi 5 is enough.",
+    "Learn to run a small Llama model on the device first. Every problem in 2026 asked for one.",
+    "Find your teacher mentor early, because the college has to nominate you."
+  ],
+  "learn": ["ml", "hardware"],
+  "people": [
+    {
+      "name": "Shresh Parti, Rushil Jain and Sriprahlad Mukunthan",
+      "short": "team Velocity Gate",
+      "when": "2026",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won their problem in second year, from NITK Surathkal",
+      "hook": "Controlled a video player with hand gestures, on a small NVIDIA board.",
+      "did": [
+        "Controlled a video player with hand gestures, on a small NVIDIA board.",
+        "Used a ready model to find the hand, and wrote the control part themselves.",
+        "Went from 340 entries to the last six for their problem, then won it."
+      ],
+      "story": "https://www.thehansindia.com/karnataka/nitk-surathkal-team-wins-bharat-ai-soc-student-challenge-1076445",
+      "told": "in The Hans India",
+      "links": [],
+      "sections": [
+        [
+          "How it went",
+          [
+            ["Five weeks online", "340 entries came in from across India. A professor from their college was their mentor."],
+            ["Final round", "Six teams were left for each problem."],
+            ["The award, 14 May 2026", "At Arm's lab in Bengaluru, with ₹1 lakh for the team."]
+          ],
+          "steps"
+        ],
+        [
+          "What to copy",
+          [
+            "Use a model that exists, such as MediaPipe for hands, and spend your time on making it work well on the board.",
+            "Second year is not too early. All three were in their fourth semester."
+          ],
+          "tips"
+        ],
+        [
+          "Good to know",
+          [
+            "This was the first round, for students only. The one that opened in September 2026 also takes people with jobs, and asks for a language model on the device."
+          ]
+        ]
+      ]
+    }
+  ]
+}

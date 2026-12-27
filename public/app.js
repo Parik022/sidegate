@@ -193,7 +193,10 @@ const tear = (top, big, cls = "") => `<p class="tear ${cls}${String(big).length 
 const storyTear = (p, cls) => tear(p.when, p.got, cls);
 function tearOff(e, cls = "") {
   const a = announced(e), month = mainMonth(e), page = (top, big) => tear(top, big, cls);
-  if (a) return page(MONTHS[a.iso.slice(5, 7) - 1].slice(0, 3), +a.iso.slice(8));
+  if (a) {
+    const what = !cls ? "" : a.what === "opens" || a.what === "closes" ? `${verb(a.what)} ` : a.on && !a.noEnd ? "Until " : "Starts ";     // only the big one has room for it
+    return page(what + MONTHS[a.iso.slice(5, 7) - 1].slice(0, 3), +a.iso.slice(8));
+  }
   return month ? page(e.unsure ? "Last ran" : "Expected", MONTHS[month - 1].slice(0, 3)) : page("Open", 365);
 }
 
@@ -504,7 +507,7 @@ function calendarLink(e) {
 
 function eventPage(e) {
   const all = calendar.flatMap(c => inOrder(EVENTS.filter(x => mainMonth(x) === c.month))), at = all.indexOf(e);
-  const src = [...new Map(e.sources.map(u => [host(u), u]))].map(([h, u]) => link(u, h)).join(", ");
+  const src = [...new Map(e.sources.filter(u => u !== e.check?.url).map(u => [host(u), u]))].map(([h, u]) => link(u, h)).join(", ");
   const who = [e.who, e.group && `For ${e.group}`, e.women && !/wom[ae]n/i.test(e.who) && "Women only", e.colleges && !/college/i.test(e.who) && "Selected colleges only"].filter(Boolean).join(". ");
   return `${head(eventTrail(e), esc(e.name), e.about || tags(e),
       `<div class="buttons">${e.official ? link(e.official, "Go to the event's page", "btn big") : `<a class="btn big" href="${e.id}-resources.html">See the resources</a>`}${saveButton(e, "btn big line")}</div><p class="remind-one" id="remind-one"></p>`, tearOff(e, "big-tear"))}

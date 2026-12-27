@@ -1,0 +1,39 @@
+{
+  "name": "SOZO by Honda",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "A Honda interview chance, and ₹3 lakh for the top three",
+  "about": "Honda's software company in India runs it with T-Hub. You pass an online test, then build a phone app in eight hours at IIT Hyderabad.",
+  "who": "Third and final years from any college in India",
+  "years": [3, 4],
+  "team": "Three people. Colleges can mix.",
+  "cost": "Free",
+  "months": [1],
+  "dates": [
+    ["opens", "2026-12-24"],
+    ["closes", "2027-01-03"],
+    ["Hackathon", "2027-01-09"]
+  ],
+  "picked": true,
+  "note": "Register by 3 January. The online test stays open until the 4th, and each person takes it alone in one sitting.",
+  "official": "https://www.t-hub.co/sozo",
+  "check": {
+    "url": "https://www.t-hub.co/sozo",
+    "on": "2026-12-28",
+    "open": "T-Hub's page says the test is open until 4 January. The last day to register and the interview chance come from a list of hackathons."
+  },
+  "sources": ["https://hirastra.com/hackathons"],
+  "rounds": [
+    ["Register", "One of you signs up the team on Unstop."],
+    ["Online test", "Aptitude, reasoning and coding, in under an hour with the camera on. The three scores are added up."],
+    ["Top 25 teams", "Told by 5 January."],
+    ["Hackathon, 9 January", "At IIT Hyderabad. The problem is given at 10 in the morning, and you show a working phone app that evening."]
+  ],
+  "prizes": ["₹3 lakh, shared by the top three teams.", "A chance to work with Honda's team. One listing says interviews for a job."],
+  "tips": [
+    "Take the test on a laptop with a camera, a microphone and a quiet room.",
+    "Have an app template ready that you can all run, with a login and one screen. Eight hours go fast.",
+    "Be free to travel on 9 January. A team that can't come in person loses its place."
+  ],
+  "learn": ["dsa", "build"]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "L&T CreaTech",
+  "type": "Case or quiz",
+  "kind": "interview",
+  "lead": "Interviews with L&T for the national finalists",
+  "about": "Larsen & Toubro gives real engineering problems, and you answer with a short video, slides and a prototype if you have one.",
+  "who": "Second and third years of engineering at selected colleges, with no failed subjects pending",
+  "years": [2, 3],
+  "colleges": true,
+  "team": "Three people from the same college and year",
+  "cost": "Free",
+  "months": [2],
+  "before": [
+    ["closes", "2026-02-22"],
+    ["Case round", "2026-02-24", "2026-03-01"]
+  ],
+  "last": "Closed 22 Feb 2026, cases due 1 March",
+  "official": "https://unstop.com/competitions/crp-createch-2026-larsen-toubro-limited-lt-1605211",
+  "check": {
+    "url": "https://unstop.com/competitions/crp-createch-2026-larsen-toubro-limited-lt-1605211",
+    "on": "2026-12-28",
+    "open": "It shows the 2026 round. L&T hasn't announced 2027, and the page doesn't name the colleges."
+  },
+  "sources": ["https://hirastra.com/hackathons"],
+  "rounds": [
+    ["Aptitude test", "30 questions in 30 minutes, taken by all three of you. Speed counts too."],
+    ["Case", "Pick one problem and send a video of two to three minutes with seven or eight slides."],
+    ["Finale", "The best six to eight teams present to L&T."]
+  ],
+  "prizes": ["Interviews with L&T for national finalists.", "₹1 lakh, 75,000 and 50,000 for the top three teams."],
+  "tips": [
+    "Ask your placement office whether your college is on the list.",
+    "Practise aptitude questions against the clock. The first round removes teams.",
+    "Mix branches in the team. It is allowed, mixing years isn't."
+  ],
+  "learn": ["case"]
+}

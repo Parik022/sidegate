@@ -1,0 +1,39 @@
+{
+  "name": "AWS Bharat Builds Tour",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "An Amazon interview for the top 10 students each time",
+  "about": "Weekend hackathons on AWS for college students, run online by WeMakeDevs. There were three between September and December 2026.",
+  "who": "Students at any university in India, 18 or older",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or a team. Colleges can mix.",
+  "cost": "Free",
+  "months": [9, 10, 12],
+  "before": [
+    ["First Commit", "2026-09-17", "2026-09-20"],
+    ["Environmental Hacks", "2026-10-08", "2026-10-11"],
+    ["Winter Hacks", "2026-12-17", "2026-12-20"]
+  ],
+  "last": "17 to 20 Dec 2026. Before that in September and October",
+  "note": "The organisers say the next one will be announced soon, so it may come before September.",
+  "official": "https://www.wemakedevs.org/aws",
+  "check": {"url": "https://www.wemakedevs.org/aws", "on": "2026-12-28", "open": "The next one has no date yet."},
+  "sources": ["https://www.wemakedevs.org/aws"],
+  "rounds": [
+    ["Register once", "The same sign-up works for every hackathon of the tour."],
+    ["Prove you're a student", "Through AWS Builder Center. You can do it after you submit."],
+    ["Build", "Four days online, from Thursday to Sunday, on that round's theme."],
+    ["Judging", "One panel looks at every project online."]
+  ],
+  "prizes": [
+    "The top 10 students skip the first screening and go to an interview with Amazon, for a six-month internship or a job. You must be in your last two years.",
+    "₹10 lakh in prizes at the December one.",
+    "Up to $579 of AWS training, a certification voucher and credits for students who earn badges."
+  ],
+  "tips": [
+    "Get verified as a student early. Documents are sometimes turned down the first time.",
+    "Come to the online hours with AWS engineers on the build weekend.",
+    "Use the free AWS tier and set a spending alert."
+  ],
+  "learn": ["build"]
+}

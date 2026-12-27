@@ -1,0 +1,30 @@
+{
+  "name": "Twilio Voice AI Hackathon",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "$30,000 in prizes, judged by Twilio's engineers",
+  "about": "Build something people can talk to on the phone: a helpful voice agent, or a game character that answers calls.",
+  "who": "Adults in most countries",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or a team",
+  "cost": "Free",
+  "months": [1],
+  "dates": [["closes", "2027-01-26"]],
+  "note": "It closes at half past six in the morning on 26 January, India time, so finish on the 25th. We don't know of an earlier one, so it may not come back.",
+  "official": "https://twilio.devpost.com/",
+  "check": {"url": "https://twilio.devpost.com/", "on": "2026-12-28", "open": "Open until 25 January, 5 PM in California."},
+  "sources": ["https://twilio.devpost.com/"],
+  "rounds": [
+    ["Pick a track", "A voice agent that does real work, or a character that reacts to callers."],
+    ["Build", "With Twilio's voice tools. It has to work on a real call."],
+    ["Submit", "A public repository with an open source license, a video under three minutes and a number the judges can call."],
+    ["Winners", "19 February, by email."]
+  ],
+  "prizes": ["$7,500 for the best and $3,000 for the runner-up in each track.", "$1,500 for each of six more projects."],
+  "tips": [
+    "Solve one phone call well, such as booking a doctor in a local language, before you add more.",
+    "Test it on a noisy line. That is where voice agents fail.",
+    "Write down exactly what the judges should say when they call."
+  ],
+  "learn": ["build", "ml"]
+}

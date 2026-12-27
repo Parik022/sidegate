@@ -31,7 +31,7 @@ An event needs `name`, `type`, `kind` (`offer`, `interview` or `experience`), `l
 | `own`, `learn` | Links made for this event, and the subjects from `resources.json` that fit it |
 | `people`, `more` | Stories with a page of their own, and links to other write-ups |
 
-A story needs `name`, `when`, `got` (one or two words for the torn-off calendar page, like "Won" or "Intern"), `kind` (`hired`, `won`, `placed` or `in`), `result`, `did` and `story`, the link to the original. Its `sections` can end in `"steps"` for a numbered path or `"tips"` for advice. Write it in your own words, quote at most one short line, and only link to profiles people shared themselves.
+A story needs `name`, `when`, `got` (one or two words for the torn-off calendar page, like "Won" or "Intern"), `kind` (`hired`, `won`, `placed` or `in`), `result`, `did` and `story`, the link to the original. If someone else wrote the original, such as a newspaper, add `told` ("in The Hindu") so the button says so. Its `sections` can end in `"steps"` for a numbered path or `"tips"` for advice. Write it in your own words, quote at most one short line, and only link to profiles people shared themselves.
 
 ## A few choices worth knowing
 

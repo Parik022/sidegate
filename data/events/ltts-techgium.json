@@ -1,0 +1,31 @@
+{
+  "name": "TECHgium by L&T Technology Services",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "₹10 lakh for the winners, and months of help from L&T engineers",
+  "about": "A long engineering contest where a team takes an idea to a working prototype. The last one had more than 62,000 entries from over 540 colleges.",
+  "who": "Engineering students, once their college has registered",
+  "years": [1, 2, 3, 4],
+  "team": "Not stated",
+  "cost": "No fee listed",
+  "months": [9],
+  "before": [["closes", "2026-10-10"]],
+  "last": "Closed 10 Oct 2026. The one before ended in May 2026",
+  "note": "Your college registers first and gets a code that you use to sign up. Ask a teacher in August.",
+  "official": "https://lntts.techgium.com/",
+  "check": {
+    "url": "https://www.ltts.com/press-release/TECHgium-2026",
+    "on": "2026-12-28",
+    "open": "This is about the 2026 finale. The closing date comes from a college's notice."
+  },
+  "sources": ["https://vssut.ac.in/only-3-days-left-to-register-for-techgium%C2%AE-10th-edition-18-lakhs-prize-pool.php"],
+  "rounds": [
+    ["College signs up", "It gets a code to share with students."],
+    ["Abstract", "A short write-up of your idea, due in October."],
+    ["Mentoring", "About nine months with L&T's engineers. 34 teams reached the last finale."],
+    ["Finale", "A working prototype in front of the jury, at the company's campus in Mysuru."]
+  ],
+  "prizes": ["₹10 lakh, 5 lakh and 3 lakh for the top three."],
+  "tips": ["Past winners built real things: a scooter that charges itself, a robot arm made of modules.", "Pick an idea your college lab can help you build."],
+  "learn": ["build", "hardware"]
+}
