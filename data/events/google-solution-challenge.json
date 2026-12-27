@@ -1,0 +1,78 @@
+{
+  "name": "Google Solution Challenge, India",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "₹10 lakh in prizes and a mentor from Google",
+  "about": "Build something with Google's AI tools that helps people. Google's campus groups run it across India every spring.",
+  "who": "Students enrolled in India who are 18 or older",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or up to four people",
+  "cost": "Free",
+  "months": [3],
+  "before": [
+    ["opens", "2026-03-06"],
+    ["closes", "2026-04-15"],
+    ["Prototype", "2026-04-24"],
+    ["Finale", "2026-07-04"]
+  ],
+  "last": "6 March to 15 April 2026, finale 4 July",
+  "official": "https://developers.google.com/community/gdsc-solution-challenge",
+  "sources": ["https://brabble.ai/guides/google-solution-challenge", "https://www.masaischool.com/resources/student-hackathons-2027-india"],
+  "rounds": [
+    ["Idea and prototype", "Send your project, a short video and a form."],
+    ["Top 100", "A mentor helps you improve it."],
+    ["Finale", "Online, in July."]
+  ],
+  "prizes": ["₹4 lakh, 3 lakh and 2 lakh for the top three teams.", "₹50,000 for the crowd's favourite and for the best use of AI."],
+  "tips": [
+    "You don't need a Google group at your college to enter.",
+    "Start on the idea in December. The best teams had months, not weeks.",
+    "Use one Google tool well instead of five badly, and watch what it costs to run."
+  ],
+  "own": [["Past winners", "https://developers.google.com/community/gdsc-solution-challenge/winners", "What reached the top 100 worldwide."]],
+  "learn": ["build", "ml"],
+  "people": [
+    {
+      "name": "Vatsal Bhuva, Nijval Chaudhari, Rishika Gupta and Rishi Upadhyay",
+      "short": "team EcoBloom",
+      "when": "2024",
+      "got": "Top 100",
+      "kind": "placed",
+      "result": "Top 100 in the world in 2024",
+      "hook": "Made more than 40 changes with a Google mentor before the second round.",
+      "quote": "Results are just a by-product of the journey",
+      "did": [
+        "Started on the idea in December and spent two weeks on the design alone.",
+        "Built a site where groups run clean-up drives and people earn points for joining.",
+        "Made more than 40 changes with a Google mentor before the second round."
+      ],
+      "story": "https://medium.com/nybles/google-solution-challenge-2024-ecobloom-global-top-100-d2365f5de060",
+      "links": [["Vatsal on Medium", "https://medium.com/@vatsalbhuva11"]],
+      "sections": [
+        [
+          "The project",
+          [
+            "EcoBloom, a site where an organisation starts a cleaning drive and anyone can join.",
+            "People earn points they can swap for rewards.",
+            "React, Express, MongoDB and several parts of Firebase."
+          ]
+        ],
+        [
+          "How it went",
+          [
+            "Idea in December 2023, two weeks of design, then code from January to March.",
+            "The first round was a form and a two-minute video. They heard in early April that they were in the top 100.",
+            "They didn't reach the top ten after the second round in May."
+          ],
+          "steps"
+        ],
+        ["With the mentor", ["A Firebase expert from Google gave them a list of 40 to 45 changes, kept in one shared sheet."]],
+        [
+          "What to copy",
+          ["Ask for criticism early, not praise.", "Watch what the cloud costs as you grow.", "Read the rules for the video and the form twice."],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

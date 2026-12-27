@@ -1,0 +1,37 @@
+{
+  "name": "Jane Street chip design contest",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "Your own chip, made and paid for by Jane Street",
+  "about": "Design a small chip that can be reprogrammed to speak different hardware protocols. Jane Street pays to have about four of the designs made.",
+  "who": "Students and professionals anywhere",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or any number of people",
+  "cost": "Free",
+  "months": [1],
+  "dates": [["closes", "2027-01-18"]],
+  "note": "This is the first one we know of, so it may not come back next year.",
+  "official": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+  "check": {"url": "https://blog.janestreet.com/protocol-emulator-asic-competition/", "on": "2026-12-28", "open": "Open until the end of 18 January 2027."},
+  "sources": ["https://blog.janestreet.com/protocol-emulator-asic-competition/"],
+  "rounds": [
+    ["Build", "Write the design in Verilog or similar, with tests, using Tiny Tapeout's free tools."],
+    ["Submit", "A public repository with the design, its documentation, an assembler with examples and how you tested it."],
+    ["Results", "Early February. The chosen designs are made in March."]
+  ],
+  "prizes": ["Your chip on a demo board, for about four winners."],
+  "tips": [
+    "Start with UART, SPI and I2C. USB and Ethernet are extras.",
+    "Check the area early and leave room for wiring.",
+    "You can use AI tools if you say how.",
+    "Look for teammates on the Tiny Tapeout Discord."
+  ],
+  "own": [
+    [
+      "Tiny Tapeout's page for this contest",
+      "https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/",
+      "The rules and the template to start from."
+    ]
+  ],
+  "learn": ["cpp", "hardware"]
+}

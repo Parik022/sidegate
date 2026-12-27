@@ -1,0 +1,33 @@
+{
+  "name": "Cloud9 and JetBrains hackathon",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "$25,000 in prizes, and a trip to GDC for the winners",
+  "about": "Build a scouting tool, a coaching tool or a mini game for the esports team Cloud9, using any JetBrains editor.",
+  "who": "Any adult, in most countries",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or a team",
+  "cost": "Free",
+  "months": [1],
+  "dates": [["closes", "2027-01-12"]],
+  "note": "It closes at half past midnight on the night of 12 January, India time. We don't know of an earlier edition, so it may not come back.",
+  "official": "https://cloud9.devpost.com/",
+  "check": {"url": "https://cloud9.devpost.com/", "on": "2026-12-28", "open": "Open until 12 January 2027."},
+  "sources": ["https://cloud9.devpost.com/"],
+  "rounds": [
+    ["Pick a project", "A tool for Valorant, a tool for League of Legends, or a mini game for a Cloud9 booth."],
+    ["Build", "With at least one JetBrains tool."],
+    ["Submit", "A public repository with an open source license, a write-up and a video of up to three minutes."]
+  ],
+  "prizes": [
+    "$6,000 for the best and $2,000 for the runner-up in each of the three groups.",
+    "Tickets and travel to GDC, the game developers' conference, for the best of each group.",
+    "A JetBrains subscription for every winner."
+  ],
+  "tips": [
+    "Follow one of the blueprints on the page if you have no idea yet.",
+    "Match data from GRID is there to use, but you don't have to.",
+    "Check the country list in the rules before you start."
+  ],
+  "learn": ["build", "ml"]
+}

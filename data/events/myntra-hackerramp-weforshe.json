@@ -1,0 +1,92 @@
+{
+  "name": "Myntra HackerRamp WeForShe",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Internship interviews for the top teams",
+  "about": "Myntra's hackathon for women in engineering, built around fashion and technology.",
+  "who": "Third and final years of a BE, BTech or dual degree",
+  "years": [3, 4],
+  "women": true,
+  "team": "2 or 3 people from the same college",
+  "cost": "Free",
+  "months": [6],
+  "before": [
+    ["opens", "2026-06-15"],
+    ["closes", "2026-07-01"],
+    ["Finale", "2026-08-12"]
+  ],
+  "last": "15 June to 1 July 2026, finale 12 August",
+  "check": {
+    "url": "https://s3-ap-southeast-1.amazonaws.com/hirepro-content/mycareernet/common/e21de1ae-15ce-44d3-ad9d-8fc7c2e8716fWeForShe_Hackerramp_2026_Kick_Off_Webinar_1_Queries_Addressed.pdf",
+    "on": "2026-12-25",
+    "open": "Dates and prize money come from other sites."
+  },
+  "sources": ["https://www.talentd.in/articles/myntra-hackerramp"],
+  "rounds": [
+    ["Shortlist", "On marks and past work. Put your GitHub or LinkedIn on your resume."],
+    ["Online test", "70 minutes of coding and multiple choice on computer science basics. If one member fails, the whole team is out."],
+    ["Idea and prototype", "A deck, a screen recording and a working prototype, with a Myntra mentor."],
+    ["Online presentation", "A live demo for the judges."],
+    ["Finale", "The top six teams present in Bengaluru."]
+  ],
+  "prizes": [
+    "Interviews for a paid six-month internship, for the six finalist teams. Third years are interviewed in the next hiring cycle.",
+    "In 2025 the winners got ₹2 lakh in cash and ₹1 lakh in vouchers."
+  ],
+  "tips": [
+    "Practise coding and core subjects before you register, since the test comes first.",
+    "Pick one theme and one real shopping problem.",
+    "Backlogs are allowed, and there is no minimum percentage.",
+    "Register with an Aadhaar card. A PAN card isn't accepted."
+  ],
+  "own": [
+    [
+      "How one team came second",
+      "https://unstop.com/blog/learn-how-to-win-myntra-hackerramp-weforshe-from-the-geek-goddesses",
+      "Team 404 Found on Unstop."
+    ],
+    [
+      "National finalists in 2021",
+      "https://unstop.com/blog/myntra-hackerramp-weforshe-2021-was-the-battle-of-the-best-by-team-thinkers-national-finalists",
+      "Team Thinkers on Unstop."
+    ]
+  ],
+  "learn": ["dsa", "build", "core"],
+  "people": [
+    {
+      "name": "Anika Jagati and teammates",
+      "short": "team Code Charisma",
+      "when": "2021",
+      "got": "Top 7",
+      "kind": "placed",
+      "result": "National finalists in 2021, in the top 7 of over 1,000 teams",
+      "did": [
+        "Built the prototype at night, after full days of classes.",
+        "Heard out every teammate when views differed.",
+        "Worked on the whole prototype, not only the hard technical part."
+      ],
+      "story": "https://unstop.com/blog/painting-the-success-story-of-team-code-charisma-in-myntra-hacker-ramp-weforshe-hackathon-by-anika-jagati-from-vit-chennai",
+      "told": "on Unstop",
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "An idea round, then a prototype with documents.",
+            "A presentation before the final.",
+            "Building the full model, which was the hardest part.",
+            "A final in front of the judges. They didn't win a prize."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Believe in your idea, even after watching strong teams go first.",
+            "Judges look at the whole product, so polish matters as much as clever code."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

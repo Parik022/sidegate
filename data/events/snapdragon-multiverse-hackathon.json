@@ -1,0 +1,86 @@
+{
+  "name": "Snapdragon Multiverse Hackathon",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "A Snapdragon laptop for everyone in the winning team",
+  "about": "A weekend at Qualcomm's own campus, building AI that runs across a phone, a laptop and a small board.",
+  "who": "Students and developers who are 18 or older",
+  "years": [1, 2, 3, 4],
+  "team": "Three to five people",
+  "cost": "Free",
+  "months": [6],
+  "before": [
+    ["closes", "2026-06-28"],
+    ["Bengaluru", "2026-07-11", "2026-07-12"],
+    ["Noida", "2026-07-18", "2026-07-19"]
+  ],
+  "last": "Closed 28 June 2026 for Bengaluru and 5 July for Noida",
+  "official": "https://www.qualcomm.com/developer/events/snapdragon-multiverse-hackathon-bangalore",
+  "check": {
+    "url": "https://www.qualcomm.com/developer/events/snapdragon-multiverse-hackathon-bangalore",
+    "on": "2026-12-28",
+    "open": "The 2026 editions are over. The next one isn't announced."
+  },
+  "sources": [
+    "https://www.qualcomm.com/developer/events/snapdragon-multiverse-hackathon-bangalore",
+    "https://www.sangritoday.com/spotlight/business/qualcomm-india-opens-registrations-for-snapdragon-multiverse-hackathon-to-build-multi-device-ai-solutions"
+  ],
+  "rounds": [
+    ["Proposal", "The team lead sends one. Seats are few, and it is what they choose by."],
+    ["Weekend build", "On Qualcomm's campus, with devices they lend you."]
+  ],
+  "prizes": [
+    "A laptop with Snapdragon for each person in the winning team.",
+    "Smart glasses for the best project across several devices.",
+    "A small computer board for the crowd's favourite."
+  ],
+  "tips": [
+    "The proposal decides who gets in, so say exactly which device does what.",
+    "Try running a small model on a laptop without the internet before you apply."
+  ],
+  "learn": ["ml", "build"],
+  "people": [
+    {
+      "name": "Akshat Gosain, Kalash Poddar, Ayush Pareek and Parv Jain",
+      "short": "team EdgeFit Coach",
+      "when": "2025",
+      "got": "Won",
+      "kind": "won",
+      "result": "The crowd's favourite of 50 teams in 2025, from BITS Pilani's Goa campus",
+      "hook": "Ran every model on the laptop itself, so nothing waits for the internet.",
+      "did": [
+        "Ran every model on the laptop itself, so nothing waits for the internet.",
+        "Made a coach that watches your posture through the webcam and corrects you.",
+        "Got its answers in under a tenth of a second."
+      ],
+      "story": "https://www.qualcomm.com/developer/blog/2025/11/qualcomm-edge-ai-developer-hackathon-2025-bengaluru",
+      "told": "on Qualcomm's blog",
+      "links": [["Their code", "https://github.com/kalash33/Edgefit-Coach"]],
+      "sections": [
+        [
+          "What they built",
+          [
+            "A small model finds your joints in each webcam picture, 13 or more times a second.",
+            "Another one judges how far you are from the camera.",
+            "A language model turns what they see into advice, in plain words."
+          ]
+        ],
+        [
+          "What to copy",
+          [
+            "Choose an idea that is better on the device: quick, private and fine without a connection.",
+            "Use small models that already exist, and spend the weekend joining them.",
+            "Run them on the part of the chip made for AI, the NPU. It is what the hackathon is about."
+          ],
+          "tips"
+        ],
+        [
+          "Good to know",
+          [
+            "This was the 2025 edition, then called the Edge AI Developer Hackathon. The top prize went to four engineers from Tech Mahindra, so you compete with people who have jobs too."
+          ]
+        ]
+      ]
+    }
+  ]
+}

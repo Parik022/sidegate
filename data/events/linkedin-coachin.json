@@ -1,0 +1,78 @@
+{
+  "name": "LinkedIn CoachIn",
+  "type": "Student program",
+  "kind": "interview",
+  "lead": "Mentoring, and a LinkedIn internship interview",
+  "about": "LinkedIn's mentoring program for women in second year.",
+  "who": "Second years in computer science or IT, with 70% or more and no backlogs",
+  "years": [2],
+  "women": true,
+  "team": "Alone",
+  "months": [3],
+  "last": "March to July 2024",
+  "check": {
+    "url": "https://linkedincoachinprogram-season5.splashthat.com/EBT",
+    "on": "2026-12-25",
+    "open": "LinkedIn's page is from 2024. We found no official page for a later year, so it may not run again."
+  },
+  "sources": ["https://pulseigdtuw.github.io/pulse/Linkedin%20Coachin.html"],
+  "rounds": [
+    ["Apply", "Your college details, resume and LinkedIn profile."],
+    ["Coding test", "In 2024, three medium questions in 90 minutes, then a 30-minute essay on why you want to join."],
+    ["Phone call", "15 to 20 minutes on what drives you and how much time you have."],
+    ["The program", "Four months, with about 60 people."]
+  ],
+  "prizes": [
+    "A chance to interview for LinkedIn's summer internship.",
+    "Regular one-to-one mentoring.",
+    "Mock tests and interviews with feedback.",
+    "Six months of LinkedIn Premium."
+  ],
+  "tips": ["Have a real answer for why you want to join.", "Mention any open source work."],
+  "own": [
+    [
+      "Joining as an SRE mentee",
+      "https://medium.com/codess-cafe/from-using-linkedin-to-becoming-linkedin-coachin-sre-mentee-5434d2989d65",
+      "Another mentee's story."
+    ]
+  ],
+  "learn": ["dsa"],
+  "people": [
+    {
+      "name": "Nidhi",
+      "when": "2024",
+      "got": "Got in",
+      "kind": "in",
+      "result": "One of 70 picked from over 10,000 in 2024",
+      "did": [
+        "Practised strings, arrays, maps and dynamic programming.",
+        "Planned the essay before the test, to leave time for coding.",
+        "Kept answers on the call short and honest."
+      ],
+      "story": "https://medium.com/codess-cafe/from-applicant-to-ace-conquering-linkedin-coachin-2024-5281ca286618",
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "A form with a resume and LinkedIn profile.",
+            "Three medium coding questions in 90 minutes, then a 30-minute essay on why they wanted to join.",
+            "A 15 to 20 minute call about motivation, past hackathons and free time."
+          ],
+          "steps"
+        ],
+        [
+          "What the program gave",
+          ["Four months with a mentor from LinkedIn.", "Mock tests and interviews with feedback.", "Talks, and six months of LinkedIn Premium."]
+        ],
+        [
+          "Their advice",
+          [
+            "Make the essay personal: your path so far, and why a mentor would help.",
+            "Try the first ten problems of AtCoder's dynamic programming contest."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

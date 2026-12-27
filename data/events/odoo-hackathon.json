@@ -1,0 +1,51 @@
+{
+  "name": "Odoo Hackathon",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Job offers of ₹5 to 8 lakh a year, even if you don't win",
+  "about": "Eight hours of building online, then 24 hours at Odoo's office in Gandhinagar for the best teams.",
+  "who": "Students and new graduates who are 18 or older",
+  "years": [1, 2, 3, 4],
+  "team": "One to four people. Colleges can mix.",
+  "cost": "Free. You pay for your own travel.",
+  "months": [7],
+  "before": [
+    ["closes", "2026-07-05"],
+    ["Online round", "2026-07-12"],
+    ["Finale", "2026-09-05", "2026-09-06"]
+  ],
+  "last": "Closed 5 July 2026, finale 5 to 6 Sep",
+  "official": "https://hackathon.odoo.com",
+  "check": {
+    "url": "https://hackathon.odoo.com/event/odoo-hackathon-2026-33/register",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://hackathon.odoo.com/event/odoo-hackathon-2026-33/register", "https://www.odoo.com/blog/odoo-news-5/odoo-india-hackathon-2025-1820"],
+  "rounds": [
+    ["Online round", "Eight hours, from 9 AM to 5 PM. The problem is given that morning."],
+    ["Finale", "24 hours in Gandhinagar on a surprise problem."]
+  ],
+  "prizes": [
+    "Offers of ₹5 to 8 lakh a year for people who do well, whether or not their team wins. Odoo says it hired more than 150 people from the 2025 hackathon.",
+    "₹1.7 lakh, 1.3 lakh, 1 lakh, 60,000 and 40,000 for the top five teams."
+  ],
+  "tips": [
+    "Practise building a small app with login, a database and a dashboard in one day.",
+    "Any language is fine. Use the one your whole team knows.",
+    "Only the team leader registers. The others accept an invitation by signing in."
+  ],
+  "learn": ["build", "core"],
+  "more": [
+    [
+      "second place, out of 19,000 people",
+      null,
+      "https://meetgoti.medium.com/from-19-000-participants-to-2nd-place-our-odoo-hackathon-journey-da5f91a3b1e3"
+    ],
+    [
+      "what the finale taught one participant",
+      null,
+      "https://medium.com/@parmarkrushna7/the-odoo-hackathon-experience-lessons-beyond-code-and-competition-0afe6bba80db"
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "BNY Code Divas",
+  "type": "Coding contest",
+  "kind": "interview",
+  "lead": "Interviews for internships and jobs at BNY",
+  "about": "BNY's coding contest for women in final year, and a direct route to a software job.",
+  "who": "Final years in 2026. The 2025 contest also took second and third years",
+  "years": [4],
+  "women": true,
+  "team": "Alone",
+  "cost": "Free",
+  "months": [2],
+  "before": [["opens", "2026-02-27"], ["closes", "2026-03-31"]],
+  "last": "27 Feb to 31 Mar 2026",
+  "check": {
+    "url": "https://www.hackerearth.com/community/challenges/competitive/bny-mellon-code-divas-diversity-challenge-2025/",
+    "on": "2026-12-25",
+    "open": "BNY's page is from 2025. The 2026 dates, rounds and pay come from other sites."
+  },
+  "sources": ["https://www.talentd.in/articles/bny-code-divas-eligibility-syllabus-last-date-22-lpa-job"],
+  "rounds": [
+    ["Round 1", "Three coding questions in two and a half hours, with a webcam on."],
+    ["Tech-It-Out", "A session with BNY's technology leaders."],
+    ["Round 2", "Ten multiple choice questions, one SQL question and one coding question in Java or Python."],
+    ["Interviews", "Top performers may go straight here."]
+  ],
+  "prizes": [
+    "BNY may invite you to interview for a technology internship or a full-time job.",
+    "One guide lists the 2026 job at ₹22 lakh a year, in Pune or Chennai.",
+    "Vouchers from ₹10,000 to ₹1 lakh for the top 15."
+  ],
+  "tips": ["You need a CGPA of 7 or more, or 70%, and no backlogs.", "Revise SQL and computer science basics, not only coding."],
+  "learn": ["dsa", "core"],
+  "people": [
+    {
+      "name": "Disha Timbadiya",
+      "when": "2025",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Got a 2025 internship offer after entering in December 2023",
+      "hook": "Prepared for coding in every interview, even the one called HR.",
+      "did": [
+        "Cleared two online tests, along with about 200 of 23,000 people.",
+        "Revised operating systems, databases and networks as well as coding.",
+        "Prepared for coding in every interview, even the one called HR."
+      ],
+      "story": "https://medium.com/@dishatimbadiya055/bny-mellon-code-divas-experience-selected-2796a4c04c82",
+      "links": [["LinkedIn", "https://www.linkedin.com/in/dishatimbadiya/"]],
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "Three coding problems. The hard one decided who went on.",
+            "Two dynamic programming problems, plus multiple choice on core subjects.",
+            "A coding interview on arrays, strings and binary search trees, with questions on Java.",
+            "A second interview that was called HR but had coding, projects, aptitude and how Java works.",
+            "The offer came about six months later."
+          ],
+          "steps"
+        ],
+        [
+          "What to take from it",
+          [
+            "Be ready for technical questions in any round.",
+            "Know the language you code in, not only the problems.",
+            "A long silence doesn't have to mean no."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

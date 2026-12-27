@@ -1,0 +1,52 @@
+{
+  "name": "EY Techathon",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Interview chances for finalists",
+  "about": "EY's yearly tech challenge. The 2026–27 theme is voice-first AI for businesses, workers and citizens.",
+  "who": "Indian citizens over 18 at any college in India, any subject",
+  "years": [1, 2, 3, 4],
+  "team": "1 to 5 people. Cross-college teams are allowed.",
+  "cost": "No fee listed",
+  "months": [12],
+  "dates": [
+    ["opens", "2026-12-08"],
+    ["closes", "2027-01-17"],
+    ["Build round", "2027-01-26", "2027-02-28"],
+    ["Finale", "2027-03-15"]
+  ],
+  "picked": true,
+  "official": "https://www.ey.com/en_in/techathon-7",
+  "check": {"url": "https://www.ey.com/en_in/techathon-7", "on": "2026-12-25", "open": ""},
+  "sources": ["https://www.ey.com/en_in/techathon-7"],
+  "rounds": [
+    ["Send an idea", "8 December 2026 to 17 January 2027. Pick one of three problems and send a proposal. You can edit it until the deadline."],
+    ["Build the solution", "26 January to 28 February 2027, for shortlisted teams."],
+    ["Grand finale", "15 March 2027, in person, in front of a jury."]
+  ],
+  "prizes": [
+    "3 lakh rupees for the winners and 2 lakh for the runners-up.",
+    "A people's choice award, voted among the top 10 ideas.",
+    "National finalists may be considered for interviews."
+  ],
+  "tips": [
+    "Cover the four things they ask for: the problem, the solution, key features and how you will build it.",
+    "Send an early version, then improve it before the deadline.",
+    "Pick the problem where you can talk to a real user."
+  ],
+  "learn": ["build", "ml"],
+  "people": [
+    {
+      "name": "Siddharth Asthana, Sanyam Jhuria and Ayush Sikarwal",
+      "short": "team CaseWizz",
+      "when": "2025",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won EY Techathon 5.0, from IIT Kharagpur",
+      "quote": "Solve for people, not for judges",
+      "did": ["Built for the people who would use it, not for the judges.", "Kept the solution simple and clear.", "Kept entering after near misses."],
+      "story": "https://unstop.com/blog/ey-techathon-5-winners/amp",
+      "told": "on Unstop"
+    }
+  ]
+}

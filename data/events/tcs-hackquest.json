@@ -1,0 +1,60 @@
+{
+  "name": "TCS HackQuest",
+  "type": "Coding contest",
+  "kind": "offer",
+  "lead": "TCS security interviews and job offers",
+  "about": "TCS's security contest. You solve hacking challenges and write up how you did it.",
+  "who": "2027 graduates",
+  "years": [4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [11],
+  "before": [["closes", "2026-11-16"], ["Round 1", "2026-12-05"]],
+  "last": "Closed 16 Nov 2026, first round 5 Dec",
+  "sources": ["https://internshala.com/competitions/tcs-hackquest-season-11/"],
+  "rounds": [
+    ["Round 1", "Six hours of capture the flag, online."],
+    ["Round 2", "Details go to those shortlisted."],
+    ["Final", "In person at a TCS office."]
+  ],
+  "prizes": ["Interviews with TCS's security team.", "Possible Ninja, Digital or Prime job offers.", "Prizes worth up to ₹5 lakh."],
+  "tips": [
+    "Get your TCS NextStep ID before you register.",
+    "Practise web security and basic cryptography first.",
+    "Write down how you solve each challenge, because reports count."
+  ],
+  "learn": ["security"],
+  "people": [
+    {
+      "name": "Pravin Thorve",
+      "when": "2026",
+      "got": "Job",
+      "kind": "hired",
+      "result": "Got a TCS Prime offer through season 10, 2026",
+      "did": [
+        "Solved 8 of 10 challenges in round 1, and 4 of 5 in round 2.",
+        "Moved on from an answer they ran out of time to submit.",
+        "Talked about security work they had really done."
+      ],
+      "story": "https://medium.com/@pravinthorve1282004/i-got-a-tcs-prime-offer-heres-exactly-how-it-happened-b6f4d742c290",
+      "links": [["LinkedIn", "https://www.linkedin.com/in/pravin-thorve1287"]],
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "Round 1 online in December: ten hacking challenges.",
+            "Round 2 in January, watched on camera: five challenges.",
+            "An interview in February on web security, common ports and a small C++ program.",
+            "The offer came in March."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          ["One missed question doesn't end it.", "Be ready to explain real work, not only definitions.", "Stay busy while you wait."],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

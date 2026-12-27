@@ -1,0 +1,56 @@
+{
+  "name": "WorldQuant IQC",
+  "type": "Quant",
+  "kind": "offer",
+  "lead": "Internships, jobs or paid research roles",
+  "about": "The International Quant Championship. Teams build trading signals on WorldQuant's BRAIN platform.",
+  "who": "18 or older, teams of 1 to 4 from the same university",
+  "years": [1, 2, 3, 4],
+  "team": "1 to 4 people from the same university",
+  "cost": "Free",
+  "months": [3],
+  "before": [["Stage 1", "2026-03-17"], ["closes", "2026-05-18"]],
+  "last": "Stage 1 ran 17 Mar to 18 May 2026, stage 2 to mid July, finals in September",
+  "official": "https://www.worldquant.com/ideas/worldquants-international-quant-championship-returns-for-its-sixth-year-following-record-global-participation-in-2025/",
+  "check": {
+    "url": "https://www.worldquant.com/ideas/worldquants-international-quant-championship-returns-for-its-sixth-year-following-record-global-participation-in-2025/",
+    "on": "2026-12-25",
+    "open": ""
+  },
+  "sources": ["https://internshala.com/competitions/international-quant-championship-2026-stage-1/"],
+  "rounds": [
+    ["Stage 1", "March to May, online. Build signals and climb the leaderboard."],
+    ["Stage 2", "National rounds, May to July."],
+    ["Global final", "In person, in September. The 2026 final was in Singapore."]
+  ],
+  "prizes": [
+    "Teams with top scores share a pool of 100,000 US dollars.",
+    "Top teams are considered for internships, jobs and paid research roles. WorldQuant says more than 80 people got offers after the 2025 contest."
+  ],
+  "tips": [
+    "Start from a simple idea you can explain.",
+    "Use different kinds of data, not only price.",
+    "Finish making your team before the May deadline, when teams lock."
+  ],
+  "own": [
+    ["Learn2Quant", "https://www.worldquant.com/learn2quant/", "WorldQuant's own free lessons."],
+    ["101 Formulaic Alphas", "https://arxiv.org/pdf/1601.00991", "Real examples of trading signals written as formulas."]
+  ],
+  "learn": ["quant", "probability"],
+  "people": [
+    {
+      "name": "Vaibhav Gupta",
+      "when": "2023",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won the championship in 2023, in third year at IIT Delhi",
+      "did": [
+        "Started from their own intuition, then checked it against published papers.",
+        "Used varied data and unusual ideas to build better signals.",
+        "Kept to the basics and left out complexity that added nothing."
+      ],
+      "story": "https://www.worldquant.com/ideas/2023iqc-finalist-spotlightvaibhav-gupta/",
+      "told": "on WorldQuant's site"
+    }
+  ]
+}

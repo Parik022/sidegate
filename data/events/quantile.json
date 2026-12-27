@@ -1,0 +1,37 @@
+{
+  "name": "Quantile",
+  "type": "Quant",
+  "kind": "experience",
+  "lead": "₹2.5 lakh prize pool, sponsored by Jane Street and Optiver",
+  "about": "A new quant contest by IQCS and IIT Kanpur's Programming Club. There is no answer key: every problem hides a system, and you are scored on how good your decisions are.",
+  "who": "Students at colleges in India who graduate between 2027 and 2031",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [1],
+  "dates": [["First round", "2027-01-17"]],
+  "note": "Everyone applies, then the organisers choose who plays. The page hasn't given a last date for applying, so leave your email there now.",
+  "official": "https://quantile.iqcs.in/",
+  "check": {"url": "https://quantile.iqcs.in/", "on": "2026-12-28", "open": "Applications open soon. You can leave your email to be told."},
+  "sources": ["https://quantile.iqcs.in/"],
+  "rounds": [
+    ["Apply", "The organisers choose who plays from the applications."],
+    ["Spark, 17 January", "The first round, online."],
+    ["Orbit, February", "At IIT centres. The day isn't announced yet."],
+    ["Nova, March", "The final, at IIT Kanpur. The day isn't announced yet."]
+  ],
+  "prizes": [
+    "₹2.5 lakh, shared by the winners of the final.",
+    "Jane Street is the title sponsor and Optiver is a diamond sponsor, so both will see how you do."
+  ],
+  "tips": [
+    "You don't need to know any finance.",
+    "Do the problem a day the organisers post from 27 December to 5 January.",
+    "Contest and olympiad practice helps. Old papers don't exist yet."
+  ],
+  "own": [
+    ["Quantile's practice problems", "https://quantile.iqcs.in/problems", "One a day, posted at 6 PM until 5 January 2027."],
+    ["Quantile on Discord", "https://discord.gg/GMyY7zMmsD", "Ask the organisers and find others who are entering."]
+  ],
+  "learn": ["probability", "quant"]
+}

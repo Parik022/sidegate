@@ -1,0 +1,103 @@
+{
+  "name": "TVS Credit E.P.I.C, IT Challenge",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Interviews for TVS Credit's summer internship",
+  "about": "TVS Credit's campus contest has a track for engineers: a coding test, a case, then a working prototype shown to a jury.",
+  "who": "Second, third and final-year B.E. and B.Tech students, and M.Tech students",
+  "years": [2, 3, 4],
+  "team": "Alone or two people from the same college",
+  "cost": "Free",
+  "months": [7],
+  "before": [["closes", "2026-08-19"], ["Round 1", "2026-08-19"]],
+  "last": "July to October 2026, closed 19 Aug",
+  "official": "https://www.tvscredit.com/about-us/epic/",
+  "sources": [
+    "https://brabble.ai/guides/tvs-credit-epic-it-challenge",
+    "https://www.businessworld.in/article/tvs-credit-s-e-p-i-c-campus-challenge-season-8-witnesses-record-breaking-participation-and-innovation-631717"
+  ],
+  "rounds": [
+    ["Treasure hunt", "Optional, on their social pages. The top 15 teams skip the test."],
+    ["Test", "90 minutes: 20 quick questions on programming and money, then two coding problems."],
+    ["Case", "Slides with your plan or a proof that it works."],
+    ["Finale", "A week to build the prototype, then you show it to a jury."]
+  ],
+  "prizes": [
+    "₹1 lakh, 75,000 and 50,000 for the top three, and 25,000 for the jury's pick.",
+    "Interviews for a summer internship or trainee job for some of the best."
+  ],
+  "tips": [
+    "Do the treasure hunt. Skipping the test is worth ten minutes of clue hunting.",
+    "Read up on interest, credit scores and loans, because the test asks about them.",
+    "Build for someone in a small town with a cheap phone. That is who TVS Credit lends to."
+  ],
+  "own": [
+    [
+      "How the 2025 winners did it",
+      "https://unstop.com/blog/tvs-credit-epic7-winners-2025",
+      "All tracks of season 7, with the IT winners from Thapar."
+    ]
+  ],
+  "learn": ["dsa", "build", "case"],
+  "people": [
+    {
+      "name": "Sayli Bande and Ratan Ravichandran",
+      "short": "team Init_to_Winit",
+      "when": "Season 6",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won the IT Challenge, season 6, from Dayananda Sagar University in Bengaluru",
+      "hook": "Built a complete product in several Indian languages, easy enough for rural users.",
+      "did": [
+        "Leaned on their interview practice to get through the quiz and coding rounds.",
+        "Built a complete product for the case, in several Indian languages and easy enough for rural users.",
+        "Kept it simple and thought about how it would earn money."
+      ],
+      "story": "https://unstop.com/blog/tvs-credit-epic-6-0-it-challenge-winners-experience",
+      "told": "on Unstop",
+      "sections": [
+        [
+          "The rounds",
+          [
+            "A treasure hunt through TVS Credit's social pages.",
+            "A quiz and a programming round on logic and data structures.",
+            "A case, which was their favourite part."
+          ],
+          "steps"
+        ],
+        [
+          "What they built",
+          [
+            "One product from start to finish for people in India.",
+            "It spoke several languages, suited rural users and had a business plan behind it."
+          ]
+        ],
+        [
+          "What to copy",
+          [
+            "Start with a problem you really care about.",
+            "Build something that works before something that looks good.",
+            "Use what the judges tell you in each round."
+          ],
+          "tips"
+        ]
+      ]
+    },
+    {
+      "name": "Bhavya and Atharva Pandey",
+      "short": "team BackTrackHack",
+      "when": "2025",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won the IT Challenge in 2025, from Thapar Institute in Patiala",
+      "hook": "Practised until the demo at the finale ran almost without a mistake.",
+      "did": [
+        "Built a phone app to help people in villages get loans.",
+        "Spent about three weeks coding and testing it.",
+        "Practised until the demo at the finale ran almost without a mistake."
+      ],
+      "story": "https://unstop.com/blog/tvs-credit-epic7-winners-2025",
+      "told": "on Unstop"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Samsung Solve for Tomorrow",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "Grants worth ₹2 crore for the top four teams",
+  "about": "Six months from an idea to a working prototype, with Samsung engineers and IIT Delhi helping along the way.",
+  "who": "Anyone living in India who is 14 to 22 years old",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or up to three people",
+  "cost": "Free",
+  "months": [5],
+  "before": [
+    ["opens", "2026-05-07"],
+    ["closes", "2026-07-03"],
+    ["Finale", "2026-10-16"]
+  ],
+  "last": "7 May to 3 July 2026, finale 16 Oct",
+  "official": "https://www.samsung.com/in/solvefortomorrow/18-to-22-years",
+  "check": {
+    "url": "https://www.samsung.com/in/solvefortomorrow/18-to-22-years",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": [
+    "https://news.samsung.com/in/samsung-launches-fifth-edition-of-samsung-solve-for-tomorrow-doubles-grants-to-inr-2-crore-for-winning-teams",
+    "https://news.samsung.com/in/four-teams-win-%E2%82%B92-crore-at-samsung-solve-for-tomorrow-2026"
+  ],
+  "rounds": [
+    ["Idea", "Choose one of four themes. In 2026: AI for India, health and education, environment, and sport. 100 teams go on."],
+    ["Video pitch", "After online training. 40 teams go on."],
+    ["Bootcamp", "Prototype help and a pitch at IIT Delhi. 20 teams go on."],
+    ["Finale", "In Delhi. One winner for each theme."]
+  ],
+  "prizes": [
+    "₹2 crore in grants for the four winners together, with support at IIT Delhi.",
+    "₹1 lakh for each of the top 20 teams and ₹20,000 for each of the top 40."
+  ],
+  "tips": [
+    "Pick a problem you have seen yourself and talk to people who have it.",
+    "In 2026 the winners had working devices or tools, not only slides: a wildlife warning camera, a spine sensor for athletes, an app that reads emotions and a security scanner.",
+    "You must be 22 or younger on 30 June, going by the 2026 rules."
+  ],
+  "own": [
+    [
+      "The four winners of 2026",
+      "https://news.samsung.com/in/four-teams-win-%E2%82%B92-crore-at-samsung-solve-for-tomorrow-2026",
+      "What each team built."
+    ],
+    [
+      "What the 2026 semi-finalists built",
+      "https://analyticsindiamag.com/ai-features/what-indias-young-innovators-are-building-when-nobody-is-watching/",
+      "Several ideas explained, with what each team does next."
+    ],
+    [
+      "What past winners did next",
+      "https://news.samsung.com/in/where-are-they-now-how-samsung-solve-for-tomorrow-alumni-are-building-solutions-for-indias-biggest-challenges",
+      "Pilots, startups and labs that came out of it."
+    ]
+  ],
+  "learn": ["build", "ml"],
+  "people": [
+    {
+      "name": "Akul Attre and Saksham Shreyans",
+      "short": "team QuantHunt",
+      "when": "2026",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won the AI theme in 2026, at 21 and 20, from Raebareli",
+      "hook": "Built for a threat still to come: data stolen now and unlocked later.",
+      "did": [
+        "Built for a threat still to come: data stolen now and unlocked later.",
+        "Made a tool that reads code and websites and finds weak encryption.",
+        "Got through every cut: 100 teams, then 40, then 20, then four winners."
+      ],
+      "story": "https://news.samsung.com/in/beyond-the-win-how-samsung-solve-for-tomorrow-2026-changed-the-way-indias-youth-dreams",
+      "told": "on Samsung's site",
+      "links": [],
+      "sections": [
+        [
+          "The idea",
+          [
+            "Attackers can copy locked data today and wait for a quantum computer strong enough to open it. The team's tool finds the locks that would break, so that they can be changed in time."
+          ]
+        ],
+        [
+          "What to copy",
+          [
+            "Ask what will go wrong next, not only what is wrong today.",
+            "Start building early. 25 of the 40 semi-finalists in 2026 already had a prototype.",
+            "Say how it would be used for real. The team had an answer about fitting into the tools developers already have."
+          ],
+          "tips"
+        ],
+        [
+          "Good to know",
+          ["The other three winners made a wildlife warning camera, a spine sensor for athletes and an app that helps people read emotions."]
+        ]
+      ]
+    }
+  ]
+}

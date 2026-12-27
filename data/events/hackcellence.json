@@ -1,0 +1,32 @@
+{
+  "name": "HackCellence x Embark",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Internship at ₹75,000 a month",
+  "about": "Booking Holdings' hackathon for final-year students. It picks interns for a six-month program in Bengaluru.",
+  "who": "2027 graduates (final year)",
+  "years": [4],
+  "team": "Alone at first. Finalists form teams on site.",
+  "cost": "Free",
+  "months": [9],
+  "before": [
+    ["closes", "2026-10-08"],
+    ["Finale", "2026-11-13", "2026-11-14"]
+  ],
+  "last": "Closed 8 Oct 2026, finale 13 to 14 Nov",
+  "official": "https://www.hackerearth.com/community/challenges/hackathon/hackcellence-the-embark-edition/",
+  "check": {
+    "url": "https://www.hackerearth.com/community/challenges/hackathon/hackcellence-the-embark-edition/",
+    "on": "2026-12-25",
+    "open": "The official page confirms the dates. Pay and rounds come from a listing on Internshala."
+  },
+  "sources": ["https://jamao.in/e/hackcellence-the-embark-edition", "https://internshala.com/competitions/hackcellence-x-embark/"],
+  "rounds": [
+    ["Online test", "Data structures, coding, aptitude and communication."],
+    ["Project build", "Two days, online, for those shortlisted."],
+    ["Finale", "Two days on site in Bengaluru, with mentors. Travel and stay are covered."]
+  ],
+  "prizes": ["A six-month internship from January at ₹75,000 a month."],
+  "tips": ["Any branch can enter, and there is no CGPA cut-off.", "You must be able to attend the finale in person."],
+  "learn": ["dsa", "build"]
+}

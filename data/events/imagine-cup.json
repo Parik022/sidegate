@@ -1,0 +1,33 @@
+{
+  "name": "Microsoft Imagine Cup",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "$25,000 and Azure credits for the best student startup",
+  "about": "Microsoft's startup contest. From 2027 you need a registered company that already runs on Azure, so it suits teams who have a product.",
+  "who": "Student founders, 18 or older, with a startup registered after 2 November 2024",
+  "years": [1, 2, 3, 4],
+  "team": "Up to four people",
+  "cost": "Free to enter",
+  "months": [11],
+  "dates": [["closes", "2027-02-28"]],
+  "note": "In the Student Startup group, every founder must be enrolled at some point between 30 September 2026 and 31 May 2027.",
+  "official": "https://imaginecup.microsoft.com",
+  "check": {
+    "url": "https://imaginemediastoragemiauth-h6a2djhgcddwgkd7.z01.azurefd.net/content/Imagine%20Cup%202027%20Official%20Rules.pdf",
+    "on": "2026-12-28",
+    "open": "Open until 28 February 2027."
+  },
+  "sources": ["https://imaginemediastoragemiauth-h6a2djhgcddwgkd7.z01.azurefd.net/content/Imagine%20Cup%202027%20Official%20Rules.pdf"],
+  "rounds": [
+    ["Apply", "A profile of the startup, membership of Microsoft for Startups and at least ten Azure services in use."],
+    ["Expert review", "In March: a pitch deck, a short product video and a drawing of how it works."],
+    ["Interview", "Late March. Pitch, demo and questions."],
+    ["World championship", "May or June. The date isn't set."]
+  ],
+  "prizes": ["$25,000 and $250,000 in credits for the best student startup.", "$250,000 and $1,000,000 in credits for the overall winner."],
+  "tips": [
+    "Join Microsoft for Startups first. It gives you Azure credits to build with.",
+    "If you have no company yet, start with a hackathon on this list instead."
+  ],
+  "learn": ["build", "ml"]
+}

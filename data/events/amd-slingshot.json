@@ -1,0 +1,39 @@
+{
+  "name": "AMD Slingshot",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "₹5 lakh in prizes, with events in ten cities",
+  "about": "Build something useful with AI for AMD. You enter online, then present in your own region before a national final.",
+  "who": "Students at any college in India who are 18 or older, from any subject",
+  "years": [1, 2, 3, 4],
+  "team": "Up to three people",
+  "cost": "Free",
+  "months": [1],
+  "before": [
+    ["opens", "2026-01-09"],
+    ["closes", "2026-02-22"],
+    ["Campus days", "2026-03-28", "2026-04-28"],
+    ["Finale", "2026-05-23"]
+  ],
+  "last": "9 Jan to 22 Feb 2026, finale 23 May",
+  "official": "https://hack2skill.com/event/amdslingshotcampusdays",
+  "sources": [
+    "https://internshala.com/competitions/amd-slingshot-2026/",
+    "https://cxotoday.com/media-coverage/amd-slingshot-unites-40000-innovators-to-showcase-indias-next-wave-of-ai-talent/"
+  ],
+  "rounds": [
+    ["Idea and prototype", "Online. The prototype was due a week after registration closed."],
+    ["Campus days", "Two days in one of ten cities. New teams can join on the first day, and the best team in each city goes on."],
+    ["Finale", "In May."]
+  ],
+  "prizes": ["₹10 lakh in prizes at the 2026 finale.", "Grants and startup support for some teams.", "Free AMD courses with a certificate for finalists."],
+  "tips": ["You can register alone and find your team later.", "If you miss the online round, go to the first campus day in your city."],
+  "own": [
+    [
+      "What won in 2026",
+      "https://cxotoday.com/media-coverage/amd-slingshot-unites-40000-innovators-to-showcase-indias-next-wave-of-ai-talent/",
+      "A way to learn Braille came first, then city planning, then an AI workspace that works offline."
+    ]
+  ],
+  "learn": ["ml", "build"]
+}

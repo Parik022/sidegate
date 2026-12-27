@@ -14,7 +14,7 @@ export async function GET(request) {
   if (!allowed(request)) return new Response("Unauthorized", {status: 401});
   const today = todayInIndia(), hour = hourInIndia(), stopAt = Date.now() + 50_000, pool = await db();
   const done = {sent: 0, nothing_new: 0, failed: 0, left: 0};
-  let problem = null;
+  let problem = null;     // only the error's code, because anyone can read it at /api/status
 
   const remind = person => together(async client => {
     const {rowCount: free} = await client.query("update people set last_sent = $2 where id = $1 and last_sent is distinct from $2", [person.id, today]);
@@ -31,7 +31,7 @@ export async function GET(request) {
     if (!lines.length) { await client.query("update people set last_sent = $2 where id = $1", [person.id, person.last_sent]); return "nothing_new"; }
     await mailer().sendMail(reminderMail(person.email, person.stop_token, lines.sort(byPress)));
     return "sent";
-  }).catch(err => { problem = err.code || err.message; console.error("reminder failed for person", person.id, problem); return "failed"; });
+  }).catch(err => { problem = err.code || "ERROR"; console.error("reminder failed for person", person.id, err.code || err.message); return "failed"; });
 
   const due = new Map(events.map(e => [e.id, dueFor(e, today)]).filter(([, list]) => list.length));
   if (hour >= 8 && hour < 21) {

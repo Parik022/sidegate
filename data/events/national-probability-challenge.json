@@ -1,0 +1,35 @@
+{
+  "name": "National Probability Challenge",
+  "type": "Quant",
+  "kind": "experience",
+  "lead": "₹3.8 lakh in prizes, run with Jane Street",
+  "about": "An hour of probability and counting problems by Techfest, IIT Bombay, with a final in Mumbai. You don't write any code.",
+  "who": "Students of any course and year in India",
+  "years": [1, 2, 3, 4],
+  "team": "Alone at first, up to three people in the final",
+  "cost": "Free",
+  "months": [10],
+  "before": [
+    ["closes", "2026-10-15"],
+    ["First test", "2026-10-24"],
+    ["Second test", "2026-10-31"],
+    ["Finale", "2026-12-16"]
+  ],
+  "last": "Closed 15 Oct 2026, finale 16 Dec",
+  "official": "https://techfest.org",
+  "sources": [
+    "https://internshala.com/competitions/national-probability-challenge-techfest-2026-27/",
+    "https://www.alphanova.tech/blog/national-probability-challenge-techfest"
+  ],
+  "rounds": [
+    ["Online test", "60 minutes and 15 to 20 questions on HackerEarth. Some colleges hold it in person. You can sit it once."],
+    ["Finale", "At IIT Bombay during Techfest: harder problems and trading games."]
+  ],
+  "prizes": ["₹3.8 lakh in all, for the top three.", "Certificates for everyone who reaches the final."],
+  "tips": [
+    "Get fast at expected value, conditioning and symmetry. Most questions use one of them.",
+    "Keep a list of the ones you got wrong and do them again a week later.",
+    "A scientific calculator is allowed."
+  ],
+  "learn": ["probability"]
+}

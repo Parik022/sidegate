@@ -1,0 +1,39 @@
+{
+  "name": "ISRO Bharatiya Antariksh Hackathon",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "A chance at an ISRO internship for finalists",
+  "about": "Solve a real space problem set by ISRO, such as finding ice on the Moon from radar data. The final is 30 hours long.",
+  "who": "Undergraduates, postgraduates and PhD students in India",
+  "years": [1, 2, 3, 4],
+  "team": "Three or four people. Colleges can mix.",
+  "cost": "Free. Train travel to the final is paid back.",
+  "months": [6],
+  "before": [
+    ["opens", "2026-06-10"],
+    ["closes", "2026-07-01"],
+    ["Final", "2026-08-06", "2026-08-07"]
+  ],
+  "last": "10 June to 1 July 2026, final 6 to 7 Aug",
+  "official": "https://hack2skill.com/event/bah2026/",
+  "check": {
+    "url": "https://www.isro.gov.in/Bharatiya_Antariksh_Hackathon_2026_Grand_Finale.html",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": [
+    "https://www.businesstoday.in/education/story/isro-bharatiya-antariksh-hackathon-2026-how-to-apply-eligibility-more-536547-2026-06-12",
+    "https://hack2skill.com/event/bah2026/"
+  ],
+  "rounds": [
+    ["Idea", "Choose one of about 15 problems and send your plan in the given template. 15,104 teams did in 2026."],
+    ["Shortlist", "About three weeks after it closes. 34 teams went on."],
+    ["Final", "30 hours of building at ISRO's centre in Hyderabad, with its scientists around."]
+  ],
+  "prizes": ["Finalists may be considered for an ISRO internship.", "Mentoring from ISRO scientists."],
+  "tips": [
+    "ISRO's own satellite data is free, so download some for your problem before you write the plan.",
+    "Put someone who has worked with images or maps in the team."
+  ],
+  "learn": ["ml", "build"]
+}

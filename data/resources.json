@@ -1,0 +1,184 @@
+{
+  "dsa": {
+    "title": "Coding contests and data structures",
+    "short": "Coding contests",
+    "about": "For every coding test here. Solve problems, don't only read about them.",
+    "links": [
+      ["CSES problem set", "https://cses.fi/problemset/", "Hundreds of problems in a good order. Start here.", "Practice"],
+      ["USACO Guide", "https://usaco.guide/", "Free lessons from bronze to platinum, with practice for each topic.", "Course"],
+      [
+        "Striver's A2Z sheet",
+        "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "The list most students here use for company tests, topic by topic.",
+        "Practice"
+      ],
+      ["NeetCode roadmap", "https://neetcode.io/roadmap", "Interview-style topics in order, useful for company tests.", "Practice"],
+      ["Competitive Programmer's Handbook", "https://cses.fi/book/book.pdf", "A short free book that covers most contest topics.", "Book"],
+      ["CP-Algorithms", "https://cp-algorithms.com/", "Clear explanations with code. Use it to look things up.", "Reference"],
+      ["YouKn0wWho's topic list", "https://youkn0wwho.academy/topic-list", "A long list of topics with problems, for after the basics.", "List"]
+    ]
+  },
+  "core": {
+    "title": "Operating systems, databases and design",
+    "short": "CS basics",
+    "about": "Quiz rounds and interviews ask about these as often as about code.",
+    "links": [
+      ["Operating Systems: Three Easy Pieces", "https://pages.cs.wisc.edu/~remzi/OSTEP/", "The whole book, free to read a chapter at a time.", "Book"],
+      ["SQLBolt", "https://sqlbolt.com/", "Learn SQL by writing it, in short lessons.", "Course"],
+      ["CMU's database course", "https://15445.courses.cs.cmu.edu/", "How databases work inside. The lectures are on YouTube.", "Course"],
+      [
+        "System design primer",
+        "https://github.com/donnemartin/system-design-primer",
+        "What to say when they ask you to design something big.",
+        "Reference"
+      ]
+    ]
+  },
+  "ml": {
+    "title": "Machine learning",
+    "short": "Machine learning",
+    "about": "Enough to enter a data contest, then to do well in one.",
+    "links": [
+      [
+        "Google's Machine Learning Crash Course",
+        "https://developers.google.com/machine-learning/crash-course",
+        "The basics in about 15 hours.",
+        "Course"
+      ],
+      ["Kaggle Learn", "https://www.kaggle.com/learn", "Short lessons where you code from the first page.", "Course"],
+      ["Practical Deep Learning", "https://course.fast.ai/", "fast.ai's free course. You train real models early.", "Course"],
+      [
+        "Hugging Face's agents course",
+        "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "For hackathons that ask for AI agents, as many now do.",
+        "Course"
+      ]
+    ]
+  },
+  "probability": {
+    "title": "Probability",
+    "short": "Probability",
+    "about": "The base of every quant test, and useful in most aptitude rounds.",
+    "links": [
+      ["Harvard Stat 110", "https://stat110.hsites.harvard.edu/", "Free lectures, problems and the full book.", "Course"],
+      ["Brainstellar", "https://brainstellar.com/", "Probability puzzles like the ones in quant interviews.", "Practice"],
+      ["Jane Street puzzles", "https://www.janestreet.com/puzzles/", "One new puzzle a month, with an archive.", "Practice"]
+    ]
+  },
+  "quant": {
+    "title": "Quant and trading",
+    "short": "Quant",
+    "about": "You don't need finance to start. These teach how trading firms think.",
+    "links": [
+      [
+        "Jane Street's Probability and Markets guide",
+        "https://www.janestreet.com/probability-markets/",
+        "What their interviews test, written by them.",
+        "Book"
+      ],
+      ["Figgie", "https://figgie.com/how-to-play", "Jane Street's card game that works like a trading floor. Play it in the browser.", "Game"],
+      ["Learn2Quant", "https://www.worldquant.com/learn2quant/", "Free lessons on finding trading signals.", "Course"],
+      [
+        "Prosperity 2025 write-up",
+        "https://github.com/TimoDiehm/imc-prosperity-3",
+        "Market making and arbitrage explained with a real contest.",
+        "Write-up"
+      ],
+      ["Numerai examples", "https://github.com/numerai/example-scripts", "Build a first model on market data.", "Code"]
+    ]
+  },
+  "opensource": {
+    "title": "Open source",
+    "short": "Open source",
+    "about": "Start months before a program opens. Mentors pick people they already know.",
+    "links": [
+      [
+        "First Contributions",
+        "https://github.com/firstcontributions/first-contributions",
+        "Make your first pull request in a few minutes.",
+        "Practice"
+      ],
+      ["How to contribute", "https://opensource.guide/how-to-contribute/", "How to find a project and talk to its maintainers.", "Write-up"],
+      ["GSoC contributor guide", "https://google.github.io/gsocguides/student/", "Useful for any program that asks for a proposal.", "Book"]
+    ]
+  },
+  "build": {
+    "title": "Building at a hackathon",
+    "short": "Hackathons",
+    "about": "Judges see your demo for a few minutes. Plan for those minutes first.",
+    "links": [
+      [
+        "Zero to hero in 36 hours",
+        "https://medium.com/@nicholasmwalsh/zero-to-hero-in-36-hours-a-hackathon-project-guide-e7aeb5989c74",
+        "How to plan a project for a short build.",
+        "Write-up"
+      ],
+      [
+        "Eight tips for a good demo",
+        "https://medium.com/@hackupstate/8-tips-to-a-successful-hackathon-demo-and-presentation-4d1ae83415ad",
+        "Presenting to judges.",
+        "Write-up"
+      ],
+      ["GitHub Student Developer Pack", "https://education.github.com/pack", "Free hosting, domains and tools while you study.", "Tool"],
+      ["Public APIs", "https://github.com/public-apis/public-apis", "Free data to build on: weather, maps, trains, money and more.", "List"]
+    ]
+  },
+  "security": {
+    "title": "Security",
+    "short": "Security",
+    "about": "All practice. You learn it by breaking things that were built to be broken.",
+    "links": [
+      [
+        "CyLab Security Academy",
+        "https://cylabacademy.org/",
+        "Beginner hacking challenges from Carnegie Mellon, free. It used to be called picoCTF.",
+        "Practice"
+      ],
+      ["OverTheWire", "https://overthewire.org/wargames/", "Learn Linux and security one level at a time.", "Practice"],
+      ["Web Security Academy", "https://portswigger.net/web-security", "Free labs on web attacks.", "Practice"]
+    ]
+  },
+  "cpp": {
+    "title": "C++ and systems",
+    "short": "C++",
+    "about": "Trading firms and chip makers ask for it.",
+    "links": [
+      ["LearnCpp", "https://www.learncpp.com/", "A full free course.", "Course"],
+      ["cppreference", "https://en.cppreference.com/", "The reference to check details.", "Reference"]
+    ]
+  },
+  "hardware": {
+    "title": "Chips, circuits and robots",
+    "short": "Hardware",
+    "about": "For the contests where code meets a real machine.",
+    "links": [
+      ["HDLBits", "https://hdlbits.01xz.net/wiki/Main_Page", "Small circuits to write in Verilog, checked as you go.", "Practice"],
+      [
+        "Simulink Onramp",
+        "https://matlabacademy.mathworks.com/details/simulink-onramp/simulink",
+        "MathWorks' free first course, in the browser.",
+        "Course"
+      ],
+      ["ROS 2 tutorials", "https://docs.ros.org/en/humble/Tutorials.html", "The software most contest robots run on.", "Course"]
+    ]
+  },
+  "case": {
+    "title": "Case contests",
+    "short": "Case contests",
+    "about": "A clear structure beats a clever idea told badly.",
+    "links": [
+      [
+        "11 tips for case contests",
+        "https://unstop.com/blog/the-only-11-tips-you-need-to-crack-case-competitions-by-ankit-thakur-from-xlri-part-ii",
+        "From a student who has done many.",
+        "Write-up"
+      ],
+      [
+        "How to win a case contest",
+        "https://insideiim.com/amp/case-competitions-the-winning-strategy",
+        "A simple way to structure your answer.",
+        "Write-up"
+      ]
+    ]
+  }
+}

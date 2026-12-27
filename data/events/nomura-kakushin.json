@@ -1,0 +1,87 @@
+{
+  "name": "Nomura KakushIN",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "31 job and internship offers in 2025",
+  "about": "Nomura's own hackathon in Mumbai. In 2025 it ended with 8 full-time offers and 23 internships.",
+  "who": "Engineering students at colleges Nomura has chosen",
+  "years": [3, 4],
+  "colleges": true,
+  "team": "Two people",
+  "cost": "Free",
+  "months": [6],
+  "last": "4 June to 5 July 2024. The dates for 2026 aren't public",
+  "official": "https://www.nomura.com/india/careers/news-campus-events/",
+  "check": {
+    "url": "https://www.nomura.com/india/careers/news-campus-events/",
+    "on": "2026-12-28",
+    "open": "Nomura's page confirms the offers but gives no dates."
+  },
+  "sources": [
+    "https://www.nomura.com/india/careers/news-campus-events/",
+    "https://anket.hashnode.dev/from-hackathon-to-offer-my-path-to-a-pre-placement-opportunity-at-nomura"
+  ],
+  "rounds": [
+    ["Two-page summary", "Your idea with a flowchart. In 2024, 18 of more than 100 teams went on."],
+    ["Presentation", "15 to 20 minutes, then questions. Three teams went on."],
+    ["Finale", "A day to set up, a day to code, then half an hour in front of senior engineers."]
+  ],
+  "prizes": ["A chance at a job offer or an interview, also for teams that don't win.", "Prizes, and time with Nomura's senior people."],
+  "tips": [
+    "Choose a partner who knows the same tools as you.",
+    "Draw the screens in Figma for the second round.",
+    "Talk to the mentors during the hackathon. They notice who listens."
+  ],
+  "learn": ["build", "dsa"],
+  "people": [
+    {
+      "name": "Anket Kadam",
+      "when": "2024",
+      "got": "Job",
+      "kind": "hired",
+      "result": "Got a job offer in 2024 without placing in the top three",
+      "hook": "Didn't win, but both teammates were offered jobs.",
+      "did": [
+        "Wrote a two-page plan with a flowchart that beat more than 80 other teams.",
+        "Built an app that teaches children about money through a game.",
+        "Didn't win, but both teammates were offered jobs."
+      ],
+      "story": "https://anket.hashnode.dev/from-hackathon-to-offer-my-path-to-a-pre-placement-opportunity-at-nomura",
+      "links": [["Blog", "https://hashnode.com/@Anket"]],
+      "sections": [
+        [
+          "The problem",
+          [
+            "Teach students helped by charities how to handle money, with an app that feels like a game.",
+            "Theirs covered saving, tracking what you spend, chores and simple investing."
+          ]
+        ],
+        [
+          "The rounds",
+          [
+            "More than 100 teams sent a summary and 18 went on.",
+            "After the presentations three teams were left, with shared talking time and Figma designs for each screen.",
+            "The finale took three days, and the results came four hours after the last talk."
+          ],
+          "steps"
+        ],
+        [
+          "The offer",
+          [
+            "A judge praised the work even though the team wasn't in the top three.",
+            "Later the college placement office passed on offers for both of them."
+          ]
+        ],
+        [
+          "What to copy",
+          [
+            "Choose your teammate with care. You will need each other in every round.",
+            "Dress formally for the presentations.",
+            "Enter other hackathons first, and don't count on only this one."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

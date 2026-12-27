@@ -1,0 +1,37 @@
+{
+  "name": "Discover Citadel, India edition",
+  "type": "Student program",
+  "kind": "experience",
+  "lead": "A paid trip to meet Citadel in Hong Kong",
+  "about": "Two days with Citadel and Citadel Securities in Hong Kong, for first and second years who want to see what trading firms do.",
+  "who": "First and second year students at an IIT, 18 or older, who graduate in December 2028 or later",
+  "years": [1, 2],
+  "colleges": true,
+  "team": "Alone",
+  "cost": "Free. Flights, meals and up to three nights are paid for.",
+  "months": [2],
+  "dates": [["closes", "2027-02-14"]],
+  "picked": true,
+  "official": "https://www.citadel.com/careers/programs-and-events/discover-citadel/apply-india/",
+  "check": {
+    "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/apply-india/",
+    "on": "2026-12-28",
+    "open": "Applications are open until 14 February 2027."
+  },
+  "sources": [
+    "https://www.citadel.com/careers/programs-and-events/discover-citadel/apply-india/",
+    "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/"
+  ],
+  "rounds": [
+    ["Apply", "Online, by 14 February."],
+    ["Hear back", "By 26 February."],
+    ["Hong Kong", "In person at the end of March. The days aren't announced yet."]
+  ],
+  "prizes": ["Flights, meals and up to three nights in Hong Kong.", "Two days with people who trade, research and write software there."],
+  "tips": [
+    "Get your passport ready now, because the trip is about a month after the results.",
+    "Show one thing you built or solved for fun, with a link.",
+    "Learn what a market maker does before you write your answers."
+  ],
+  "learn": ["probability", "quant"]
+}

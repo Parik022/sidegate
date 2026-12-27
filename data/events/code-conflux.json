@@ -1,0 +1,34 @@
+{
+  "name": "Quantitative Code Conflux",
+  "type": "Quant",
+  "kind": "experience",
+  "lead": "A contest with Jane Street at IIT Bombay",
+  "about": "Four hours of programming and maths online, then a day of building at Techfest, IIT Bombay.",
+  "who": "Students of any course with a college ID",
+  "years": [1, 2, 3, 4],
+  "team": "One to three people from the same college",
+  "cost": "Free",
+  "months": [10],
+  "before": [
+    ["closes", "2026-10-10"],
+    ["Round 1", "2026-10-24", "2026-10-25"],
+    ["Finale", "2026-12-16", "2026-12-18"]
+  ],
+  "last": "Closed 10 Oct 2026, finale 16 to 18 Dec",
+  "official": "https://techfest.org/competitions/qcc",
+  "sources": [
+    "https://scholasticworld.blogspot.com/2026/09/the-quantitative-code-conflux-2026.html",
+    "https://www.alphanova.tech/blog/quantitative-code-conflux-techfest-iit-bombay"
+  ],
+  "rounds": [
+    ["Round 1", "Four hours on HackerEarth. Half the marks are for programs and half for probability, counting and games. The top 40 teams go on."],
+    ["Finale", "Five hours at IIT Bombay to build ten small parts that fit together, with one laptop for the team."]
+  ],
+  "prizes": ["Jane Street sponsors it and meets the finalists."],
+  "tips": [
+    "Pair a strong coder with someone strong at maths.",
+    "Do one full four-hour practice together.",
+    "In the final, get a rough version of everything working early."
+  ],
+  "learn": ["dsa", "probability"]
+}

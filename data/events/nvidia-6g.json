@@ -1,0 +1,23 @@
+{
+  "name": "NVIDIA 6G Developer Program",
+  "type": "Student program",
+  "kind": "experience",
+  "lead": "NVIDIA's 6G tools and training",
+  "about": "Access to NVIDIA's software and training for building 6G networks.",
+  "who": "Needs an email address from your college or company",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Not stated",
+  "months": [0],
+  "last": "Open all year",
+  "official": "https://developer.nvidia.com/6g-program",
+  "check": {"url": "https://developer.nvidia.com/6g-program", "on": "2026-12-25", "open": ""},
+  "rounds": [
+    ["Make an account", "Join NVIDIA Developer."],
+    ["Send the form", "Use your college email. Personal ones are refused."],
+    ["Get in", "A welcome email has the link to the member portal."]
+  ],
+  "prizes": ["NVIDIA's Aerial software, documents and training.", "News of its 6G events."],
+  "tips": ["Best for students who like wireless or signal processing."],
+  "learn": ["ml"]
+}

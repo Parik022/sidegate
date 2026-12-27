@@ -1,0 +1,100 @@
+{
+  "name": "Amazon ML Challenge",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Internship interviews for the top 50 teams",
+  "about": "A three-day machine learning contest on real Amazon product data.",
+  "who": "2027 and 2028 graduates",
+  "years": [3, 4],
+  "team": "2 to 4 people. Cross-college teams are allowed.",
+  "cost": "Free",
+  "months": [9],
+  "before": [
+    ["opens", "2026-09-07"],
+    ["closes", "2026-09-22"],
+    ["Hackathon", "2026-09-25", "2026-09-27"]
+  ],
+  "last": "7 to 22 Sep 2026, hackathon 25 to 27 Sep",
+  "official": "https://unstop.com/hackathons/crp-amazon-ml-challenge-2026-amazon-1743604",
+  "check": {"url": "https://unstop.com/hackathons/crp-amazon-ml-challenge-2026-amazon-1743604", "on": "2026-12-25", "open": ""},
+  "sources": ["https://www.talentd.in/articles/amazon-ml-challenge"],
+  "rounds": [
+    ["Register", "Make an AWS Builder Center profile first, then register your team on Unstop."],
+    ["72-hour hackathon", "The problem and data come out on day one. In 2026 each team had up to 17 submissions."],
+    ["Top 100 check", "Shortlisted teams send their method, model design and features."],
+    ["Grand finale", "The top 10 teams present to Amazon scientists. In 2026 it was on 7 October."]
+  ],
+  "prizes": ["1 lakh, 75,000 and 50,000 rupees for the top three teams.", "The top 50 teams get interviews for Applied Scientist Intern."],
+  "tips": [
+    "A private leaderboard decides the final rank, so don't tune only for the public one.",
+    "Practise on large e-commerce datasets on Kaggle.",
+    "Keep a log of every submission and what changed."
+  ],
+  "own": [
+    [
+      "6th place code, 2024",
+      "https://github.com/arnav10goel/Amazon-ML-Challenge-24",
+      "Team DBkaScam's full approach with results for each model they tried."
+    ],
+    [
+      "2024 dataset on Kaggle",
+      "https://www.kaggle.com/datasets/abhishekgautam12/amazon-ml-challenge-2024",
+      "The real data from that year, to practise on."
+    ],
+    [
+      "A 2026 team's notes",
+      "https://builder.aws.com/content/3JxoSEVZfIc0XliiDHGIbug8qME/resolving-12-million-business-records-in-72-hours-our-amazon-ml-challenge-2026-journey",
+      "How a top 9 percent team spent the 72 hours."
+    ]
+  ],
+  "learn": ["ml"],
+  "people": [
+    {
+      "name": "Arnav Goel, Medha Hira, Mihir Aggarwal and A S Poornash",
+      "short": "team DBkaScam",
+      "when": "2024",
+      "got": "6th",
+      "kind": "placed",
+      "result": "6th in the 2024 finale",
+      "did": [
+        "Combined several vision-language models and let them vote.",
+        "Collected the model's common mistakes and used them as examples in the prompt.",
+        "Cleaned the output with simple rules for units, ranges and fractions."
+      ],
+      "story": "https://github.com/arnav10goel/Amazon-ML-Challenge-24",
+      "links": [
+        ["Arnav's portfolio", "https://arnav10goel.github.io/"],
+        ["Arnav on GitHub", "https://github.com/arnav10goel"],
+        ["Medha's portfolio", "https://medhahira.github.io/"],
+        ["Mihir on LinkedIn", "https://www.linkedin.com/in/mihir-agarwal-33b913188/"],
+        ["A S Poornash on LinkedIn", "https://www.linkedin.com/in/a-s-poornash-4973a2240/"]
+      ],
+      "sections": [
+        [
+          "The problem",
+          ["Read a value such as weight or voltage from a product photo.", "There were about 230,000 training images and 130,000 test images."]
+        ],
+        [
+          "What they built",
+          [
+            "Three routes that voted on each answer: a plain prompt, a prompt with examples and a fine-tuned model.",
+            "The examples were picked from mistakes the model kept making.",
+            "Rules at the end fixed fractions, ranges and units."
+          ]
+        ],
+        [
+          "What the numbers showed",
+          ["The best single route scored 70.9 on F1. Voting raised it to 71.8.", "Simple clean-up rules alone added about 3 points."]
+        ],
+        ["What to copy", ["Work on a small sample of the data first.", "Study the errors before trying a bigger model."], "tips"]
+      ]
+    }
+  ],
+  "more": [
+    [
+      "top 9 percent",
+      2026,
+      "https://builder.aws.com/content/3JxoSEVZfIc0XliiDHGIbug8qME/resolving-12-million-business-records-in-72-hours-our-amazon-ml-challenge-2026-journey"
+    ]
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "name": "JPMorgan Code for Good (India)",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Internship and job offers",
+  "about": "A hackathon where student teams build for non-profits, with JPMorgan engineers as mentors.",
+  "who": "2026 and 2027 graduates (final and pre-final year)",
+  "years": [3, 4],
+  "team": "4 to 6 people, chosen by JPMorgan",
+  "cost": "Free",
+  "months": [1],
+  "last": "Registration January to March 2026, hackathon June to July",
+  "official": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/tfsg-hackathons",
+  "check": {
+    "url": "https://www.jpmorganchase.com/careers/explore-opportunities/programs/tfsg-hackathons",
+    "on": "2026-12-25",
+    "open": "JPMorgan confirms the event runs in India. Dates, rounds and offers come from other sites."
+  },
+  "sources": ["https://thenewviews.com/jpmorgan-chase-code-for-good/"],
+  "rounds": [
+    ["Apply", "A one-page resume on JPMorgan's careers site. Each city's form is open only for about three days."],
+    ["Coding test", "About 90 minutes on HackerRank, with three easy to medium questions."],
+    ["Video interview", "Two or three recorded questions about you. You get two minutes for each answer."],
+    ["Skills form", "Shortlisted students list what they can build with, so teams are balanced."],
+    ["Hackathon", "Build for a non-profit in about 24 hours, in person, then pitch to the judges."]
+  ],
+  "prizes": ["Internship and full-time offers for strong performers. Mentors' feedback counts as much as winning."],
+  "tips": [
+    "Learn what each teammate is good at before choosing tools.",
+    "Speak up and listen. Mentors watch how you work with others.",
+    "Push to GitHub often, and keep the demo inside the time limit."
+  ],
+  "own": [["A past team's code", "https://github.com/IndiaCFG2/team-24", "One India team's hackathon repo."]],
+  "learn": ["dsa", "build"],
+  "people": [
+    {
+      "name": "A member of the team",
+      "short": "team Igniters",
+      "when": "2021",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won their track in 2021",
+      "hook": "Spoke up and listened to teammates, because mentors watch how each person contributes.",
+      "did": [
+        "Finished two easy to medium coding questions in the online round.",
+        "Spoke up and listened to teammates, because mentors watch how each person contributes.",
+        "Stayed patient: results can take months after the coding round."
+      ],
+      "story": "https://medium.com/@adititiwari_02/jpmc-code-for-good-hackathon-b13dd26b8078"
+    },
+    {
+      "name": "Sreekesh Iyer",
+      "when": "2022",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won in 2022",
+      "did": [
+        "Learned what each teammate was good at, then picked the tools and roles.",
+        "Pushed to GitHub often, so work was safe and mentors could follow it.",
+        "Kept the demo video inside the time limit and explained the approach, not only features."
+      ],
+      "story": "https://hashnode-hub.vercel.app/posts/62ab0d082b2b09182b655ac9"
+    }
+  ],
+  "more": [
+    ["winner", null, "https://hack-mnc.vercel.app/blogs/code-for-good-the-journey-that-changed-everything"],
+    ["winner", null, "https://hack-mnc.vercel.app/blogs/winning-code-for-good"],
+    ["participant", 2023, "https://www.geeksforgeeks.org/?p=1069281"]
+  ]
+}

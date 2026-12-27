@@ -1,0 +1,38 @@
+{
+  "name": "Cognizant Technoverse",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "₹3 lakh for the winners, and a chance at an internship",
+  "about": "A national hackathon for third years: an AI solution online, then 24 hours of building at Cognizant's Pune campus.",
+  "who": "Third-year B.E. and B.Tech students, and M.Tech students, at Cognizant's partner colleges",
+  "years": [3],
+  "colleges": true,
+  "team": "Exactly four people, at least two of them women",
+  "cost": "Free",
+  "months": [4],
+  "before": [
+    ["opens", "2026-04-03"],
+    ["closes", "2026-04-12"],
+    ["Finale", "2026-05-06", "2026-05-07"]
+  ],
+  "last": "3 to 12 April 2026, finale 6 to 7 May",
+  "note": "It is open for only about a week, and a college can send up to eight teams. Ask your placement cell in March.",
+  "official": "https://app.joinsuperset.com/company/cognizant-technoverse-2026/",
+  "check": {
+    "url": "https://app.joinsuperset.com/company/cognizant-technoverse-2026/",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://app.joinsuperset.com/company/cognizant-technoverse-2026/", "https://brabble.ai/blog/cognizant-technoverse-hackathon-2026"],
+  "rounds": [
+    ["Your idea", "Pick one of more than 40 themes from banking, health, retail and other fields, and send the problem and your solution."],
+    ["AI agent", "A day in April to build it on Cognizant's platform."],
+    ["Finale", "24 hours in Pune for the shortlisted teams."]
+  ],
+  "prizes": ["₹3 lakh, 2 lakh and 1 lakh for the top three teams.", "The top teams are considered for an internship."],
+  "tips": [
+    "Make your Superset account with your college email well before April.",
+    "Judges look at four things: impact, something new, technical strength and whether it can grow."
+  ],
+  "learn": ["build", "ml"]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Barclays Hack-O-Hire",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Internships at Barclays for people who do well",
+  "about": "Teams solve a banking problem set by Barclays, then build it over a weekend in front of its engineers.",
+  "who": "Third-year engineering students. In 2026 it hired interns who graduate in 2027",
+  "years": [3],
+  "team": "A team from your college",
+  "cost": "Free",
+  "months": [2],
+  "before": [
+    ["closes", "2026-02-17"],
+    ["Hackathon", "2026-03-28", "2026-03-29"]
+  ],
+  "last": "Closed 17 Feb 2026, hackathon 28 to 29 March",
+  "note": "Barclays has no public page for it that we could find. Ask your placement cell in January.",
+  "sources": ["https://www.scribd.com/document/992143897/Timeline"],
+  "rounds": [
+    ["Idea", "Your team sends a solution on HackerEarth."],
+    ["Mentors and a test", "Barclays engineers go through your idea, and everyone takes an online test."],
+    ["Hackathon day", "A weekend to build and present it."]
+  ],
+  "prizes": ["Internship offers, going by how you did in every stage."],
+  "tips": ["Pick the problem where you can show something working, not the biggest one.", "Practise for the online test too. It counts."],
+  "own": [
+    [
+      "One team's problem and code",
+      "https://github.com/SwarajJahirabadkar/Barclays-Hack-O-Hire",
+      "Judge how strong a password is with AI, and explain why."
+    ]
+  ],
+  "learn": ["build", "dsa"],
+  "more": [["how it went for one participant", null, "https://medium.com/@prathamgadkari/my-hack-o-hire-experience-journey-and-learning-e0ea238b2d7b"]]
+}

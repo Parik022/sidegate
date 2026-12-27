@@ -1,0 +1,71 @@
+{
+  "name": "HackWithInfy",
+  "type": "Coding contest",
+  "kind": "interview",
+  "lead": "Specialist Programmer interviews",
+  "about": "Infosys's coding contest for pre-final years, and a route to its Specialist Programmer role.",
+  "who": "2027 graduates (pre-final year), 18 or older",
+  "years": [3],
+  "team": "Alone. Infosys forms the teams for the finale.",
+  "cost": "Free",
+  "months": [2],
+  "before": [["opens", "2026-02-06"]],
+  "last": "Opened 6 Feb 2026 (also 6 Feb in 2025)",
+  "official": "https://www.infosys.com/careers/hackwithinfy/2026/hwi-terms-conditions.pdf",
+  "check": {
+    "url": "https://www.infosys.com/careers/hackwithinfy/2026/hwi-terms-conditions.pdf",
+    "on": "2026-12-25",
+    "open": "The official rules don't mention prizes or interviews, so those come from other sites."
+  },
+  "sources": ["https://www.talentd.in/articles/hackwithinfy", "https://www.infosys.com/careers/hackwithinfy/2026/hwi-terms-conditions.pdf"],
+  "rounds": [
+    ["Round 1", "A three-hour online coding test, alone. In 2026 it was in March."],
+    ["Round 2", "Another three-hour coding test, for those who clear round 1."],
+    ["Grand finale", "The top 100 meet for four days in the second half of the year and build in teams."]
+  ],
+  "prizes": ["3,300, 1,650 and 1,100 US dollars for the top three teams in 2026.", "Interviews for Specialist Programmer and other roles."],
+  "tips": [
+    "Registration goes through your placement officer. If your college isn't sharing the link, write to hackwithinfy@infosys.com.",
+    "Expect contest-style questions with large inputs, so practise efficient solutions.",
+    "Write clean code. Efficiency and test cases both count."
+  ],
+  "own": [
+    [
+      "Sample questions from Infosys",
+      "https://www.infosys.com/careers/hackwithinfy/2024/images/sample-questions_hwi.pdf",
+      "The official sample paper."
+    ],
+    ["Past questions and answers", "https://prepinsta.com/hackwithinfy/", "Worked questions from earlier years."]
+  ],
+  "learn": ["dsa", "core"],
+  "people": [
+    {
+      "name": "Harshitha S M",
+      "when": "2025",
+      "got": "Job",
+      "kind": "hired",
+      "result": "Top 100 finalist in 2025, then picked for the Specialist Programmer job",
+      "did": [
+        "Wrote down the approach while solving, which helped explain it in the interview.",
+        "Kept code neat and commented, since reviewers look for clarity.",
+        "Planned for three problems in three hours."
+      ],
+      "story": "https://medium.com/@harshitha.s.m.33/my-hackwithinfy-journey-part-1-the-qualifier-test-and-the-interview-26b5b12fdeaa",
+      "links": [["Part 2: the finale", "https://medium.com/@harshitha.s.m.33/my-hackwithinfy-journey-part-2-the-grand-finale-in-pune-%EF%B8%8F-33e1f37aafbc"]],
+      "sections": [
+        ["The test", ["Three problems in three hours."]],
+        [
+          "The interview",
+          ["Their written notes on each solution made the interview easier.", "They were selected for the Specialist Programmer role."]
+        ],
+        ["The finale", ["The top 100 met in Pune for a 40-hour hackathon. Part 2 of the story covers it."]],
+        [
+          "Their advice",
+          ["Note your approach while you solve.", "Keep code neat and commented.", "Treat the test as a puzzle, and work smart."],
+          "tips"
+        ]
+      ]
+    }
+  ],
+  "more": [["interview round", 2022, "https://www.geeksforgeeks.org/?p=857295"]]
+}

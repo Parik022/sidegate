@@ -1,0 +1,57 @@
+{
+  "name": "Tata Imagination Challenge",
+  "type": "Case or quiz",
+  "kind": "experience",
+  "lead": "Mentoring by Tata leaders and a final in Mumbai",
+  "about": "Tata's yearly contest for new ideas, open to any student in India.",
+  "who": "Any student in India",
+  "years": [1, 2, 3, 4],
+  "months": [8],
+  "last": "2026, over three months",
+  "official": "https://www.tata.com/tic",
+  "check": {"url": "https://www.tata.com/tic", "on": "2026-12-25", "open": ""},
+  "sources": ["https://hirastra.com/hackathons"],
+  "rounds": [
+    ["Five rounds over three months", "Assessments, a video pitch, and time with Tata's leaders."],
+    ["Grand finale", "30 finalists go to Mumbai with everything paid, each with a Tata leader as a mentor."]
+  ],
+  "prizes": [
+    "The 10 winners get mentoring and a look at careers across the Tata group.",
+    "In 2021, winners also got 2 lakh rupees and an interview with Tata Administrative Services. The official page doesn't promise either now."
+  ],
+  "tips": ["Test your idea on friends before you record the pitch.", "Expect to record the video more than once."],
+  "own": [["Official page", "https://www.tata.com/tic", "Dates and rules."]],
+  "learn": ["case"],
+  "people": [
+    {
+      "name": "Amirthavarshini LJ and Sohan Gadre",
+      "when": "2021",
+      "got": "Won",
+      "kind": "won",
+      "result": "Two of the winners in 2021",
+      "did": ["Asked earlier winners what a good pitch includes.", "Tested the idea on friends and changed it.", "Recorded the video pitch many times."],
+      "story": "https://unstop.com/blog/tata-imagination-challenge-winners/amp",
+      "told": "on Unstop",
+      "sections": [
+        [
+          "What they proposed",
+          [
+            "Amirthavarshini: a community-built platform that helps people learn about government schemes.",
+            "Sohan: wellness centres inside city schools, open when classes are over."
+          ]
+        ],
+        [
+          "What worked",
+          [
+            "They asked earlier winners what a good pitch includes.",
+            "They tested ideas on friends and changed them.",
+            "When stuck between two ideas, they asked someone outside.",
+            "They recorded the video pitch many times."
+          ],
+          "tips"
+        ],
+        ["What they got", ["2 lakh rupees each and an interview with Tata Administrative Services."]]
+      ]
+    }
+  ]
+}

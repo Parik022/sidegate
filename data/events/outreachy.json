@@ -1,0 +1,81 @@
+{
+  "name": "Outreachy",
+  "type": "Open source",
+  "kind": "offer",
+  "lead": "$7,000 for three months of open source work",
+  "about": "A paid, remote internship on a real open source project, such as Firefox, GNOME or Wikipedia, with a mentor from that project.",
+  "who": "People who face bias in tech or are under-represented in it, 18 or older, who haven't done Outreachy or GSoC before",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [2],
+  "before": [
+    ["opens", "2026-02-06"],
+    ["closes", "2026-02-13"],
+    ["Contribution round", "2026-03-17", "2026-04-15"]
+  ],
+  "last": "6 to 13 Feb 2026, internship 18 May to 17 Aug",
+  "note": "Students in India can join only the May to August round. The first form is open for about a week, so have your answers ready in January.",
+  "official": "https://www.outreachy.org/docs/applicant/",
+  "check": {
+    "url": "https://www.outreachy.org/docs/applicant/",
+    "on": "2026-12-28",
+    "open": "The rules are confirmed there. The dates for May 2027 aren't announced."
+  },
+  "sources": ["https://www.outreachy.org/docs/applicant/", "https://thita.ai/blog/interview/outreachy-guide"],
+  "rounds": [
+    ["First form", "Five short essays about you, and questions on whether you can work the hours. You can't save it halfway."],
+    ["Contribution round", "About a month. You pick a project, talk to its mentors in public and send in real work."],
+    ["Final application", "One for each project you want, with a plan for 13 weeks."],
+    ["Internship", "30 hours a week from May to August."]
+  ],
+  "prizes": ["$7,000 for the three months.", "A mentor, and work on a project that millions of people use."],
+  "tips": [
+    "Write the essays yourself. The organisers ask people not to use AI for them.",
+    "You need 42 days in a row without classes or exams, so check your college calendar first.",
+    "Most people need five to ten days for their first contribution. Start on the first day."
+  ],
+  "own": [["Outreachy's guide for applicants", "https://www.outreachy.org/docs/applicant/", "Who can apply, the essays and every step."]],
+  "learn": ["opensource"],
+  "people": [
+    {
+      "name": "Janvi Bajoria",
+      "when": "2022",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Intern at Mozilla in 2022, on Firefox",
+      "quote": "I couldn't believe time flew away this fast",
+      "did": [
+        "Added a full screen button and seek buttons to Firefox's floating video player.",
+        "Made subtitles work for more streaming sites.",
+        "Fixed bugs and wrote tests for all of it."
+      ],
+      "story": "https://janvi01.hashnode.dev/outreachy-internship-wrap-up",
+      "links": [
+        ["GitHub", "https://github.com/janvi01"],
+        ["LinkedIn", "https://www.linkedin.com/in/janvi01/"],
+        ["X", "https://twitter.com/janvibajo01"],
+        ["Blog", "https://hashnode.com/@janvi01"]
+      ],
+      "sections": [
+        [
+          "The project",
+          [
+            "Firefox has a small player that floats over other windows. Janvi made it better during the May 2022 round.",
+            "They were an undergraduate in India at the time."
+          ]
+        ],
+        [
+          "The work",
+          [
+            "New buttons for full screen and for jumping ahead or back.",
+            "Subtitles for more video sites.",
+            "Text that can be translated, using Mozilla's own system."
+          ]
+        ],
+        ["What to copy", ["Ask your mentors as soon as you are stuck.", "Write down what you did, and post about it often."], "tips"]
+      ]
+    }
+  ],
+  "more": [["made GNOME's code easier to use from other languages", 2021, "https://veenanagar.wordpress.com/2021/09/06/my-outreachy-journey/"]]
+}

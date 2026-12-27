@@ -1,0 +1,85 @@
+{
+  "name": "Goldman Sachs India Hackathon",
+  "type": "Coding contest",
+  "kind": "interview",
+  "lead": "A fast track to Goldman Sachs interviews",
+  "about": "A 12-hour online contest on HackerRank with two tracks, quant and computer science. The best finish at the Bengaluru office.",
+  "who": "Engineering students in their last two years at colleges on Goldman Sachs' list",
+  "years": [3, 4],
+  "colleges": true,
+  "team": "Alone",
+  "cost": "Free",
+  "months": [4],
+  "before": [
+    ["opens", "2026-04-22"],
+    ["closes", "2026-05-10"],
+    ["Quant track", "2026-05-23"],
+    ["Computer science track", "2026-05-24"]
+  ],
+  "last": "22 Apr to 10 May 2026, contest 23 and 24 May",
+  "note": "You can enter one track or both.",
+  "official": "https://www.goldmansachs.com/careers/students/programs-and-internships/india/hackathon",
+  "check": {
+    "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/india/hackathon",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://www.goldmansachs.com/careers/students/programs-and-internships/india/hackathon"],
+  "rounds": [
+    [
+      "Online contest",
+      "12 hours, from 9 AM to 9 PM. The quant track covers probability, statistics and modelling. The other has three programming problems."
+    ],
+    ["Mentoring", "Shortlisted people meet Goldman Sachs engineers in June."],
+    ["Finale", "You present your solution at the office."]
+  ],
+  "prizes": ["A pre-placement interview for the best.", "In 2026: a MacBook Air, an iPhone 17 and an iPad Air for the top three."],
+  "tips": [
+    "You need a HackerRank profile, so practise there and get used to its editor.",
+    "Solve the easier problems fully before you touch the hard one.",
+    "For the quant track, write your usual statistics code in NumPy beforehand."
+  ],
+  "own": [
+    [
+      "Solutions to the 2026 computer science track",
+      "https://github.com/adhvaith267/GSIH_2026_Solutions",
+      "All three problems in Python, by a finalist."
+    ]
+  ],
+  "learn": ["dsa", "probability"],
+  "people": [
+    {
+      "name": "adhvaith267",
+      "when": "2026",
+      "got": "Finalist",
+      "kind": "placed",
+      "result": "Finalist in 2026, top 0.3 percent of more than 16,000 people",
+      "did": [
+        "Solved the three computer science problems with nothing but standard Python.",
+        "Presented the design to senior engineers at the Bengaluru office.",
+        "Put every solution on GitHub with the reasoning beside it."
+      ],
+      "story": "https://github.com/adhvaith267/GSIH_2026_Solutions",
+      "links": [["GitHub", "https://github.com/adhvaith267"]],
+      "sections": [
+        [
+          "The three problems",
+          [
+            "Turn JSON into TypeScript types, by reading it piece by piece and merging what repeats.",
+            "Plan a group trip within limits, by splitting the choices in two halves and joining the best of each.",
+            "Send several drones through a city without collisions, keeping track of time, battery and charging."
+          ]
+        ],
+        ["The finals", ["In person at Goldman Sachs in Bengaluru.", "They explained the design and the choices behind it to senior engineers."]],
+        [
+          "What to copy",
+          [
+            "Give the same answer every time for the same input. The problems check for that.",
+            "Write down why each choice was made. You will need it if you reach the finals."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

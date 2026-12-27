@@ -1,0 +1,90 @@
+{
+  "name": "American Express CodeStreet",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Interviews with American Express for the top two teams",
+  "about": "A hackathon for final years on HackerEarth. Six teams build their idea and present it in Chennai.",
+  "who": "Final-year engineering students at colleges American Express has chosen",
+  "years": [4],
+  "colleges": true,
+  "team": "One to three people",
+  "cost": "Free",
+  "months": [7],
+  "before": [
+    ["opens", "2026-07-13"],
+    ["closes", "2026-07-27"],
+    ["Prototype", "2026-08-21"],
+    ["Finale", "2026-08-24", "2026-08-25"]
+  ],
+  "last": "13 to 27 July 2026, finale 24 to 25 Aug",
+  "official": "https://www.hackerearth.com/community/challenges/hackathon/codestreet-2026/",
+  "sources": [
+    "https://www.talentd.in/articles/american-express-codestreet-hackathon",
+    "https://www.hackerearth.com/community/challenges/hackathon/codestreet-2026/"
+  ],
+  "rounds": [
+    ["Idea", "Send a proposal or slides. You don't need working code yet. The top six teams go on."],
+    ["Prototype", "About four weeks to build it with real code and a mentor. Made-up data is fine."],
+    ["Finale", "Two days in Chennai."]
+  ],
+  "prizes": ["Pre-placement interviews for everyone in the top two teams."],
+  "tips": [
+    "Register with your college email and roll number, because they check the college.",
+    "The first round is only an idea, so spend the time on a clear problem and a simple drawing of how it works."
+  ],
+  "learn": ["build", "dsa"],
+  "people": [
+    {
+      "name": "Ritika",
+      "page": "ritika-amex",
+      "when": "2022",
+      "got": "Job",
+      "kind": "hired",
+      "result": "Second of 3,961 teams in Amex's hackathon for women, then an internship and a job offer",
+      "hook": "Told the idea as a story, and could say why each piece of technology was there.",
+      "quote": "Hackathons are not just about coding",
+      "did": [
+        "Sent slides and about 300 words, and made the top 8 of 3,961 teams.",
+        "Met an Amex engineer and a program manager every week for a month.",
+        "Told the idea as a story, and could say why each piece of technology was there."
+      ],
+      "story": "https://medium.com/codess-cafe/team-american-express-when-where-and-how-a1fe81168a9a",
+      "links": [],
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            ["Idea", "Slides and about 300 words, on the theme of smart cities. Eight of 3,961 teams went on."],
+            [
+              "A month with mentors",
+              "A call every week with an Amex engineer and a program manager, about speed, algorithms and which database to use."
+            ],
+            ["Final", "A talk to Amex's jury on 22 April 2022. They came second and won ₹50,000."]
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Tell your idea as a story, and practise saying it.",
+            "Be ready to explain why you chose each technology.",
+            "Show what the company gets out of it.",
+            "Follow a few hackathon newsletters, so you hear about the next one in time."
+          ],
+          "tips"
+        ],
+        [
+          "Good to know",
+          ["This was Makeathon, Amex's hackathon for women. The last one we found was in 2024. CodeStreet has a similar shape and takes everyone."]
+        ]
+      ]
+    }
+  ],
+  "more": [
+    [
+      "second in India in Makeathon, then a summer internship",
+      2024,
+      "https://www.geeksforgeeks.org/american-express-makeathon-experience-summer-internship-offer/"
+    ]
+  ]
+}

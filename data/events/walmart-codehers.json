@@ -1,0 +1,90 @@
+{
+  "name": "Walmart CodeHers",
+  "type": "Coding contest",
+  "kind": "offer",
+  "lead": "Internships at ₹1 lakh a month at Walmart",
+  "about": "A coding contest for women who study engineering, with internships and jobs at Walmart Global Tech in Bengaluru and Chennai.",
+  "who": "Women in the last two years of engineering, with a CGPA of 7 or more",
+  "years": [3, 4],
+  "women": true,
+  "team": "Alone",
+  "cost": "Free",
+  "months": [2],
+  "last": "February 2025",
+  "unsure": true,
+  "note": "We found no 2026 round, so it may not return.",
+  "sources": [
+    "https://scholasticworld.blogspot.com/2025/02/codehers-2025-ultimate-coding-challenge.html",
+    "https://unstop.com/competitions/codehers-2025-walmart-global-tech-india-1372066"
+  ],
+  "rounds": [
+    ["Quiz", "25 computer science questions in 25 minutes."],
+    ["Coding", "Two problems in 90 minutes."],
+    ["Profile check", "In 2025 about 250 people reached it."],
+    ["Interview", "In order of score, until the places are filled."]
+  ],
+  "prizes": ["A summer internship at ₹1 to 1.1 lakh a month.", "Interviews for jobs at ₹18 to 21 lakh a year for final years."],
+  "tips": [
+    "Revise operating systems, databases, networks and object-oriented design for the quiz.",
+    "Put only skills on your resume that you can prove, because they check."
+  ],
+  "learn": ["dsa", "core"],
+  "people": [
+    {
+      "name": "Samiksha Singh",
+      "when": "2025",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Intern at Walmart in Chennai through CodeHers 2025, from Chitkara University",
+      "quote": "this isn't a race. It's my journey",
+      "did": [
+        "Applied in the third year, without an internship before it.",
+        "Practised timed coding problems and revised the basics of computer science.",
+        "Read what earlier winners had written about each round."
+      ],
+      "story": "https://unstop.com/blog/walmart-codehers-2025-winner-samiksha-singh-internship-journey",
+      "told": "on Unstop",
+      "sections": [
+        ["The odds", ["About 120,000 people took part.", "Around 250 reached the profile check, and about 100 got through it."]],
+        ["The rounds", ["A quiz, then coding, which was the hardest part.", "A check of the resume and documents."], "steps"],
+        ["What to copy", ["Start early, and practise with a timer.", "Put your projects on GitHub so there is something to show."], "tips"]
+      ]
+    },
+    {
+      "name": "Abbireddy Durga Sri Niharika",
+      "short": "Durga Sri Niharika",
+      "when": "2025",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Intern at Walmart through CodeHers 2025, from Aditya College of Engineering & Technology",
+      "quote": "Steady preparation beats short bursts of study",
+      "did": [
+        "Went back over operating systems, databases, networks and object-oriented design.",
+        "Practised arrays, strings, greedy problems and trees on LeetCode.",
+        "Joined weekly contests on LeetCode and CodeChef to get used to the clock."
+      ],
+      "story": "https://unstop.com/blog/my-walmart-internship-journey-by-codehers-2025-winner-nikarika",
+      "told": "on Unstop",
+      "sections": [
+        [
+          "The rounds",
+          [
+            "The quiz tested how you use an idea, not whether you remember it, and time was short.",
+            "Two coding problems, where small special cases decided the score.",
+            "Both scores were added up, then came the resume and document check."
+          ],
+          "steps"
+        ],
+        [
+          "Preparation",
+          [
+            "A little every day instead of a rush at the end.",
+            "Practice quizzes with a timer.",
+            "A resume with nothing on it that couldn't be checked."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

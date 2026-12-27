@@ -1,0 +1,69 @@
+{
+  "name": "LFX Mentorship",
+  "type": "Open source",
+  "kind": "offer",
+  "lead": "A mentorship, with a stipend on some projects",
+  "about": "Mentorships on Linux Foundation projects, including many CNCF projects such as Kubernetes. There are three terms a year.",
+  "who": "Anyone 18 or older. You don't have to be a student",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [2, 8],
+  "dates": [
+    ["opens", "2027-02-03"],
+    ["closes", "2027-02-16"],
+    ["Mentorship", "2027-03-08", "2027-05-28"]
+  ],
+  "picked": true,
+  "before": [
+    ["opens", "2026-01-26"],
+    ["closes", "2026-02-10"],
+    ["opens", "2026-08-03"],
+    ["closes", "2026-08-18"]
+  ],
+  "last": "26 Jan to 10 Feb 2026, then 3 to 18 Aug 2026",
+  "official": "https://mentorship.lfx.linuxfoundation.org/",
+  "check": {
+    "url": "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2027/01-Mar-May/README.md",
+    "on": "2026-12-25",
+    "open": "The dates are for CNCF projects. Other Linux Foundation projects can differ."
+  },
+  "sources": ["https://contribute.cncf.io/blog/2026/01/07/cncf-lfx-2026-term-1-announcement", "https://www.kubeflow.org/events/upcoming-events/lfx-2026-term-3/"],
+  "rounds": [
+    [
+      "Pick a project",
+      "Projects for the next term are listed on the LFX site. CNCF's come out in January, with a session for applicants on 28 January."
+    ],
+    ["Apply", "Send a resume and cover letter, plus any task the project sets. You can have three applications open at once."],
+    ["Results", "3 to 5 March for the first term of 2027."],
+    ["Work with a mentor", "8 March to 28 May, with a review halfway and one at the end."]
+  ],
+  "prizes": [
+    "Some projects pay a stipend, between 1,000 and 6,600 US dollars depending on your country. Many don't pay, so check the project's page.",
+    "A mentor from the project."
+  ],
+  "tips": [
+    "You can do only one LFX mentorship in your life, so pick a project you care about.",
+    "Join the project's Slack and say hello to the mentors before you apply.",
+    "Start with small issues.",
+    "It is full-time work, so check it against your exams."
+  ],
+  "own": [["CNCF's LFX guide", "https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship", "Terms, eligibility and past projects."]],
+  "learn": ["opensource"],
+  "people": [
+    {
+      "name": "Janvi Thakkar",
+      "when": "2022",
+      "got": "Got in",
+      "kind": "in",
+      "result": "Selected in 2022, after three rejections",
+      "hook": "Turned down three times first. Used what was said about each proposal in the next one.",
+      "did": [
+        "Joined the project's Slack early and said hello to the mentors.",
+        "Started with small issues and took on bigger ones slowly.",
+        "Used the feedback on rejected proposals in the next one."
+      ],
+      "story": "https://medium.com/@janvithakkar.583/the-lfx-mentorship-journey-from-rejection-to-selection-ea14f9326a18"
+    }
+  ]
+}

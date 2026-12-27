@@ -1,0 +1,60 @@
+{
+  "name": "Jane Street FTTP (Hong Kong)",
+  "type": "Quant",
+  "kind": "experience",
+  "lead": "A fully paid trip to learn trading",
+  "about": "A few days at Jane Street for first years, with classes and a mock trading game.",
+  "who": "First-year undergraduates",
+  "years": [1],
+  "team": "Alone",
+  "cost": "Free. Jane Street pays for travel, meals and stay.",
+  "months": [1],
+  "dates": [
+    ["closes", "2027-01-31"],
+    ["Program", "2027-03-21", "2027-03-24"]
+  ],
+  "picked": true,
+  "unofficial": true,
+  "note": "The official page does not say whether students in India can apply.",
+  "official": "https://janestreet.com/fttp",
+  "check": {"url": "https://janestreet.com/fttp", "on": "2026-12-25", "open": "The deadline comes from an unofficial guide."},
+  "sources": ["https://everythingquant.com/guides/jane-street-fttp/", "https://janestreet.com/apply-fttp-hkg"],
+  "rounds": [
+    ["Apply", "One online form, for the location nearest you. You confirm that you are free from 21 to 24 March 2027."],
+    ["The program", "A few days of classes on trading and technology, with a mock trading game played in teams."]
+  ],
+  "prizes": ["Classes on trading and technology.", "A daily allowance on top of travel, meals and housing."],
+  "tips": ["You don't need to know finance.", "Apply only to the place nearest you."],
+  "learn": ["probability", "quant"],
+  "people": [
+    {
+      "name": "Nishant Mishra",
+      "when": "2021",
+      "got": "Got in",
+      "kind": "in",
+      "result": "One of 60 first years picked in 2021",
+      "did": [
+        "Wrote a trading bot in Python with two teammates.",
+        "Fixed early bugs that had put them near the bottom.",
+        "Changed the strategy late and finished eighth."
+      ],
+      "story": "https://nmishra459.github.io/personal.html",
+      "links": [["The bot's code", "https://github.com/nmishra459/Jane-Street-FTTP-ETC"]],
+      "sections": [
+        [
+          "What the program was like",
+          [
+            "The main project was a trading contest on a pretend exchange.",
+            "Teams of three wrote bots that bought and sold on their own.",
+            "Their bot looked for prices that were out of line, starting with bonds."
+          ]
+        ],
+        [
+          "Worth knowing",
+          ["This was an earlier year and not the Hong Kong program, so yours may differ.", "They don't say how the selection worked."]
+        ]
+      ]
+    }
+  ],
+  "more": [["participant, one paragraph", 2021, "https://nmishra459.github.io/personal.html"]]
+}

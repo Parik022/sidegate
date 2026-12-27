@@ -1,0 +1,74 @@
+{
+  "name": "NXP Cup India",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "₹1 lakh for the winner, with the robot kit on loan",
+  "about": "Program a small self-driving car, first in a simulator and then on the real thing at NXP's office.",
+  "who": "Engineering students in India aged 16 to 26",
+  "years": [1, 2, 3, 4],
+  "team": "Alone or up to four people. Colleges can mix.",
+  "cost": "Free. The kit is lent to you.",
+  "months": [6],
+  "before": [["closes", "2026-07-10"]],
+  "last": "Closed 10 July 2026, finale in November",
+  "official": "https://www.nxp.com/docs/en/supporting-information/NXP-Cup-India-Challenge-2026.pdf",
+  "check": {
+    "url": "https://www.nxp.com/docs/en/supporting-information/NXP-Cup-India-Challenge-2026.pdf",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://www.nxp.com/docs/en/supporting-information/NXP-Cup-India-Challenge-2026.pdf", "https://internshala.com/competitions/nxp-cup-india-2026/"],
+  "rounds": [
+    ["Training", "Online, in the middle of July."],
+    ["Regional finale", "In August, in the Gazebo simulator."],
+    ["Grand finale", "In November at NXP in India, with the real car. Travel support is paid back."]
+  ],
+  "prizes": ["₹1 lakh, 75,000 and 50,000 for the top three.", "₹10,000 for the best in each region and for three special awards."],
+  "tips": ["Learn the basics of ROS 2 and Gazebo before July.", "Run last year's code from NXP's GitHub first, so you know the set-up works."],
+  "own": [
+    ["NXP's code for 2026", "https://github.com/NXP-Robotics/NXP_CUP_INDIA_2026", "The simulator and starter code everyone gets."],
+    ["The 2024 contest's code", "https://github.com/NXPHoverGames/NXP_AIM_INDIA_2024", "When it was called NXP AIM. Good for practice."]
+  ],
+  "learn": ["ml", "cpp", "hardware"],
+  "people": [
+    {
+      "name": "Mandava Mohan Sai Koushik, Tushar S Chillal, Aditya Sinha and Akshat Chauhan",
+      "short": "team MAVERIC",
+      "when": "2026",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won a regional final in 2026, from MIT Bengaluru",
+      "hook": "Taught a robot to find patients and take each one to the right hospital.",
+      "did": [
+        "Taught a robot to find patients and take each one to the right hospital.",
+        "Built it all in a simulator first, because the regional round is online.",
+        "Won a real robot kit to build the next stage on."
+      ],
+      "story": "https://timestech.in/mit-bengaluru-students-win-nxp-cup-with-autonomous-medical-robot/",
+      "told": "on TimesTech",
+      "links": [],
+      "sections": [
+        [
+          "How it went",
+          [
+            [
+              "Regional final, 19 August 2026",
+              "Online, in a robot simulator called Gazebo. The robot had to map the area, read road signs, find patients and carry them safely."
+            ],
+            ["The prize", "An MR-Buggy3 kit from NXP, to move from the simulator to a real robot."],
+            ["National final, November 2026", "Judged on the real robot. We couldn't find the result."]
+          ],
+          "steps"
+        ],
+        [
+          "What to take from it",
+          [
+            "Learn Gazebo early. You can get as far as the national final without owning a robot.",
+            "The team wanted to use it for a bigger plan of their own, a go-kart that drives itself."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

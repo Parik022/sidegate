@@ -1,0 +1,44 @@
+{
+  "name": "IICPC Global CodeFest",
+  "type": "Coding contest",
+  "kind": "interview",
+  "lead": "Interviews with Jane Street, Optiver and others",
+  "about": "A big programming contest that quant and tech firms hire from. It ends with four days in Chennai.",
+  "who": "Any undergraduate or master's student",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [1],
+  "dates": [
+    ["Prelims", "2027-01-31"],
+    ["Regionals", "2027-03-07"],
+    ["Finals", "2027-04-09", "2027-04-12"]
+  ],
+  "picked": true,
+  "official": "https://codefest.iicpc.com/",
+  "check": {"url": "https://codefest.iicpc.com/", "on": "2026-12-28", "open": "No last date for registering is given."},
+  "sources": ["https://codeforces.com/blog/entry/159985"],
+  "rounds": [
+    ["Prelims", "31 January 2027. One three-hour paper with seven or eight problems, at 60 centres in India or online."],
+    [
+      "Regionals",
+      "7 March 2027, for the top 600 people from India and up to 50 more women. Three papers: contest problems, an olympiad-style paper, and computer science basics."
+    ],
+    ["Finals", "9 to 12 April 2027 in Chennai, for up to 90 people. Stay and food are covered, and most travel."]
+  ],
+  "prizes": [
+    "One-to-one interviews with sponsor firms at the finals.",
+    "Sponsors include Jane Street, Optiver, Citadel, IMC and Hudson River Trading.",
+    "A prize pool of over ₹8 lakh."
+  ],
+  "tips": [
+    "Do two or three timed contests a week in January.",
+    "After each one, solve the problems you missed.",
+    "Regionals ask about operating systems, C++ and system design too, so start on them early."
+  ],
+  "own": [
+    ["Register for CodeFest", "https://codefest.iicpc.com/register", "The official registration page."],
+    ["Announcement on Codeforces", "https://codeforces.com/blog/entry/159985", "Rounds, dates and discussion."]
+  ],
+  "learn": ["dsa", "core"]
+}

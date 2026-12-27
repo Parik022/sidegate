@@ -1,0 +1,113 @@
+{
+  "name": "MLH Fellowship",
+  "type": "Open source",
+  "kind": "experience",
+  "lead": "Twelve weeks on real software with a mentor",
+  "about": "Work on a real project for a partner company or an open source team, in a small group with a mentor. It is online and part-time.",
+  "who": "Anyone 18 or older who can code in one language and speaks English",
+  "years": [1, 2, 3, 4],
+  "team": "Alone. You join a small group.",
+  "cost": "Free. Some programs pay a stipend.",
+  "months": [0],
+  "last": "Open all year. The next batch runs 25 Jan to 16 Apr 2027",
+  "picked": true,
+  "note": "Each batch stops taking people a few weeks before it starts, so apply now for spring or early for the one after.",
+  "official": "https://fellowship.mlh.com/programs/software-engineering",
+  "check": {"url": "https://fellowship.mlh.com/programs/software-engineering", "on": "2026-12-28", "open": "Applications are read as they come in."},
+  "sources": ["https://fellowship.mlh.com/programs/software-engineering"],
+  "rounds": [
+    ["Apply", "A form about what you have done and why you want to join."],
+    ["Two short calls", "One about you, and one where you walk through code you wrote."],
+    ["Matching", "They look for a project that fits you."],
+    ["The fellowship", "At least 20 hours a week for 12 weeks. India's time zone is fine."]
+  ],
+  "prizes": ["Real work you can show, on a project people use.", "A mentor, and a small group you work with every week."],
+  "tips": [
+    "Pick one piece of your own code you can explain without looking.",
+    "Say plainly why you want this and not just any internship.",
+    "If you are turned down, build something and apply again. People get in on the second or third try."
+  ],
+  "learn": ["opensource"],
+  "people": [
+    {
+      "name": "Anreet Kaur",
+      "when": "2024",
+      "got": "Got in",
+      "kind": "in",
+      "result": "Got in for 2024 on the third try, on the track Meta sponsors",
+      "did": [
+        "Was turned down twice, first for vague answers and then for weak code samples.",
+        "Learned TypeScript at a Google AI hackathon by building a Chrome extension.",
+        "Applied again with that project and got in."
+      ],
+      "story": "https://medium.com/@anreetkaur04/how-failure-led-me-to-the-mlh-fellowship-eee4f7eaa20e",
+      "links": [
+        ["LinkedIn", "https://www.linkedin.com/in/anreet-kaur"],
+        ["Medium", "https://medium.com/@anreetkaur04"],
+        ["The project", "https://github.com/Gemini-CodeSync/hackathon-project"]
+      ],
+      "sections": [
+        [
+          "The first two tries",
+          [
+            "The first answers didn't show why they cared about technology or the fellowship.",
+            "The second time the code didn't show enough skill in one language."
+          ]
+        ],
+        [
+          "What changed",
+          [
+            "A Google AI hackathon with a team, using TypeScript for the first time.",
+            "The Chrome extension from it became the project in the next application."
+          ]
+        ],
+        [
+          "The interviews",
+          [
+            "A personal call and a technical one, about 15 minutes each.",
+            "Then project matching, where many people drop out. The answer came three or four days later."
+          ]
+        ],
+        ["What to copy", ["Use the feedback you are given.", "Be quick and exact about your code, and leave time for questions."], "tips"]
+      ]
+    },
+    {
+      "name": "Shubham Jain",
+      "when": "2020",
+      "got": "Got in",
+      "kind": "in",
+      "result": "In the first batch, 2020, out of nearly 20,000 who applied",
+      "hook": "Shared a screen and walked through open source code from an earlier project.",
+      "did": [
+        "Applied as soon as it opened.",
+        "Shared a screen and walked through open source code from an earlier project.",
+        "Opened more than 50 pull requests during the fellowship."
+      ],
+      "story": "https://blog.sjain.dev/mlh-fellowship/",
+      "links": [
+        ["Website", "https://sjain.dev"],
+        ["GitHub", "https://github.com/shu8"]
+      ],
+      "sections": [
+        [
+          "Getting in",
+          ["A written form about skills and interests.", "A ten-minute call, then a technical one going through their own open source code."]
+        ],
+        [
+          "The work",
+          [
+            "Hackathons with the group first. Their project FellowBook came second.",
+            "Then three months on Webaverse: the documentation site, two sets of tests and half the commands of a Discord bot."
+          ]
+        ],
+        [
+          "Working across time zones",
+          [
+            "Agree on one time to meet, even if it suits nobody perfectly.",
+            "Plan once a week, hand tasks over, and write down what you did even if it is read hours later."
+          ]
+        ]
+      ]
+    }
+  ]
+}

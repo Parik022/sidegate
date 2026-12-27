@@ -1,0 +1,28 @@
+{
+  "name": "WiSE@TI (Texas Instruments)",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Summer internship chance",
+  "about": "Texas Instruments' hackathon for women in second year, with a TI mentor for every team.",
+  "who": "2028 graduates",
+  "years": [2],
+  "women": true,
+  "team": "You register alone. TI forms teams of three or four.",
+  "months": [4],
+  "before": [["opens", "2026-04-05"], ["closes", "2026-04-29"]],
+  "last": "5 to 29 Apr 2026",
+  "check": {
+    "url": "https://www.hackerearth.com/challenges/new/competitive/texas-instruments-wise-hackathon/",
+    "on": "2026-12-25",
+    "open": "TI's page is from 2025 and only confirms the event and its 90-minute test. The rest comes from other sites."
+  },
+  "sources": ["https://www.talentd.in/articles/wise-ti-hackathon-eligibility-prizes-internship"],
+  "rounds": [
+    ["Online test", "On a laptop or desktop."],
+    ["Team hackathon", "On software, data, AI tools or chip operations."],
+    ["Finale", "Present to TI's leaders in Bengaluru."]
+  ],
+  "prizes": ["A chance at a summer internship with TI.", "₹3 lakh in cash prizes for the top teams."],
+  "tips": ["You need a CGPA of 7.5 or more and no active backlogs.", "Build a few small tools or APIs before May.", "Practise explaining your work simply."],
+  "learn": ["dsa", "build", "hardware"]
+}

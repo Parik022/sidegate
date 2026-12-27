@@ -1,0 +1,70 @@
+{
+  "name": "Juspay Hiring Challenge",
+  "type": "Coding contest",
+  "kind": "offer",
+  "lead": "A paid internship, then ₹21 to 27 lakh a year",
+  "about": "A coding contest that Juspay hires engineers from. In 2025 more than two lakh people registered.",
+  "who": "Final-year B.E. and B.Tech students from any branch, going by the 2025 rules",
+  "years": [4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [9],
+  "before": [["Contest", "2026-09-19", "2026-09-20"]],
+  "last": "19 to 20 Sep 2026. In 2025 it opened on 11 June",
+  "note": "Pay and rounds are from 2025. The 2026 page gives only the date.",
+  "official": "https://www.hackerearth.com/challenges/competitive/juspay-hiring-challenge-2026/",
+  "check": {
+    "url": "https://www.hackerearth.com/challenges/competitive/juspay-hiring-challenge-2026/",
+    "on": "2026-12-28",
+    "open": "The 2026 contest is over. The next one isn't announced."
+  },
+  "sources": ["https://www.talentd.in/articles/juspay-hiring-challenge", "https://www.hackerearth.com/challenges/competitive/juspay-hiring-challenge-2026/"],
+  "rounds": [
+    ["Quizzes", "Two of them, on systems, data structures, logic, maths and physics."],
+    ["Coding", "Three problems in about 90 minutes."],
+    ["Interviews", "After a check of your profile."]
+  ],
+  "prizes": ["₹40,000 a month for an internship of 8 to 12 months in the office.", "₹21 to 27 lakh a year if you are kept on."],
+  "tips": ["Practise tree and graph problems, and explain each solution out loud.", "Brush up school-level physics and maths, because the quiz has both."],
+  "own": [
+    [
+      "Each round in 2022, off campus",
+      "https://www.geeksforgeeks.org/?p=844711",
+      "By someone who reached the last interviews and was turned down. Good on what they ask."
+    ]
+  ],
+  "learn": ["dsa", "core"],
+  "people": [
+    {
+      "name": "A student on LeetCode",
+      "page": "juspay-offer",
+      "when": "2021",
+      "got": "Offer",
+      "kind": "hired",
+      "result": "Got an offer through the 2021 challenge, and wrote about it without a name",
+      "hook": "Made a tree safe for many threads at once, in a session that ran about seven hours.",
+      "did": [
+        "Solved three graph problems built on plain searches.",
+        "Made a tree safe for many threads at once, in a session that ran about seven hours.",
+        "Found the systems interview hard, and still got the offer."
+      ],
+      "story": "https://leetcode.com/discuss/interview-experience/1317794/juspay-hiring-challenge-offer",
+      "links": [],
+      "sections": [
+        [
+          "The rounds",
+          [
+            ["Online test", "Three graph questions, each harder than the last, all built on basic searches."],
+            ["Tree problem", "Lock, unlock and upgrade the nodes of a tree. Fine once the edge cases were thought through."],
+            ["The same tree, with threads", "New rules about many threads at once, talked through on Slack and a call for about seven hours."],
+            ["Systems interview", "How a processor switches between tasks, and how long that takes. The hardest round for them."],
+            ["The founder", "A talk about the company, school and college. They call it one of their best interviews."]
+          ],
+          "steps"
+        ],
+        ["Their advice", ["Do the tree problem without a ready-made lock. Work out how you would build one yourself."], "tips"],
+        ["Good to know", ["This was 2021. It now starts with quizzes, so check the rounds on the event's page."]]
+      ]
+    }
+  ]
+}

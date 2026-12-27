@@ -1,0 +1,66 @@
+{
+  "name": "Google's Big Code",
+  "type": "Coding contest",
+  "kind": "experience",
+  "lead": "Finale at Google's Bengaluru office",
+  "about": "Google's coding contest for students in India. It starts with a test and ends with an AI hackathon.",
+  "who": "First, second and pre-final year, 18 or older",
+  "years": [1, 2, 3],
+  "team": "Alone",
+  "cost": "No fee listed",
+  "months": [2],
+  "before": [["opens", "2026-02-20"], ["closes", "2026-03-12"]],
+  "last": "20 Feb to 12 Mar 2026",
+  "official": "https://www.hackerearth.com/lp/challenges/the-big-code",
+  "check": {"url": "https://www.hackerearth.com/lp/challenges/the-big-code", "on": "2026-12-25", "open": ""},
+  "sources": ["https://www.hackerearth.com/lp/challenges/the-big-code"],
+  "rounds": [
+    ["Qualifier", "Multiple choice and coding questions. The top 15,000 move on."],
+    ["Round 1", "Harder algorithm problems. The top 1,500 move on."],
+    ["Round 2", "An advanced coding test. The top 50 move on."],
+    ["Finale", "A 48-hour AI hackathon. The top 15 present at Google's Bengaluru office."]
+  ],
+  "prizes": ["Cash prizes and a chance at Pixel phones.", "Google does not promise interviews."],
+  "tips": [
+    "Read the limits first. Slow solutions fail on large inputs.",
+    "One 2026 entrant was surprised by AI questions in the first test, so revise the basics.",
+    "Use fast input and output."
+  ],
+  "learn": ["dsa", "ml"],
+  "people": [
+    {
+      "name": "Prerak Tanwar",
+      "when": "2026",
+      "got": "6th",
+      "kind": "placed",
+      "result": "Rank 6 in India in 2026",
+      "did": [
+        "Built Glide, a tool that makes busy websites easier to take in.",
+        "Got help from a special educator to understand who the tool was for.",
+        "Changed the idea as feedback came in over five weeks."
+      ],
+      "story": "https://www.thehansindia.com/hans/young-hans/iiit-delhi-student-secures-all-india-rank-6-at-googles-the-big-code-2026-1069991",
+      "told": "in The Hans India",
+      "links": [["GitHub", "https://github.com/prerak09"]],
+      "sections": [
+        [
+          "How it went",
+          [
+            "Five weeks of rounds on programming, algorithms and problem solving.",
+            "A final at Google's Bengaluru office, where the top teams presented what they built."
+          ],
+          "steps"
+        ],
+        [
+          "What to take from it",
+          ["Talk to someone who knows the users well.", "Build accessibility in from the start instead of adding it at the end."],
+          "tips"
+        ]
+      ]
+    }
+  ],
+  "more": [
+    ["round 1 participant", 2026, "https://medium.com/@kaushalprakash/the-big-code-challenge-round-1-faecd27370d3"],
+    ["round 1 participant", 2026, "https://medium.com/@venkatahemanth42d/i-took-on-googles-big-code-challenge-8a7a0e9688e7"]
+  ]
+}

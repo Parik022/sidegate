@@ -1,0 +1,31 @@
+{
+  "name": "Boeing BUILD",
+  "type": "Student program",
+  "kind": "experience",
+  "lead": "₹10 lakh to develop your idea",
+  "about": "Boeing and seven incubators, five of them at IITs and IISc, help students and young startups with ideas in aerospace, defence and social good.",
+  "who": "Students, graduates and early startups in India",
+  "years": [1, 2, 3, 4],
+  "cost": "Free",
+  "months": [2],
+  "before": [["opens", "2026-02-03"], ["closes", "2026-04-04"]],
+  "last": "3 Feb to 4 April 2026, finals in July",
+  "official": "https://www.boeing.co.in/boeing-in-india/build",
+  "check": {
+    "url": "https://www.boeing.co.in/news/2026/boeing-invites-applications-for-fifth-edition-of-build-program",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://www.boeing.co.in/news/2026/boeing-invites-applications-for-fifth-edition-of-build-program"],
+  "rounds": [
+    ["Apply", "Send your idea online."],
+    ["Boot camp", "In your region, with one of the incubators."],
+    ["Finals", "In July. You pitch to Boeing's experts."]
+  ],
+  "prizes": ["₹10 lakh for each winner.", "Training and a mentor before the finals."],
+  "tips": [
+    "Aerospace is wider than planes. Drones, materials, safety and sustainability all count.",
+    "Ask your college's incubator if it works with one of the seven partners."
+  ],
+  "learn": ["build", "case"]
+}

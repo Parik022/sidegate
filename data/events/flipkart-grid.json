@@ -1,0 +1,120 @@
+{
+  "name": "Flipkart GRiD",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Internship and job interviews",
+  "about": "Flipkart's yearly hiring challenge for engineering students, with tracks in software development, AI engineering and data science.",
+  "who": "2027 to 2030 graduates (any year)",
+  "years": [1, 2, 3, 4],
+  "team": "You register alone. Finalists are put in teams of four.",
+  "cost": "Free",
+  "months": [6],
+  "before": [["opens", "2026-06-19"], ["closes", "2026-07-12"]],
+  "last": "19 June to 12 July 2026",
+  "official": "https://mycareernet.co/events/flipkart-earlycareers-grid-8-0/",
+  "check": {"url": "https://mycareernet.co/events/flipkart-earlycareers-grid-8-0/", "on": "2026-12-25", "open": ""},
+  "sources": ["https://www.talentd.in/articles/flipkart-grid"],
+  "rounds": [
+    ["Profile screening", "Flipkart looks at your marks, projects and achievements."],
+    ["Coding test", "90 minutes online and proctored. The 2025 test had three questions."],
+    ["Case study", "Build and submit a working solution to a Flipkart business problem."],
+    ["National finals", "The top 48, 16 from each track, build a prototype live at Flipkart's office in Bengaluru. Travel and stay are paid."]
+  ],
+  "prizes": [
+    "Third years interview for summer internships. Final years interview for winter internships and full-time jobs.",
+    "Certificates from the first round on. The 2025 finals gave 6 lakh rupees in vouchers across six teams, but no prize money was announced for 2026."
+  ],
+  "tips": [
+    "Keep your resume and coding profiles tidy before June, since the first cut is your profile.",
+    "Practise three questions in 90 minutes, mainly graphs, greedy, strings and arrays.",
+    "For the case study, list every requirement in the problem PDF before you build."
+  ],
+  "own": [
+    [
+      "GRiD past questions",
+      "https://github.com/cu-sanjay/Flipkart-GRiD-8.0-2026",
+      "A student-made collection of earlier coding questions, sorted by topic."
+    ],
+    ["How to win Flipkart GRiD", "https://unstop.com/blog/how-to-win-flipkart-grid", "Unstop's guide to the rounds."]
+  ],
+  "learn": ["dsa", "ml", "build"],
+  "people": [
+    {
+      "name": "Prathamesh Parit",
+      "when": "2023",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won Flipkart GRiD 5.0 in 2023",
+      "did": [
+        "Wrote down every requirement in the problem PDF so nothing was missed.",
+        "Split the problem into small parts and read recent papers on each.",
+        "When open source code was broken or missing, built it from the paper."
+      ],
+      "story": "https://prathameshparit.medium.com/flipkart-grid-5-0-winning-experience-sde-track-e04004e2c22b",
+      "links": [["LinkedIn", "https://www.linkedin.com/in/prathameshparit/"]],
+      "sections": [
+        ["The problem", ["A fashion assistant that suggests outfits in a chat, using generative AI. It was one of three problems to choose from."]],
+        [
+          "How the rounds went",
+          [
+            "Two online quizzes on computer science basics, databases and Flipkart itself. The second came without notice.",
+            "Then under two weeks to build a prototype, slides and a demo video.",
+            "Nine teams presented in Bengaluru in September, with questions from the judges."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Write down everything the problem PDF asks for, then split it into small parts.",
+            "Read the latest papers on each part, even as a beginner.",
+            "If open source code doesn't run, build it from the paper.",
+            "Update your teammates about twice a day.",
+            "Practise the talk, and make slides that are easy to look at."
+          ],
+          "tips"
+        ],
+        ["Good to know", ["This was the 2023 format. GRiD now starts with a profile check and a coding test."]]
+      ]
+    },
+    {
+      "name": "Aastha Aggarwal",
+      "when": "2021",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Top 10 team in GRiD 3.0, then a six-month Flipkart internship",
+      "did": [
+        "Teamed up with a classmate who knew security and learned the track from them.",
+        "Kept the solution simple and easy to present.",
+        "Practised the pitch on friends and colleagues first."
+      ],
+      "story": "https://medium.com/coderbyte/how-i-got-an-internship-at-flipkart-through-flipkart-grid-29cee817052c",
+      "links": [["Medium", "https://medium.com/@aasthaaggarwal2000"]],
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "A 30-minute quiz on online shopping, security basics and tech.",
+            "A proof of concept on containers, with slides and a wiki.",
+            "A demo video and a live pitch at the national final."
+          ],
+          "steps"
+        ],
+        [
+          "How the internship came",
+          [
+            "A recruiter sent a form after the final.",
+            "One or two interviews on security basics followed.",
+            "They joined the application security team for six months."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          ["Keep the idea simple and the slides clear.", "Do mock demos to get better and calmer.", "Use hackathons to try something new."],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

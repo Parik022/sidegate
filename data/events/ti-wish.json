@@ -1,0 +1,93 @@
+{
+  "name": "WiSH by Texas Instruments",
+  "type": "Student program",
+  "kind": "interview",
+  "lead": "A month with TI's chip engineers, and a route to its internships",
+  "about": "WiSH stands for Women in Semiconductors and Hardware. Three weeks of classes online, then a week in TI's labs in Bengaluru.",
+  "who": "Women in the second year of electronics, electrical or a related engineering course",
+  "years": [2],
+  "women": true,
+  "team": "Alone",
+  "cost": "Free. Travel and stay in Bengaluru are paid for.",
+  "months": [6],
+  "last": "It ended in July 2026",
+  "note": "TI doesn't say when applications open. Follow TI India from March and ask your placement cell.",
+  "official": "https://careers.ti.com/en/sites/CX/pages/ti-india",
+  "sources": [
+    "https://www.pninews.com/texas-instruments-india-reports-33-rise-in-women-seeking-semiconductor-career-exposure-through-its-wish-program/",
+    "https://www.geeksforgeeks.org/wish-mentorship-programme-experience/"
+  ],
+  "rounds": [
+    ["Online test", "In 2023, an hour of school-level physics and maths, about 30 questions."],
+    ["Interview", "About 45 minutes on your project and on digital and analog circuits."],
+    ["Three weeks online", "Classes on circuits every weekday, with one mentor for digital and one for analog."],
+    ["A week in Bengaluru", "Labs, a group project and a talk in front of TI's leaders."]
+  ],
+  "prizes": [
+    "People who do well are interviewed for internships. TI counts more than 300 of them since 2022, out of 685 women.",
+    "Two mentors who design chips."
+  ],
+  "tips": [
+    "Revise RC circuits, op-amps, Boolean logic and flip-flops.",
+    "Be ready to draw and explain one project you made.",
+    "Keep the month free. Classes run most of the day."
+  ],
+  "own": [
+    [
+      "How the test and the four weeks went",
+      "https://www.geeksforgeeks.org/wish-mentorship-programme-experience/",
+      "One student's account from 2023."
+    ]
+  ],
+  "learn": ["cpp", "hardware"],
+  "people": [
+    {
+      "name": "Samhitha",
+      "page": "samhitha-wish",
+      "when": "2023",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Spent summer 2023 at Texas Instruments through WiSH, from IIT Tirupati",
+      "hook": "Took the test at the end of second year, with only what college had taught so far.",
+      "did": [
+        "Took the test at the end of second year, with only what college had taught so far.",
+        "Answered interview questions on circuits and digital systems.",
+        "Spent two months in Bengaluru on the team that lays out chips."
+      ],
+      "story": "https://udaaniitt.in/editions/2023_Autumn/internship-experience-at-texas-instruments/",
+      "links": [],
+      "sections": [
+        [
+          "How it went",
+          [
+            ["Aptitude test", "At the end of second year."],
+            ["Interview", "The basics so far: electric circuits and networks, and digital systems."],
+            [
+              "Two months at TI",
+              "In physical design, which decides where each part of a chip goes and how the wires run, before it goes to the factory."
+            ]
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          ["Learn your second and third year subjects properly. The interview comes from them.", "Let your interest in the field show."],
+          "tips"
+        ]
+      ]
+    }
+  ],
+  "more": [
+    [
+      "from WiSH to an embedded software internship",
+      null,
+      "https://medium.com/@mahita2104/from-wish-mentee-to-upcoming-embedded-software-intern-936109a81ba3"
+    ],
+    [
+      "what the interview asked",
+      null,
+      "https://medium.com/@dearyashi98/interview-experience-for-wish-mentorship-program-texas-instruments-c5dc0c80f204"
+    ],
+    ["the program from the inside", null, "https://medium.com/@drishti.katyal04/wish-mentorship-program-by-texas-instruments-aadea10f85e3"]
+  ]
+}

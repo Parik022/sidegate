@@ -1,0 +1,102 @@
+{
+  "name": "Uber She++",
+  "type": "Student program",
+  "kind": "interview",
+  "lead": "UberSTAR internship interviews",
+  "about": "Uber's program for students who are underrepresented in tech, and a way into its UberSTAR summer internship.",
+  "who": "Second and third years in computer science or a related branch",
+  "years": [2, 3],
+  "women": true,
+  "group": "women, LGBTQIA+ and disabled students",
+  "team": "Alone",
+  "months": [1],
+  "last": "Usually opens in late January, with the event in March",
+  "official": "https://jobs.uber.com/en/teams/emerging-talent/sheplusplus/",
+  "check": {
+    "url": "https://jobs.uber.com/en/teams/emerging-talent/sheplusplus/",
+    "on": "2026-12-25",
+    "open": "Uber confirms the event runs in India. Rounds and dates come from past participants."
+  },
+  "sources": ["https://pulseigdtuw.github.io/pulse/uberShe.html", "https://jobs.uber.com/en/teams/emerging-talent/sheplusplus/"],
+  "rounds": [
+    ["Coding test", "Online, 60 to 90 minutes. In 2024 about 100 people were picked from over 3,700."],
+    ["She++ event", "Talks, mentoring in small groups and a team task, usually in March."],
+    ["UberSTAR interview", "About 30 to 50 minutes on your projects, your goals and how you work with others."]
+  ],
+  "prizes": ["A chance at the eight-week UberSTAR internship.", "Time with Uber engineers and leaders."],
+  "tips": ["Know every line of your resume.", "Think out loud in the interview.", "Prepare a feature you would add to Uber."],
+  "learn": ["dsa", "core"],
+  "people": [
+    {
+      "name": "Lavisha Bhambri",
+      "when": "2022",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Got the UberSTAR internship through She++ in 2022",
+      "hook": "Tied each interview answer to something they had really done.",
+      "did": [
+        "Practised on LeetCode and revised operating systems, databases and OOP.",
+        "Kept short notes and knew their resume well.",
+        "Tied each interview answer to something they had really done."
+      ],
+      "story": "https://medium.com/codess-cafe/ubershe-to-uberstar-intern-2b1277c7f509",
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "A short form, then four coding questions in 90 minutes.",
+            "Two days of talks and small group sessions, online that year.",
+            "A 50-minute call with a hiring manager on projects, hackathons and why Uber.",
+            "The result came by email three days later."
+          ],
+          "steps"
+        ],
+        ["How they prepared", ["Coding practice, sorted by company.", "Short revision of operating systems, databases and OOP.", "Mock interviews."]],
+        [
+          "Their advice",
+          [
+            "Think out loud, and try every question.",
+            "Balance coding practice with building things.",
+            "Always ask the interviewer a question at the end."
+          ],
+          "tips"
+        ]
+      ]
+    },
+    {
+      "name": "Geeti Oberoi",
+      "when": "2022",
+      "got": "Job",
+      "kind": "hired",
+      "result": "From She++ to a full-time job at Uber",
+      "did": [
+        "Went to the She++ event online, then got an invitation to apply.",
+        "Cleared the coding rounds for a 2021 internship, then came back in 2022.",
+        "Took on work that looked hard and learned one area well."
+      ],
+      "story": "https://www.uber.com/blog/geeti-oberoi-journey-from-she-attendee-to-uber-software-engineer",
+      "told": "on Uber's blog",
+      "sections": [
+        [
+          "The path",
+          [
+            "She++ event, held online.",
+            "UberSTAR internship in summer 2021, after two or so coding rounds.",
+            "Software engineering internship in summer 2022.",
+            "A full-time offer after that, on the trip operations team."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Go to events and meet people, so you hear about chances.",
+            "Take the work that feels intimidating.",
+            "Learn your own area deeply before trying to learn everything."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

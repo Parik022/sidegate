@@ -1,0 +1,71 @@
+{
+  "name": "Google Girl Hackathon",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "A Google interview chance",
+  "about": "Google's hackathon for women at engineering colleges in India, with workshops along the way.",
+  "who": "First to third years at an Indian engineering college",
+  "years": [1, 2, 3],
+  "women": true,
+  "team": "Alone",
+  "cost": "No fee listed",
+  "months": [1],
+  "last": "20 Jan to 11 Mar 2025",
+  "unsure": true,
+  "note": "We found no 2026 round, so it may not return.",
+  "sources": ["https://www.freshersnow.com/google-girl-hackathon/"],
+  "rounds": [
+    ["Coding challenge", "Two medium to hard questions in one hour. Your resume counts too."],
+    ["Learning cohort", "Workshops by Google engineers, then a second coding test."],
+    ["Hackathon", "Pick a theme and submit a document, a repo and a README."],
+    ["Final", "Present your prototype. In 2023 it was 12 minutes, then questions."]
+  ],
+  "prizes": ["One participant says it led to an interview chance with Google."],
+  "tips": ["Keep your resume and LinkedIn up to date before you apply.", "Build your slides around the judging points."],
+  "own": [
+    [
+      "A guide from a participant",
+      "https://medium.com/developer-student-clubs-tiet/a-guide-to-google-girl-hackathon-6af4b243d4a8",
+      "Each round as it was in 2023."
+    ]
+  ],
+  "learn": ["dsa", "ml", "build"],
+  "people": [
+    {
+      "name": "Pakhi Srivastava",
+      "when": "2023",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won in 2023, one of 45 finalists from over 26,000 applicants",
+      "hook": "Built the slides around the judges' scoring points.",
+      "did": [
+        "Practised coding problems regularly and joined contests.",
+        "Read research papers on similar problems, then tested three or four models.",
+        "Built the slides around the judges' scoring points."
+      ],
+      "story": "https://medium.com/codess-cafe/google-girl-hackathon-a-surprising-win-e9745d911d0d",
+      "sections": [
+        ["What they built", ["An AI project for an environmental problem."]],
+        [
+          "How the rounds went",
+          [
+            "Two coding questions in an hour, with a resume check.",
+            "A week of workshops, then two more questions in an hour.",
+            "About five days to pick a theme and submit a document, a repo and a README.",
+            "A final of 12 minutes to present and four for questions, mostly on what comes next."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Practise data structures steadily and enter contests.",
+            "Don't tie yourself to one tech stack.",
+            "Follow the judging points when you make slides."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Discover DRW Trading, Singapore",
+  "type": "Student program",
+  "kind": "interview",
+  "lead": "A head start on DRW's 2028 internship",
+  "about": "A short, paid trip to DRW's Singapore office to learn how trading works through lectures, puzzles and simulations.",
+  "who": "Students at a university in Asia Pacific who graduate between December 2028 and June 2029, in maths, statistics, physics, computer science or close to them",
+  "years": [2],
+  "team": "Alone",
+  "cost": "Free. Travel and hotel are paid for.",
+  "months": [1],
+  "dates": [
+    ["closes", "2027-01-22"],
+    ["Program", "2027-03-01", "2027-03-02"]
+  ],
+  "picked": true,
+  "note": "The page says Asia Pacific and doesn't name India, so apply but don't count on it.",
+  "official": "https://job-boards.greenhouse.io/drweng/jobs/8474234",
+  "check": {"url": "https://job-boards.greenhouse.io/drweng/jobs/8474234", "on": "2026-12-28", "open": "Applications are open until 22 January 2027."},
+  "sources": [
+    "https://job-boards.greenhouse.io/drweng/jobs/8474234",
+    "https://quantchallenges.com/challenges/discover-drw-trading-2027-chicago-singapore-and-london-qc-3021"
+  ],
+  "rounds": [
+    ["Apply", "Online, by 22 January. DRW replies early in the year."],
+    ["Singapore", "Trading lectures, market making games, simulations and case studies."]
+  ],
+  "prizes": ["Travel and hotel.", "People who do well are moved ahead in the interviews for the 2028 internship."],
+  "tips": ["You don't need to know finance.", "Practise mental maths and quick probability."],
+  "learn": ["probability", "quant"]
+}

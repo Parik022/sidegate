@@ -1,0 +1,81 @@
+{
+  "name": "Deloitte Hacksplosion",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Summer internships at Deloitte for the best teams",
+  "about": "Three rounds over about three months: a coding test alone, an idea as a team, then a working version shown to a jury.",
+  "who": "Third-year engineering students at the colleges in its form",
+  "years": [3],
+  "colleges": true,
+  "team": "Alone at first, then three to five people from the same college",
+  "cost": "Free",
+  "months": [1],
+  "before": [["opens", "2026-01-30"], ["closes", "2026-02-15"]],
+  "last": "30 Jan to 15 Feb 2026, final in the spring",
+  "official": "https://deloittehacksplosion.hirepro.in/index.html",
+  "check": {
+    "url": "https://deloittehacksplosion.hirepro.in/guidelines.html",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://deloittehacksplosion.hirepro.in/guidelines.html", "https://frontlinesmedia.in/hacksplosion-2026-deloitte-hackathon/"],
+  "rounds": [
+    ["Alone", "Workshops on Deloitte's own AI tool, then a coding test and a test on the tool."],
+    ["As a team", "You send an idea. No working version yet."],
+    ["Finale", "You build it and show it to a jury in person."]
+  ],
+  "prizes": ["₹1.5 lakh, 1 lakh and 75,000 for the top three teams, each with an internship.", "Some other teams are offered internships too."],
+  "tips": [
+    "Go to the workshops. The first test is partly about what they teach.",
+    "Find teammates before the first round, because the team step is only a few days long.",
+    "Write the idea like a plan for a real product: who uses it, and what it saves."
+  ],
+  "learn": ["dsa", "build"],
+  "people": [
+    {
+      "name": "Archita Saha",
+      "when": "2026",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Top 60 teams in 2026, then an internship at Deloitte",
+      "hook": "Missed the final, then got a call that the whole team had been picked for internships.",
+      "quote": "Sometimes life doesn't give you the ending you imagined",
+      "did": [
+        "Went to every workshop, then cleared the first test with 48 others from the same college.",
+        "Wrote the idea with the team as if it were a real product.",
+        "Missed the final, then got a call that the whole team had been picked for internships."
+      ],
+      "story": "https://medium.com/@archita.saha2106/from-deloitte-hacksplosion-2026-semi-finalist-to-a-deloitte-internship-my-journey-fa11afc04681",
+      "links": [
+        ["LinkedIn", "https://www.linkedin.com/in/architasaha21/"],
+        ["GitHub", "https://github.com/architasaha21"]
+      ],
+      "sections": [
+        [
+          "How it went",
+          [
+            [
+              "February, first round",
+              "Two workshops of more than two hours each, then a coding test and one on Deloitte's AI tool. 49 people from the same college got through."
+            ],
+            ["March, the idea", "Teams formed in about five days. The idea was written like a proposal from a product team."],
+            [
+              "April, semi-final",
+              "Training, a working version, then a video presentation. The team, RuntimeTerrors, was among the last 60 but not in the final ten."
+            ],
+            ["May, the call", "A teammate rang to say Deloitte had picked the whole team for summer internships."]
+          ],
+          "steps"
+        ],
+        [
+          "What to take from it",
+          [
+            "Deloitte chooses interns separately from the winners, so a good semi-final still counts.",
+            "Go to every workshop. The first test follows from them."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

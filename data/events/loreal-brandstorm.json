@@ -1,0 +1,88 @@
+{
+  "name": "L'Oréal Brandstorm",
+  "type": "Case or quiz",
+  "kind": "interview",
+  "lead": "Interviews with L'Oréal India for the top six teams",
+  "about": "A yearly idea contest for teams of three. The 2027 theme is AI in skin health and beauty, and India's winners pitch in Paris.",
+  "who": "Anyone aged 18 to 30, from any course or college",
+  "years": [1, 2, 3, 4],
+  "team": "Three people. Colleges can mix.",
+  "cost": "Free",
+  "months": [11],
+  "dates": [
+    ["closes", "2027-01-13"],
+    ["Semi-finals", "2027-02-16"],
+    ["National final", "2027-03-02"]
+  ],
+  "picked": true,
+  "note": "Everyone registers alone first, then joins one team. Ideas can be sent until 15 January.",
+  "official": "https://unstop.com/competitions/crp-loreal-brandstorm-2027-loreal-1806930",
+  "check": {
+    "url": "https://unstop.com/competitions/crp-loreal-brandstorm-2027-loreal-1806930",
+    "on": "2026-12-28",
+    "open": "Registration is open until 13 January 2027."
+  },
+  "sources": [
+    "https://unstop.com/competitions/crp-loreal-brandstorm-2027-loreal-1806930",
+    "https://www.loreal.com/en/press-release/hr-and-diversity/loreal-brandstorm-2027-building-the-ai-skills-of-tomorrow-s-beauty-innovators/"
+  ],
+  "rounds": [
+    ["Send your idea", "A three-slide PDF and a three-minute video with all three of you in it, by 15 January."],
+    ["Detailed idea", "Shortlisted teams send more between 28 January and 5 February."],
+    ["Semi-finals", "The top 20 teams present on 16 February."],
+    ["National final", "The top six, with a mentor each, on 2 March."],
+    ["Paris", "India's winners pitch against the other countries."]
+  ],
+  "prizes": [
+    "Interviews with L'Oréal India for the top six teams, and for some who reach the semi-finals.",
+    "A paid trip to Paris for the winners in India.",
+    "A paid job at a L'Oréal head office for the world winners, to build the idea."
+  ],
+  "tips": [
+    "Put one engineer, one designer and one person who can present in the team.",
+    "Judges score five things: new, sustainable, inclusive, possible and able to grow. Cover all five.",
+    "Record the video early. All three of you must be in it."
+  ],
+  "own": [
+    [
+      "L'Oréal's announcement for 2027",
+      "https://www.loreal.com/en/press-release/hr-and-diversity/loreal-brandstorm-2027-building-the-ai-skills-of-tomorrow-s-beauty-innovators/",
+      "The theme, and the free AI training that comes with it."
+    ]
+  ],
+  "learn": ["case", "ml"],
+  "people": [
+    {
+      "name": "Purvashri Vora",
+      "when": "2018",
+      "got": "Finalist",
+      "kind": "placed",
+      "result": "National finalist in 2018 from IMT Ghaziabad, later hired by L'Oréal",
+      "hook": "Went to salons to watch the problem before writing anything down.",
+      "quote": "Focus on consumer desirability, business viability and technological feasibility",
+      "did": [
+        "Went to salons to watch the problem before writing anything down.",
+        "Worked on it for about six months, with a L'Oréal mentor along the way.",
+        "Was hired by L'Oréal later, to work on Garnier."
+      ],
+      "story": "https://unstop.com/blog/loreal-brandstorm-winner-imt-ghaziabad",
+      "told": "on Unstop",
+      "links": [],
+      "sections": [
+        [
+          "What to copy",
+          [
+            "Go and watch the people who would use it.",
+            "Check three things about the idea: people want it, it can earn money, and it can be built.",
+            "Use the mentor rounds to change the idea, not to defend it."
+          ],
+          "tips"
+        ],
+        [
+          "Good to know",
+          ["It took about six months that year. The 2027 edition moves faster: ideas are due in January and the final in India is on 2 March."]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Tata Technologies InnoVent",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Job chances for every finalist",
+  "about": "Build a project in smart mobility over several months, then show it in Pune.",
+  "who": "Third and final-year B.E. and B.Tech students in India",
+  "years": [3, 4],
+  "team": "One to five people",
+  "cost": "Free",
+  "months": [6],
+  "before": [["opens", "2026-06-04"], ["closes", "2026-07-20"]],
+  "last": "4 June to 20 July 2026, final in January 2027",
+  "official": "https://www.tatatechnologies.com/innovent/",
+  "sources": [
+    "https://www.talentd.in/articles/tata-innovent",
+    "https://onlinemediacafe.com/business/tata-technologies-announces-winners-of-innovent-2026-focused-on-smart-mobility-offers-career-opportunities-to-all-finalists/"
+  ],
+  "rounds": [
+    ["Project idea", "An online form. It is checked for copying and read by experts."],
+    ["Working model", "Shown on a video call in October."],
+    ["Demo day", "In person in Pune in January."]
+  ],
+  "prizes": [
+    "₹3 lakh, 1 lakh and 50,000 for the top three teams.",
+    "All 42 finalists of the last edition were offered a chance at a job.",
+    "Awards for the best idea and the best prototype."
+  ],
+  "tips": [
+    "Your final-year project can be your entry if it fits the theme.",
+    "The last winner helped drivers who can't see well use the car's screen. A clear user beats a clever sensor.",
+    "More than 2,800 projects came in last time, so say what is new in your first two lines."
+  ],
+  "learn": ["build", "ml"]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Amazon ML Summer School",
+  "type": "Student program",
+  "kind": "experience",
+  "lead": "Classes by Amazon scientists",
+  "about": "Four weekends of free online machine learning classes by Amazon scientists. The top 3,000 applicants get seats.",
+  "who": "2027 and 2028 graduates",
+  "years": [2, 3],
+  "team": "Alone",
+  "cost": "Free, with no stipend",
+  "months": [5],
+  "before": [["opens", "2026-05-20"], ["closes", "2026-06-14"]],
+  "last": "20 May to 14 June 2026, but 21 to 31 July in 2025",
+  "check": {
+    "url": "https://press.aboutamazon.com/in/2026/8/amazons-machine-learning-summer-school-turns-five-over-12-000-students-trained-in-ai-ml-skills-across-india",
+    "on": "2026-12-25",
+    "open": "Dates and the test format come from other sites."
+  },
+  "sources": ["https://www.talentd.in/articles/amazon-ml-summer-school"],
+  "rounds": [
+    ["Apply", "Send a one-page resume and a 500-word statement of purpose."],
+    ["Test", "60 minutes, proctored: 20 multiple choice questions and two coding questions."],
+    ["Classes", "The top 3,000 get in. Eight modules over four weekends, taught live by Amazon scientists."]
+  ],
+  "prizes": [
+    "A letter from Amazon when you finish.",
+    "Amazon says top performers get noticed by its science hiring teams. No interview or internship is promised."
+  ],
+  "tips": [
+    "Study probability, statistics and linear algebra first.",
+    "Practise easy and medium coding questions.",
+    "Put at least one machine learning project on your resume."
+  ],
+  "learn": ["ml", "probability", "dsa"],
+  "people": [
+    {
+      "name": "Ravi",
+      "when": "2023",
+      "got": "Got in",
+      "kind": "in",
+      "result": "Selected in 2023",
+      "hook": "Put probability, statistics and linear algebra first. School maths was enough for the test.",
+      "did": [
+        "Put probability, statistics and linear algebra first.",
+        "Practised easy and medium LeetCode problems on arrays and maths.",
+        "Sat a test of 20 MCQs and 2 coding questions in 75 minutes."
+      ],
+      "story": "https://medium.com/@raviramgv/my-experience-with-amazon-ml-summer-school-2023-d99b7610fcda",
+      "links": [["LinkedIn", "https://www.linkedin.com/in/raviramgummuluri/"]],
+      "sections": [
+        ["The test in 2023", ["20 multiple choice questions and two coding questions in 75 minutes. In 2026 it was 60 minutes."]],
+        [
+          "How they prepared",
+          [
+            "School and first-year engineering maths was enough for the questions.",
+            "Easy and medium LeetCode problems on arrays and maths covered the coding part."
+          ]
+        ],
+        ["What came after", ["They finished the course and got a letter from Amazon, then a survey about job interest."]]
+      ]
+    }
+  ]
+}

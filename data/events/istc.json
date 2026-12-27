@@ -1,0 +1,39 @@
+{
+  "name": "ISTC trading conclave",
+  "type": "Quant",
+  "kind": "interview",
+  "lead": "Three days in Mumbai with Jane Street, Optiver and Jump",
+  "about": "The Indian Strategy & Trading Conclave: poker bots, a trading league and a qualifier online, then a final in Mumbai with trading firms in the room.",
+  "who": "Undergraduates at any IIT, BITS Pilani, Goa or Hyderabad, IIIT Hyderabad, IISc Bangalore and ISI Kolkata",
+  "years": [1, 2, 3, 4],
+  "colleges": true,
+  "cost": "Free",
+  "months": [1],
+  "dates": [
+    ["Pokerbots", "2027-01-18", "2027-01-24"],
+    ["Trading league", "2027-01-26"],
+    ["Qualifiers", "2027-02-13"],
+    ["Finale", "2027-03-12", "2027-03-14"]
+  ],
+  "official": "https://istc.co/",
+  "check": {"url": "https://istc.co/", "on": "2026-12-28", "open": "Registration is open. No last date is given."},
+  "sources": ["https://istc.co/", "https://quantchallenges.com/challenges/istc-2027-indian-strategy-and-trading-conclave-qc-3000"],
+  "rounds": [
+    ["Pokerbots", "Write a program that plays poker against everyone else's, over a week in January."],
+    ["Trading league", "One day of live trading games, on 26 January."],
+    ["Qualifiers", "13 February. The best go to Mumbai."],
+    ["Finale", "Three days in Mumbai with the sponsors."]
+  ],
+  "prizes": ["Travel and stay for the finale are paid for.", "Time with recruiters from the firms behind it: Jane Street, Optiver, Jump Trading and Da Vinci."],
+  "tips": [
+    "Register before 18 January, because the first round starts that day.",
+    "Write a simple bot that never crashes first, then make it clever.",
+    "Practise quick expected value sums, which come up in poker and trading games alike."
+  ],
+  "own": [
+    ["IIT Pokerbots", "https://iitpokerbots.in", "The poker bot round's own site."],
+    ["ISTC's code", "https://github.com/ISTC-code", "Starter code from the organisers."],
+    ["Pokerbots course by MIT", "https://github.com/mitpokerbots", "Past engines and sample bots from the contest that started it."]
+  ],
+  "learn": ["probability", "quant"]
+}

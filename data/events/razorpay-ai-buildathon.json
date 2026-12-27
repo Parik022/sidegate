@@ -1,0 +1,36 @@
+{
+  "name": "Razorpay AI Buildathon",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Internship at ₹75,000 a month",
+  "about": "Razorpay hires AI interns from what they build. There is no resume screen, aptitude test or group discussion.",
+  "who": "Current students graduating from 2027 to 2029",
+  "years": [2, 3, 4],
+  "months": [8],
+  "before": [["closes", "2026-09-05"]],
+  "last": "Closed 5 Sep 2026, by one listing",
+  "note": "One site saw the form still open on 3 December 2026, so check the page now.",
+  "official": "https://razorpay.com/buildathon",
+  "check": {"url": "https://razorpay.com/buildathon", "on": "2026-12-25", "open": ""},
+  "sources": [
+    "https://razorpay.com/buildathon",
+    "https://velonx.in/blog/razorpay-ai-buildathon-2026-tracks-eligibility-stipend-selection-process",
+    "https://www.masaischool.com/blog/hiring-hackathons-india-2027/"
+  ],
+  "rounds": [
+    ["Pick a track", "In 2026 they were commerce, risk, revenue recovery, finance or an open idea."],
+    ["Build it", "Make something that works for that track."],
+    ["Send your proof", "A public repo, a five-minute pitch video and how it is built."],
+    ["Panel", "Shortlisted builders explain their choices to a panel."]
+  ],
+  "prizes": ["An AI Builder internship at ₹75,000 a month, starting in September.", "It runs 6 or 12 months, in person in Bengaluru."],
+  "tips": ["Finish a small project well instead of half of a big one.", "Write a clear README and set-up steps.", "Be ready to defend each design decision."],
+  "own": [
+    [
+      "A project built for the 2026 Buildathon",
+      "https://github.com/srikrishna0603/razorpay-buildathon",
+      "An AI agent works out why a payment failed, and fixed rules decide what to do about it."
+    ]
+  ],
+  "learn": ["ml", "build"]
+}

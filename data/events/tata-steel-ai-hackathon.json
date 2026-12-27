@@ -1,0 +1,35 @@
+{
+  "name": "Tata Steel AI Hackathon",
+  "type": "Hackathon",
+  "kind": "offer",
+  "lead": "Full-time offers at Tata Steel for up to 20 people",
+  "about": "A hiring contest on HackerEarth: a machine learning round, then an AI agent to build, then interviews.",
+  "who": "Final-year students, freelancers and working professionals",
+  "years": [4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [5],
+  "before": [
+    ["opens", "2026-05-22"],
+    ["closes", "2026-05-31"],
+    ["AI agent round", "2026-06-05", "2026-06-15"],
+    ["Interviews", "2026-06-22", "2026-06-26"]
+  ],
+  "last": "Closed 31 May 2026, interviews 22 to 26 June",
+  "official": "https://www.hackerearth.com/community/challenges/competitive/tata-steel-ai-hackathon/",
+  "sources": [
+    "https://frontlinesmedia.in/tata-steel-ai-hackathon-2026-registration-eligibility-rounds-prizes-hiring-opportunities/",
+    "https://www.talentd.in/articles/tata-steel-ai-hackathon-2026"
+  ],
+  "rounds": [
+    ["Machine learning", "Ten days online. In 2026 it was about finding defects in rolled steel."],
+    ["AI agent", "Ten days to build one."],
+    ["Interviews", "For the best from both rounds."]
+  ],
+  "prizes": ["Up to 20 full-time offers.", "₹1 lakh as a joining bonus for the top three."],
+  "tips": [
+    "Practise on table data and image defect data, because the first round is a normal machine learning contest.",
+    "Build one small agent that uses tools before June."
+  ],
+  "learn": ["ml", "build"]
+}

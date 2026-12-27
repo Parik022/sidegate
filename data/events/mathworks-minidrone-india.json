@@ -1,0 +1,82 @@
+{
+  "name": "MathWorks Minidrone Competition, India",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "Fly your own code on a real drone at MathWorks",
+  "about": "Write the software that makes a small drone follow a line, first in a simulation and then on real hardware in Bengaluru.",
+  "who": "Students at any university in India",
+  "years": [1, 2, 3, 4],
+  "team": "Two to four people",
+  "cost": "Free, and the software is free for your team",
+  "months": [10],
+  "before": [
+    ["closes", "2026-10-20"],
+    ["Simulation due", "2026-11-05"],
+    ["Finale", "2026-11-25", "2026-11-26"]
+  ],
+  "last": "Closed 20 Oct 2026, finale 25 to 26 Nov",
+  "official": "https://in.mathworks.com/academia/student-competitions/minidrones/india.html",
+  "check": {
+    "url": "https://in.mathworks.com/academia/student-competitions/minidrones/india.html",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": [
+    "https://in.mathworks.com/academia/student-competitions/minidrones/india.html",
+    "https://internshala.com/competitions/mathworks-minidrone-competition-india-2026/"
+  ],
+  "rounds": [
+    ["Simulation", "Build a line-following drone in Simulink and send your model."],
+    ["Finale", "Two days in Bengaluru, running it on a real drone."]
+  ],
+  "prizes": ["Your model read by MathWorks engineers.", "Free MATLAB, Simulink and training for the team."],
+  "tips": ["You don't need to know Simulink. The free course takes a few hours.", "Get the drone to finish the track slowly before you make it fast."],
+  "own": [
+    [
+      "The competition's page",
+      "https://in.mathworks.com/academia/student-competitions/minidrones/india.html",
+      "The rules, the free software and the tutorials."
+    ]
+  ],
+  "learn": ["cpp", "hardware"],
+  "people": [
+    {
+      "name": "Pranav Srinivas Murali",
+      "when": "2019",
+      "got": "2nd",
+      "kind": "placed",
+      "result": "Second at the 2019 world event with team Beeclust from SRM, then an intern at MathWorks",
+      "hook": "Had a second method ready for the tracks where the first one failed.",
+      "did": [
+        "Worked through the camera, the path and the flight control one at a time.",
+        "Had a second method ready for the tracks where the first one failed.",
+        "Planned for the real drone, not only the simulation."
+      ],
+      "story": "https://blogs.mathworks.com/racing-lounge/2020/11/09/how-to-win-conversations-with-mathworks-minidrone-competition-winners/",
+      "told": "on MathWorks' blog",
+      "links": [],
+      "sections": [
+        [
+          "How they got there",
+          [
+            "First the camera: finding the line in each picture.",
+            "Then planning the path, then keeping the drone steady along it.",
+            "Their first method failed on some tracks, so they built others to fall back on."
+          ],
+          "steps"
+        ],
+        [
+          "What to copy",
+          [
+            "Expect the first weeks to be frustrating, and keep changing one thing at a time.",
+            "Allow for the real world: light, wind and a drone that drifts.",
+            "Take MathWorks' free Onramp courses first. A team from Dublin that won in 2020 started there too.",
+            "Split the work, meet often and keep the model in Git."
+          ],
+          "tips"
+        ],
+        ["Good to know", ["This was the world event at a robotics conference in 2019. The Indian finale is now held in Bengaluru."]]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "IICPC Global QuantFest",
+  "type": "Quant",
+  "kind": "interview",
+  "lead": "Interviews with Jane Street, Optiver and others",
+  "about": "A contest in probability, algorithms and markets by the people behind CodeFest. It ends with four days in Chennai.",
+  "who": "Students at IITs, IIITs, ISI, BITS Pilani and other colleges",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [7],
+  "before": [
+    ["opens", "2026-07-20"],
+    ["closes", "2026-08-20"],
+    ["Prelims", "2026-08-23"],
+    ["Regionals", "2026-09-20"],
+    ["Finale", "2026-10-17", "2026-10-20"]
+  ],
+  "last": "20 July to 20 Aug 2026, finale 17 to 20 Oct",
+  "official": "https://quantfest.iicpc.com",
+  "check": {"url": "https://codeforces.com/blog/entry/155466", "on": "2026-12-28", "open": "The 2026 edition is over. The next one isn't announced."},
+  "sources": ["https://codeforces.com/blog/entry/155466"],
+  "rounds": [
+    ["Prelims", "On a screen that is watched. The top 600, and 20 more women, go on."],
+    ["Regionals", "In person at ten IITs and IIIT Delhi: two probability papers and one on dynamic programming."],
+    ["Finale", "About 80 people in Chennai: a probability exam, trading simulations and sessions with the firms."]
+  ],
+  "prizes": ["More than $10,000 in prizes.", "The sponsors in 2026 were Optiver, Jane Street, HRT, IMC, Da Vinci and DRW."],
+  "tips": [
+    "Find which of the three parts you are worst at and spend most of your time there.",
+    "Regionals have a whole paper on dynamic programming.",
+    "Play market making games with friends."
+  ],
+  "learn": ["probability", "dsa", "quant"],
+  "more": [
+    [
+      "second place, by Dev Shah of IIT Guwahati",
+      2025,
+      "https://www.linkedin.com/posts/dev-shah-iitg_thrilled-to-secure-2nd-place-at-iicpc-quantfest-activity-7391473410129674241-AeG1"
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "DESIS Ascend Educare (D. E. Shaw)",
+  "type": "Student program",
+  "kind": "experience",
+  "lead": "Mentoring and ₹50,000 at D. E. Shaw",
+  "about": "D. E. Shaw's mentoring program for women who want to work in technology. It takes about eight hours a week, mostly online on weekends.",
+  "who": "Second and third years of a BE or BTech, third and fourth years of a dual degree, and MTech, MS or MCA students",
+  "years": [2, 3],
+  "women": true,
+  "team": "Alone",
+  "months": [9],
+  "last": "January to March 2026",
+  "note": "The start moves from year to year, so look out for it from September to December.",
+  "official": "https://www.deshawindia.com/ascend-educare",
+  "check": {
+    "url": "https://www.deshawindia.com/ascend-educare",
+    "on": "2026-12-25",
+    "open": "The page describes the program that ran from October 2024 to March 2025. A later brochure says the next one ran from January to March 2026."
+  },
+  "sources": ["https://www.scribd.com/document/941195470/DESIS-Ascend-Educare-Brochure-Edition-5"],
+  "rounds": [
+    ["Apply", "Online, with a resume that shows your GPA and course."],
+    ["Online test", "General aptitude and programming."],
+    ["Interview", "Online. One mentee had a coding interview, then a short talk about motivation."]
+  ],
+  "prizes": [
+    "₹50,000, paid once.",
+    "Classes on core technology, problem solving, design and presenting.",
+    "A paid trip to the Hyderabad office for the opening and closing days."
+  ],
+  "tips": ["Write several drafts of the letter.", "Practise aptitude questions against the clock."],
+  "learn": ["dsa"],
+  "people": [
+    {
+      "name": "Kashish Purswani",
+      "when": "2021",
+      "got": "Got in",
+      "kind": "in",
+      "result": "Selected in 2021, in second year",
+      "did": [
+        "Wrote the letter of intent in several drafts.",
+        "Told it as a personal story: interests, challenges and the path so far.",
+        "Practised aptitude and data structures before the timed test."
+      ],
+      "story": "https://medium.com/codess-cafe/desis-ascend-educare-program-2c3755e98fc1",
+      "sections": [
+        ["Getting in", ["A letter of intent, then a timed online test on aptitude and data structures."]],
+        ["What happened", ["The program started in October 2021. Their group's project won first prize among second years."]],
+        [
+          "Their advice",
+          ["Write several drafts of the letter.", "Tell it as your own story.", "Practise aptitude questions against a clock."],
+          "tips"
+        ]
+      ]
+    },
+    {
+      "name": "Dhanya Venkatesh",
+      "when": "2024",
+      "got": "Got in",
+      "kind": "in",
+      "result": "Selected for the 2024 to 2025 program",
+      "did": [
+        "Practised dynamic programming, graphs, binary search and arrays.",
+        "Prepared a short introduction.",
+        "Read about the company before the interview."
+      ],
+      "story": "https://medium.com/@dhanyavenkatesh2k26/my-journey-with-d-e-shaw-indias-desis-ascend-educare-program-c37c1ae973ff",
+      "links": [["LinkedIn", "https://www.linkedin.com/in/dhanyavenkatesh24"]],
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "A form with marks, achievements and a resume.",
+            "A test with six aptitude questions and two coding problems. This removed the most people.",
+            "A 30-minute coding interview, explaining each step.",
+            "A 15-minute talk about motivation, on the same day.",
+            "The result came about a week later."
+          ],
+          "steps"
+        ],
+        ["Their advice", ["Answer the personal questions honestly.", "Say your approach out loud as you code."], "tips"]
+      ]
+    }
+  ]
+}

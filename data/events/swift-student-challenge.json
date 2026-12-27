@@ -1,0 +1,86 @@
+{
+  "name": "Apple Swift Student Challenge",
+  "type": "Hackathon",
+  "kind": "experience",
+  "lead": "A trip to Cupertino for the best, and an Apple developer account",
+  "about": "Build a small app about something you care about. Apple picks winners every year, and invites the very best to its headquarters.",
+  "who": "Students aged 13 or older who don't work as a full-time developer",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free, but you need a Mac or an iPad to build on",
+  "months": [2],
+  "dates": [["opens", "2027-02-08"], ["closes", "2027-02-28"]],
+  "official": "https://developer.apple.com/swift-student-challenge/",
+  "check": {
+    "url": "https://developer.apple.com/swift-student-challenge/eligibility/",
+    "on": "2026-12-28",
+    "open": "Opens 8 February 2027. Any Apple platform is allowed this year."
+  },
+  "sources": ["https://developer.apple.com/swift-student-challenge/", "https://education.apple.com/resource/250019814"],
+  "rounds": [
+    ["Build", "An app or app playground that can be understood in three minutes. It must work without the internet and be in English."],
+    ["Submit", "One ZIP file, up to 500 MB, between 8 and 28 February."],
+    ["Results", "Winners hear by email. In 2025 that was in late March."]
+  ],
+  "prizes": ["A year in the Apple Developer Program and a gift, for every winner.", "A trip to Apple in Cupertino for the Distinguished Winners."],
+  "tips": [
+    "Choose something personal. Judges look for creativity, inclusion and social impact.",
+    "Make the first minute count, because the whole thing is judged in three.",
+    "Try it with the internet switched off before you send it."
+  ],
+  "own": [
+    ["A winner's app, with its code", "https://github.com/alessiorubicini/Screenplay-Genie", "Screenplay Genie, a 2025 winner."],
+    ["Apple's rules on who can enter", "https://developer.apple.com/swift-student-challenge/eligibility/", "Ages by country, and what to send."],
+    ["How Apple says to get ready", "https://developer.apple.com/swift-student-challenge/get-ready", "Sessions and samples from Apple."],
+    ["Apps from other winners", "https://www.github.com/wwdc/2026", "What people sent in for 2026, with code."]
+  ],
+  "learn": ["build"],
+  "people": [
+    {
+      "name": "Alessio Rubicini",
+      "when": "2025",
+      "got": "Won",
+      "kind": "won",
+      "result": "Won in 2025, after a rejection in 2024",
+      "hook": "Turned down in 2024. Came back with an iPad app that teaches how to write a screenplay.",
+      "quote": "Don't discard an idea just because it's been done before",
+      "did": [
+        "Was turned down in 2024, and put that down to the design.",
+        "Dropped two ideas, then built an iPad app that teaches you to write a screenplay.",
+        "Spent almost a month on it, a little at a time."
+      ],
+      "story": "https://alessiorubicini.medium.com/my-swift-student-challenge-304f9033bb09",
+      "links": [
+        ["GitHub", "https://github.com/alessiorubicini"],
+        ["Medium", "https://alessiorubicini.medium.com"]
+      ],
+      "sections": [
+        [
+          "How it went",
+          [
+            ["The first try, 2024", "A small app that simulated web requests. It was turned down, and Alessio puts that down to the design."],
+            [
+              "Finding the idea",
+              "An app about the solar system and one for blind users were dropped. The one that stayed came from a question: what if an app taught me to write a screenplay?"
+            ],
+            [
+              "Building it",
+              "Short lessons, then a free page where your script is laid out like a real one as you type. In Swift and SwiftUI, in almost a month."
+            ],
+            ["The email, 27 March 2025", "It won, and later came an invitation to spend three days at Apple in Cupertino for WWDC."]
+          ],
+          "steps"
+        ],
+        [
+          "What to copy",
+          [
+            "An idea that has been done before is fine, if yours comes from something you care about.",
+            "Spend a little time on it every day instead of one long push.",
+            "Look hard at the design. It is what went wrong the first time."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

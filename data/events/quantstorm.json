@@ -1,0 +1,36 @@
+{
+  "name": "QuantStorm",
+  "type": "Quant",
+  "kind": "experience",
+  "lead": "₹1 lakh for the winner, sponsored by Jane Street and Optiver",
+  "about": "Write a trading bot, then trade against the other finalists live. Run by the quant clubs of IIT Bombay, Delhi and Guwahati.",
+  "who": "Undergraduate engineering students in India",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [8],
+  "before": [
+    ["closes", "2026-08-16"],
+    ["Round 1", "2026-08-17"],
+    ["Final", "2026-09-25"]
+  ],
+  "last": "Closed 16 Aug 2026, final 25 Sep",
+  "official": "https://unstop.com/hackathons/quantstorm-iit-guwahati-1733840",
+  "check": {
+    "url": "https://unstop.com/hackathons/quantstorm-iit-guwahati-1733840",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://unstop.com/hackathons/quantstorm-iit-guwahati-1733840"],
+  "rounds": [
+    ["Round 1", "Online trading games, and a bot you write that plays them by itself."],
+    ["Final", "About 40 people at IIT Bombay, in a simulated market where conditions keep changing."]
+  ],
+  "prizes": ["₹1 lakh, 60,000, 40,000, 30,000 and 20,000 for the top five."],
+  "tips": [
+    "Learn what a spread is and why holding too much of anything is a risk.",
+    "Start with a bot that quotes both sides and widens when it is unsure.",
+    "Change one thing at a time and write down what happened."
+  ],
+  "learn": ["quant", "probability"]
+}

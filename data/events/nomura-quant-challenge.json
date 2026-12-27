@@ -1,0 +1,31 @@
+{
+  "name": "Nomura Global Markets Quant Challenge",
+  "type": "Quant",
+  "kind": "interview",
+  "lead": "Interviews and job offers in Nomura's markets team",
+  "about": "A weekend of quant problems online, set by Nomura's Global Markets team in India.",
+  "who": "Third and final-year B.Tech, dual degree and M.Sc students, from any branch",
+  "years": [3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [5],
+  "before": [
+    ["closes", "2026-06-01"],
+    ["Contest", "2026-06-05", "2026-06-07"]
+  ],
+  "last": "Closed 1 June 2026, contest 5 to 7 June",
+  "official": "https://www.nomura.com/india/careers/news-campus-events/",
+  "check": {
+    "url": "https://www.nomura.com/india/careers/news-campus-events/",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://www.nomura.com/india/careers/news-campus-events/"],
+  "rounds": [
+    ["Contest", "48 hours online, from Friday 6 PM to Sunday 6 PM."],
+    ["Finalists", "They meet Nomura's senior people."]
+  ],
+  "prizes": ["A chance at an interview or a job offer before placements.", "Apple products for finalists."],
+  "tips": ["Keep the whole weekend free.", "Revise probability, statistics and options, and have your Python notebook set up before Friday."],
+  "learn": ["probability", "quant", "ml"]
+}

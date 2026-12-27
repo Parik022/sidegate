@@ -1,0 +1,152 @@
+{
+  "name": "IMC Prosperity",
+  "type": "Quant",
+  "kind": "experience",
+  "lead": "Real trading practice and cash prizes",
+  "about": "An online trading game over about two weeks. You write a Python bot and solve a manual puzzle each round.",
+  "who": "University students, 18 or older. Teams in India can win prizes",
+  "years": [1, 2, 3, 4],
+  "team": "Up to five people",
+  "cost": "Free",
+  "months": [4],
+  "before": [["Contest", "2026-04-14", "2026-04-30"]],
+  "last": "14 to 30 Apr 2026",
+  "official": "https://prosperity.imc.com/",
+  "check": {"url": "https://prosperity.imc.com/", "on": "2026-12-25", "open": ""},
+  "sources": ["https://quantvault.org/quant-trading-competitions-2026.html"],
+  "rounds": [
+    ["Tutorial", "Try the platform and sample data."],
+    ["Five rounds in about two weeks", "New products appear each round. You upload an improved Python bot and answer a manual puzzle."]
+  ],
+  "prizes": ["In 2026 the top three teams won 25,000, 10,000 and 5,000 US dollars.", "Another 5,000 US dollars for the best score on the manual puzzles."],
+  "tips": [
+    "Prepare a backtester and a way to see the order book before it starts.",
+    "Practise on last year's public data.",
+    "Improve a strategy that works instead of starting again each round."
+  ],
+  "own": [
+    ["2nd place write-up, 2025", "https://github.com/TimoDiehm/imc-prosperity-3", "Every round explained, written for beginners too."],
+    ["2nd place write-up, 2024", "https://github.com/ericcccsliu/imc-prosperity-2", "Code, tools and research notes."],
+    ["Open source backtester", "https://github.com/jmerle/imc-prosperity-3-backtester", "Test your bot on your own laptop."]
+  ],
+  "learn": ["quant", "probability"],
+  "people": [
+    {
+      "name": "Timo Diehm and Arne Witt",
+      "short": "team Frankfurt Hedgehogs",
+      "when": "2025",
+      "got": "2nd",
+      "kind": "placed",
+      "result": "2nd in the world in 2025",
+      "hook": "Practised on the public data from the year before, and built their own dashboard.",
+      "quote": "Having the right tools prepared before the competition is critical for maximum efficiency",
+      "did": [
+        "Practised on the public data from the year before.",
+        "Built their own dashboard to see the order book clearly.",
+        "Used an open source backtester alongside the official one."
+      ],
+      "story": "https://github.com/TimoDiehm/imc-prosperity-3",
+      "links": [
+        ["Timo on GitHub", "https://github.com/TimoDiehm"],
+        ["Timo on LinkedIn", "https://www.linkedin.com/in/timo-diehm"],
+        ["Arne on LinkedIn", "https://www.linkedin.com/in/arne-witt"]
+      ],
+      "sections": [
+        [
+          "The contest",
+          ["Five rounds over fifteen days, against more than 12,000 teams.", "Products grew from 3 to 15, including basket and option style ones."]
+        ],
+        [
+          "How they prepared",
+          [
+            "They used the previous year's public data to set up and test everything before day one.",
+            "They built their own dashboard, made for speed and not looks."
+          ]
+        ],
+        [
+          "What they built",
+          [
+            "Bots for market making, arbitrage between related products and option trading.",
+            "They tested with an open source backtester as well as the official site."
+          ]
+        ],
+        ["Good to know", ["They share their final code and explain every round, with links for beginners."]]
+      ]
+    },
+    {
+      "name": "Jerry Chang, Eric Liu, Sreekar Bathula and Nathan Liu",
+      "short": "team Linear Utility",
+      "when": "2024",
+      "got": "2nd",
+      "kind": "placed",
+      "result": "2nd in the world in 2024",
+      "did": ["Built a backtester very early, then used it to search for the best settings.", "Read their logs to find good trades the bot had missed."],
+      "story": "https://github.com/ericcccsliu/imc-prosperity-2",
+      "links": [
+        ["Eric on GitHub", "https://github.com/ericcccsliu"],
+        ["Jerry on GitHub", "https://github.com/jcgs2503"],
+        ["Sreekar on GitHub", "https://github.com/sreekar-bathula"],
+        ["Nathan on GitHub", "https://github.com/liu-nathan"]
+      ],
+      "sections": [
+        ["The contest", ["Fifteen days against more than 9,000 teams.", "They were third after round one and finished second."]],
+        [
+          "What they built",
+          [
+            "Their own backtester, which replayed old data exactly as the contest would.",
+            "A dashboard where one click lined up every chart to the same moment."
+          ]
+        ],
+        [
+          "What worked",
+          [
+            "They noticed one steady market maker in the order book and used its price as the fair price.",
+            "They made zero-profit trades to free up their position limit, which raised profit by about 3 percent."
+          ]
+        ],
+        ["What to copy", ["Build tools first.", "Look at the trades your bot didn't make."], "tips"]
+      ]
+    },
+    {
+      "name": "Anant Consul",
+      "when": "2025",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Won the 2025 edition from ISI Kolkata, then interned at IMC",
+      "hook": "Entered twice before the year it went right.",
+      "quote": "Have fun during this event. Take it seriously a bit",
+      "did": [
+        "Entered twice before the year it went right.",
+        "Read the code that earlier teams had put online.",
+        "Split the work between teammates and kept each other to it."
+      ],
+      "story": "https://www.imc.com/in/articles/from-prosperity-to-imc-internship-anant-consul-s-journey",
+      "told": "on IMC's site",
+      "links": [],
+      "sections": [
+        [
+          "How it went",
+          [
+            ["Prosperity 1 and 2", "Took part in both, before the year the team won."],
+            ["Prosperity 3, 2025", "Won it, from ISI Kolkata."],
+            ["The interview", "The win led to one at IMC."],
+            ["The internship", "Passed the interview and interned there."]
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Pick teammates who will really put in the hours.",
+            "Divide the work, and check on each other.",
+            "Learn some Python before it starts, and read past teams' code.",
+            "Don't lean on AI too much.",
+            "Keep going when you are low on the board."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ],
+  "more": [["top 3 percent, team report", 2026, "https://github.com/bhavyakansal1/IMC-UT-Prosperity-Team-Report"]]
+}

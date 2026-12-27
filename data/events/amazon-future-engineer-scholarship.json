@@ -1,0 +1,78 @@
+{
+  "name": "Amazon Future Engineer scholarship",
+  "type": "Student program",
+  "kind": "offer",
+  "lead": "₹2 lakh scholarship and a paid internship chance",
+  "about": "Amazon's scholarship for women starting computer science degrees, with mentors and training for four years.",
+  "who": "First years, family income below 4 lakh rupees",
+  "years": [1],
+  "women": true,
+  "team": "Alone",
+  "cost": "Free",
+  "months": [8],
+  "dates": [["opens", "2026-08-01"], ["closes", "2026-12-31"]],
+  "unofficial": true,
+  "note": "The charity that runs it hasn't put this year's closing date on its page. Two scholarship sites say 31 December, so apply before then.",
+  "official": "https://ffe.org/amazon-future-engineer/",
+  "check": {
+    "url": "https://press.aboutamazon.com/in/2026/5/amazon-future-engineer-program-expands-to-2-200-scholars-with-500-new-scholarships-for-women-in-computer-science",
+    "on": "2026-12-28",
+    "open": "The dates and the income limit come from scholarship sites."
+  },
+  "sources": [
+    "https://www.buddy4study.com/scholarship/amazon-future-engineer-scholarship-programme-2026",
+    "https://internshala.com/competitions/amazon-future-engineer-scholarship/"
+  ],
+  "rounds": [
+    ["Apply online", "You need admission through an entrance exam or state counselling."],
+    ["Review", "They look at marks, family income and your documents."],
+    ["Essay", "Some applicants are asked for one. Results come by 31 March 2027."]
+  ],
+  "prizes": [
+    "₹50,000 a year for four years, and a laptop.",
+    "A chance at a paid eight-week Amazon internship after second year.",
+    "Mentoring by Amazon engineers."
+  ],
+  "tips": ["Family income must be below ₹4 lakh a year.", "First-generation graduates get preference."],
+  "learn": ["dsa", "core"],
+  "people": [
+    {
+      "name": "Disha Timbadiya",
+      "page": "disha-timbadiya-amazon",
+      "when": "2024",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Got the scholarship, then an Amazon internship, 2024",
+      "did": [
+        "Wrote honest essays about family, goals and helping others.",
+        "Went to weekend classes from May 2023 to January 2024.",
+        "Practised coding daily with a timer."
+      ],
+      "story": "https://medium.com/codess-cafe/a-journey-of-scholarship-mentorship-and-internship-my-experience-as-an-afe-amazon-scholar-2cf3d2662a14",
+      "links": [["LinkedIn", "https://www.linkedin.com/in/dishatimbadiya/"]],
+      "sections": [
+        [
+          "Getting the scholarship",
+          ["A form with essays on goals, strengths and family income.", "A 30 to 45 minute video interview, with a parent present."]
+        ],
+        [
+          "Getting the internship",
+          [
+            "Weekend classes on Java, data structures, Linux, networks and databases.",
+            "A final test with two coding questions and 38 multiple choice.",
+            "130 of the 500 scholars got internships that year."
+          ]
+        ],
+        [
+          "Their advice",
+          [
+            "Look for more than one way to solve each problem, and know how fast each is.",
+            "Balance coding practice with building things.",
+            "Revise core subjects often."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ]
+}

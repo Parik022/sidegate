@@ -1,0 +1,28 @@
+{
+  "name": "Explore HRT, Mumbai",
+  "type": "Quant",
+  "kind": "interview",
+  "lead": "Faster route to HRT internships",
+  "about": "Hudson River Trading brings first and second years to its office for a hands-on look at quant finance.",
+  "who": "First and second years",
+  "years": [1, 2],
+  "team": "Alone",
+  "cost": "Free. HRT pays for travel and hotel.",
+  "months": [12],
+  "dates": [
+    ["opens", "2026-12-17"],
+    ["Program", "2027-04-04", "2027-04-06"]
+  ],
+  "picked": true,
+  "note": "HRT gives no closing date, so apply early.",
+  "official": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676",
+  "check": {"url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676", "on": "2026-12-28", "open": "Applications are open."},
+  "sources": ["https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676", "https://x.com/WeAreHRT/status/2133651582667600315"],
+  "rounds": [
+    ["Apply", "On HRT's careers page. It asks for good C++ or Python and a strong interest in technology."],
+    ["The program", "Three days in Mumbai, 4 to 6 April, with HRT's teams. HRT also runs it in Singapore and London."]
+  ],
+  "prizes": ["It may lead to faster consideration for later internships.", "Tech talks and project work with HRT's teams."],
+  "tips": ["You need strong C++ or Python.", "Maths, computer science, statistics and physics students can apply."],
+  "learn": ["probability", "cpp"]
+}

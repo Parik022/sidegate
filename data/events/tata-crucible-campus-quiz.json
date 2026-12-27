@@ -1,0 +1,72 @@
+{
+  "name": "Tata Crucible Campus Quiz",
+  "type": "Case or quiz",
+  "kind": "offer",
+  "lead": "Tata internships for the top four",
+  "about": "The Tata group's business quiz for college students, from an online round to a national final.",
+  "who": "Full-time college students, 18 or older",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [12],
+  "dates": [["closes", "2027-01-23"]],
+  "unofficial": true,
+  "official": "https://www.tatacrucible.com/campus-quiz/",
+  "check": {
+    "url": "https://www.tatacrucible.com/campus-quiz/",
+    "on": "2026-12-25",
+    "open": "Tata's page doesn't say when registration closes. Other sites say 23 or 30 January."
+  },
+  "sources": ["https://www.alvaar.in/2026/11/tata-crucible-campus-quiz-2026.html"],
+  "rounds": [
+    [
+      "Online round 1",
+      "15 questions with 20 seconds each, on any day while registration is open. The top 300 from each of 18 clusters go on, half of them women."
+    ],
+    ["Online round 2", "30 questions with 30 seconds each. The top eight from each cluster go on."],
+    ["Cluster finals", "In person. The top two go on."],
+    ["Zonal finals", "One winner from each of six zones."],
+    ["National final", "The six zone winners."]
+  ],
+  "prizes": [
+    "A Tata internship of about two months for the winner and three runners-up. Some pay a stipend.",
+    "₹2.5 lakh for the winner and ₹35,000 for each cluster winner.",
+    "A ₹50 voucher and a certificate for everyone who plays round 1."
+  ],
+  "tips": ["You get one attempt at each online round.", "Follow business news and learn the Tata companies."],
+  "own": [
+    ["This year's rounds and prizes", "https://www.alvaar.in/2026/11/tata-crucible-campus-quiz-2026.html", "Each round, its timing and what it pays."],
+    [
+      "The 2025 listing on Unstop",
+      "https://api.unstop.com/quiz/tata-crucible-campus-quiz-2025-tata-crucible-campus-quiz-2025-tata-group-1541553",
+      "Rules and dates from last time."
+    ]
+  ],
+  "people": [
+    {
+      "name": "Sanidhy Singh Raghuwanshi",
+      "when": "2026",
+      "got": "Won",
+      "kind": "won",
+      "result": "National champion, 2025 to 2026, from over 10 lakh entries",
+      "hook": "Learned business news from classmates and class discussions.",
+      "did": [
+        "Joined quiz events at college.",
+        "Learned business news from classmates and class discussions.",
+        "Went through four stages, from the online round to a final of eight."
+      ],
+      "story": "https://www.spjimr.org/announcement/spjimr-participant-wins-tata-crucible-campus-quiz-2025-26-national-championship/",
+      "told": "on SPJIMR's site",
+      "sections": [
+        ["What they won", ["₹2.5 lakh, the trophy and Taj vouchers."]],
+        [
+          "How they prepared",
+          [
+            "They say it wasn't direct preparation. Regular quizzing and talking about business with classmates built it up.",
+            "They were studying management at SPJIMR in Mumbai."
+          ]
+        ]
+      ]
+    }
+  ]
+}

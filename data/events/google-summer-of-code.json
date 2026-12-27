@@ -1,0 +1,82 @@
+{
+  "name": "Google Summer of Code",
+  "type": "Open source",
+  "kind": "offer",
+  "lead": "Paid open source work",
+  "about": "Google pays new contributors to work on open source projects with a mentor.",
+  "who": "Anyone 18 or older",
+  "years": [1, 2, 3, 4],
+  "team": "Alone",
+  "cost": "Free",
+  "months": [3],
+  "dates": [["opens", "2027-03-15"], ["closes", "2027-03-30"]],
+  "before": [["opens", "2026-03-16"], ["closes", "2026-03-31"]],
+  "last": "16 to 31 Mar 2026",
+  "official": "https://summerofcode.withgoogle.com/",
+  "check": {"url": "https://developers.google.com/open-source/gsoc/timeline", "on": "2026-12-25", "open": ""},
+  "sources": ["https://developers.google.com/open-source/gsoc/timeline"],
+  "rounds": [
+    ["Find a project", "Organisations are announced in February. Pick one and start with small fixes."],
+    ["Write a proposal", "Applications are open from 15 to 30 March 2027."],
+    ["Code with a mentor", "Selected contributors work through the summer."]
+  ],
+  "prizes": ["A stipend from Google.", "Merged code in a project people use."],
+  "tips": [
+    "Talk to the community well before March.",
+    "Get at least one small change merged before you apply.",
+    "Show a draft of your proposal to a mentor early."
+  ],
+  "own": [
+    ["Writing a proposal", "https://google.github.io/gsocguides/student/writing-a-proposal", "The official contributor guide."],
+    ["Google's advice for applicants", "https://developers.google.com/open-source/gsoc/help/student-advice", "Short and practical."],
+    ["Accepted proposals, 2025", "https://github.com/SammanSarkar/GSoC_archive_2025", "43 real proposals that were accepted."],
+    [
+      "Google's flyer for 2027",
+      "https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2027Flyer.pdf",
+      "The dates and rules on one page."
+    ]
+  ],
+  "learn": ["opensource"],
+  "people": [
+    {
+      "name": "Tarun Singh",
+      "when": "2026",
+      "got": "Got in",
+      "kind": "in",
+      "result": "Selected in 2026 on the third try, from an MCA at a college in Delhi",
+      "hook": "Turned down in 2024 and 2025, but kept working on the same project.",
+      "did": [
+        "Kept working on the same project after two rejections.",
+        "Asked the mentor for feedback each time.",
+        "Wrote the proposal from bugs they had really fixed and files they had really read."
+      ],
+      "story": "https://blog.devtarun.com/open-source/how-i-got-into-google-summer-of-code-2026-as-a-tier-3-mca-student",
+      "links": [
+        ["GitHub", "https://github.com/tarunsinghofficial"],
+        ["LinkedIn", "https://www.linkedin.com/in/tarunsingh24"]
+      ],
+      "sections": [
+        [
+          "The path",
+          [
+            "Started with documentation for the Open Transit Software Foundation in late 2023.",
+            "Rejected in 2024 and again in 2025, but kept contributing to its transit web app.",
+            "Selected in April 2026 to work on favourites, service alerts and accessibility in that app."
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Start four to five months before applications open.",
+            "Send a few useful changes instead of many tiny ones, and don't use AI to make them.",
+            "Talk through the proposal with the mentor first.",
+            "Keep contributing even if you aren't picked."
+          ],
+          "tips"
+        ]
+      ]
+    }
+  ],
+  "more": [["accepted proposals", 2025, "https://github.com/SammanSarkar/GSoC_archive_2025"]]
+}

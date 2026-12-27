@@ -1,0 +1,36 @@
+{
+  "name": "IMC Women in Trading & Technology",
+  "type": "Student program",
+  "kind": "experience",
+  "lead": "Two paid days at IMC's Mumbai office",
+  "about": "Two days with IMC's traders, engineers and researchers in Mumbai, working on the kind of problems they solve.",
+  "who": "Second year women in a BTech, BE, dual degree or BS Maths at an IIT, BITS Pilani or BITS Goa",
+  "years": [2],
+  "women": true,
+  "colleges": true,
+  "team": "Alone",
+  "cost": "Free. Flights and stay are paid for.",
+  "months": [10],
+  "before": [
+    ["closes", "2026-10-27"],
+    ["Program", "2026-12-01", "2026-12-02"]
+  ],
+  "picked": true,
+  "last": "Closed 27 Oct 2026, program 1 to 2 Dec",
+  "official": "https://www.imc.com/in/careers/students-graduates/programs/womens-talent",
+  "check": {
+    "url": "https://www.imc.com/in/careers/students-graduates/programs/womens-talent",
+    "on": "2026-12-28",
+    "open": "The 2026 edition is over. The next one isn't announced."
+  },
+  "sources": ["https://www.imc.com/in/careers/students-graduates/programs/womens-talent"],
+  "rounds": [
+    ["Apply", "Online."],
+    ["Online test", "Sent after they read your application."],
+    ["Video interview", "For those who are shortlisted."],
+    ["Mumbai", "Two days at the office."]
+  ],
+  "prizes": ["Flights and a place to stay.", "Two days with the people you would work with."],
+  "tips": ["There is no CGPA or branch rule, so apply even if yours is low.", "You don't need to know finance."],
+  "learn": ["probability", "quant"]
+}

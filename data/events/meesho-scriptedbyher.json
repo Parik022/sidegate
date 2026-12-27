@@ -1,0 +1,30 @@
+{
+  "name": "Meesho ScriptedByHer",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Internship and job interviews",
+  "about": "Meesho's hackathon for women in final year, ending with a live finale at its Bengaluru office.",
+  "who": "2027 graduates (final year)",
+  "years": [4],
+  "women": true,
+  "team": "1 to 3 people. Teams can mix colleges.",
+  "cost": "Free",
+  "months": [6],
+  "before": [["opens", "2026-06-08"], ["closes", "2026-06-19"]],
+  "last": "8 to 19 June 2026",
+  "official": "https://www.meesho.io/early-careers/scripted-by-her",
+  "check": {
+    "url": "https://www.meesho.io/early-careers/scripted-by-her",
+    "on": "2026-12-25",
+    "open": "Meesho's page still describes 2025. The 2026 dates come from Internshala."
+  },
+  "sources": ["https://internshala.com/competitions/meesho-scripted-by-her-2-0/"],
+  "rounds": [
+    ["Coding challenge", "Online, on HackerEarth."],
+    ["Build", "Work on an idea for the theme, with Meesho engineers as mentors."],
+    ["Finale", "At Meesho's office. The trip is paid for."]
+  ],
+  "prizes": ["Finalists may get interviews for a six-month internship or a full-time job.", "A prize pool of ₹2.25 lakh."],
+  "tips": ["Each person can be in only one team."],
+  "learn": ["dsa", "build"]
+}

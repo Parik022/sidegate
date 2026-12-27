@@ -1,0 +1,68 @@
+{
+  "name": "HackOn with Amazon",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Amazon interview chances",
+  "about": "Amazon's hackathon for second and third years, ending with a final in front of Amazon's leaders.",
+  "who": "2027 and 2028 graduates in computer science, IT or circuit branches, CGPA 6.5 or more",
+  "years": [2, 3],
+  "team": "2 or 3 people. Cross-college teams are allowed.",
+  "cost": "Free",
+  "months": [5],
+  "before": [
+    ["closes", "2026-05-28"],
+    ["Hackathon", "2026-06-13", "2026-06-14"]
+  ],
+  "last": "Closed 28 May 2026, hackathon 13 to 14 June",
+  "official": "https://unstop.com/hackathons/crp-hackon-with-amazon-60-amazon-1682652",
+  "check": {"url": "https://unstop.com/hackathons/crp-hackon-with-amazon-60-amazon-1682652", "on": "2026-12-25", "open": ""},
+  "sources": ["https://unstop.com/blog/hackon-with-amazon"],
+  "rounds": [
+    [
+      "Coding challenge",
+      "100 minutes, alone and proctored, with coding questions and multiple choice on generative AI. Every member of the team must clear it."
+    ],
+    ["48-hour hackathon", "Online. Submit a document, a demo video, a working prototype and a live link."],
+    ["Mentorship", "The top teams work with Amazon's tech leaders."],
+    ["Grand finale", "In person. Ten minutes to present to an Amazon jury, then five minutes of questions."]
+  ],
+  "prizes": [
+    "1 lakh, 75,000 and 50,000 rupees for the top three teams.",
+    "Prizes for the top 75 coders, the top 50 women coders and the 25 fastest.",
+    "Internship interviews for top performers."
+  ],
+  "tips": [
+    "Pick teammates who can clear the coding round, because one miss ends it for everyone.",
+    "Revise arrays, trees, graphs and dynamic programming, plus the basics of language models.",
+    "Start the demo video and document early in the 48 hours."
+  ],
+  "own": [["Unstop's HackOn guide", "https://unstop.com/blog/hackon-with-amazon", "Rounds, dates and rules for 2026."]],
+  "learn": ["dsa", "build", "ml"],
+  "people": [
+    {
+      "name": "Navaneeth Bysani",
+      "when": "2021",
+      "got": "Top 10",
+      "kind": "placed",
+      "result": "Top 10 of more than 700 teams in 2021",
+      "did": [
+        "Sent in idea presentations during the long idea window, which allowed more than one.",
+        "Built a prototype only after being shortlisted, with a demo video and a repo."
+      ],
+      "story": "https://bysaninavaneeth.medium.com/hackon-with-amazon-my-experience-fc270dc09684",
+      "sections": [
+        [
+          "How the rounds went",
+          [
+            "Teams had about 28 days to send ideas, and could send more than one.",
+            "After the shortlist, they built a prototype with a demo video and a repo.",
+            "The top 10 presented to the judges."
+          ],
+          "steps"
+        ],
+        ["What they got", ["They missed the top three, but the author got an interview opportunity at Amazon."]],
+        ["Good to know", ["This was the 2021 format. It now starts with a coding test."]]
+      ]
+    }
+  ]
+}
