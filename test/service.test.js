@@ -1,6 +1,6 @@
 /* The whole path from form to email, on a real database and a small mail server.
    Needs TEST_DATABASE_URL, an empty Postgres database. Skipped without it. */
-import test, {after, before, beforeEach} from "node:test";
+import test, {after, before, beforeEach, mock} from "node:test";
 import assert from "node:assert/strict";
 import net from "node:net";
 import events from "../lib/events.js";
@@ -30,6 +30,9 @@ const smtp = () => net.createServer(socket => {
   });
 });
 
+/* The clock says ten in the morning in India, because reminders wait until morning. */
+const clock = (hour, days = 0) => mock.timers.setTime(Date.parse(`${START}T${String(hour).padStart(2, "0")}:00:00+05:30`) + days * 864e5);
+const START = todayInIndia();
 const later = days => new Date(Date.parse(todayInIndia()) + days * 864e5).toISOString().slice(0, 10);
 const at = (path, options = {}) => new Request(`https://sidegate.test/api/${path}`, options);
 const ask = (body, from = `10.0.0.${++ip}`) => api.login.POST(at("login", {method: "POST", body: JSON.stringify(body), headers: {"x-forwarded-for": from, host: "evil.test"}}));
@@ -49,12 +52,13 @@ async function join(email, ids = []) {
 
 before(async () => {
   if (!url) return;
+  mock.timers.enable({apis: ["Date"]});
   server = smtp(); await new Promise(done => server.listen(0, "127.0.0.1", done));
   Object.assign(process.env, {DATABASE_URL: url, SMTP_URL: `smtp://127.0.0.1:${server.address().port}/?ignoreTLS=true`, MAIL_FROM: "Sidegate <hello@sidegate.test>", CRON_SECRET: "s".repeat(20), SITE_URL: "https://sidegate.test/"});
-  api = Object.fromEntries(await Promise.all(["login", "enter", "me", "stop", "remind"].map(async n => [n, await import(`../api/${n}.js`)])));
+  api = Object.fromEntries(await Promise.all(["login", "enter", "me", "stop", "remind", "status"].map(async n => [n, await import(`../api/${n}.js`)])));
 });
 after(async () => { if (url) { await closeDb(); server.close(); } });
-beforeEach(async () => { if (url) { inbox.length = 0; refuse = false; await (await db()).query("truncate links, people, sessions, sent"); events[0].next = {closes: later(5)}; events[1].next = null; events[2].next = null; } });
+beforeEach(async () => { if (url) { clock(10); inbox.length = 0; refuse = false; await (await db()).query("truncate links, people, sessions, sent, runs"); events[0].next = {closes: later(5)}; events[1].next = null; events[2].next = null; } });
 
 const [A, B, C] = events.map(e => e.id);
 
@@ -174,7 +178,39 @@ test("reminders stop from the email without signing in, and from the account", o
   events[0].next = {closes: later(1)};
   assert.equal((await (await run()).json()).sent, 0);
   await as(cookie, "PUT", {reminders: true});
+  clock(10, 1);
   assert.equal((await (await run()).json()).sent, 1);
+});
+
+test("nobody gets an email at night, or two in one day", options, async () => {
+  const cookie = await join("a@example.com", [A]);
+  for (const hour of [0, 7, 21, 23]) { clock(hour); assert.equal((await (await run()).json()).sent, 0, `at ${hour}`); }
+  clock(8);
+  assert.equal((await (await run()).json()).sent, 1);
+  events[1].next = {closes: later(1)};
+  await as(cookie, "PUT", {events: [A, B]});
+  clock(20);
+  assert.equal((await (await run()).json()).sent, 0);
+  clock(8, 1);
+  assert.equal((await (await run()).json()).sent, 1);
+  assert.equal(inbox.length, 2);
+});
+
+test("someone with nothing new in the morning still gets an email later that day", options, async () => {
+  const cookie = await join("a@example.com", [B]);
+  assert.equal((await (await run()).json()).sent, 0);
+  await as(cookie, "PUT", {events: [A, B]});
+  clock(15);
+  assert.equal((await (await run()).json()).sent, 1);
+});
+
+test("every run leaves a record that anyone can check, without naming anyone", options, async () => {
+  assert.deepEqual(await (await api.status.GET()).json(), {ready: true, last_run: null, last_day: []});
+  await join("a@example.com", [A]);
+  refuse = true; await run(); refuse = false; await run();
+  const text = await (await api.status.GET()).text(), {last_day} = JSON.parse(text);
+  assert.deepEqual(last_day.map(r => [r.sent, r.failed, r.problem]), [[1, 0, null], [0, 1, "EENVELOPE"]]);
+  assert.ok(!text.includes("example.com"));
 });
 
 test("it can't be used to flood an inbox, or many inboxes", options, async () => {
