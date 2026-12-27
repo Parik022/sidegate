@@ -1,0 +1,44 @@
+{
+  "name": "NatWest Code for Purpose",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Interviews with NatWest for the top three teams",
+  "about": "The British bank NatWest runs it online for its India offices. You build a small AI tool for a banking problem.",
+  "who": "Third and final years of engineering at selected colleges, in computing, electronics or data branches",
+  "years": [3, 4],
+  "colleges": true,
+  "team": "Two to four people from the same college",
+  "cost": "Free",
+  "months": [4],
+  "before": [
+    ["closes", "2026-04-04"],
+    ["Online test", "2026-04-05"],
+    ["First build", "2026-04-09", "2026-04-12"],
+    ["Video", "2026-04-17", "2026-04-19"],
+    ["Finale", "2026-05-04"]
+  ],
+  "last": "Closed 4 Apr 2026, test the next day, finale 4 May",
+  "official": "https://unstop.com/competitions/code-for-purpose-natwest-group-1625350",
+  "check": {
+    "url": "https://unstop.com/competitions/code-for-purpose-natwest-group-1625350",
+    "on": "2026-12-28",
+    "open": "It shows the 2026 round. The page doesn't name the colleges, and 2027 isn't announced."
+  },
+  "sources": ["https://hirastra.com/hackathons"],
+  "rounds": [
+    ["Test", "Coding and aptitude, 90 minutes, the day after entries close."],
+    [
+      "Build",
+      "Four days to answer one of two problems and send a GitHub link. In 2026 they were asking questions of a dataset, and predicting trends."
+    ],
+    ["Video", "Five minutes on the problem, what you built and a demo."],
+    ["Finale", "The top ten present online."]
+  ],
+  "prizes": ["Interviews and iPads for the winners.", "Interviews and vouchers for second and third place, ₹1 lakh and ₹75,000."],
+  "tips": [
+    "Settle the team before you register. It can't change after.",
+    "Use a free AI tool, as the rules ask, and show how you checked its answers.",
+    "Ask your placement office whether your college is invited."
+  ],
+  "learn": ["ml", "build", "dsa"]
+}

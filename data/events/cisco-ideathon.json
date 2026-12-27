@@ -1,0 +1,92 @@
+{
+  "name": "Cisco Ideathon",
+  "type": "Case or quiz",
+  "kind": "offer",
+  "lead": "A job at Cisco, or an internship with a job offer",
+  "about": "Cisco's yearly hiring contest for students of its Networking Academy. You pass a test, answer a real problem with slides, then defend them in interviews.",
+  "who": "Final-year students at Indian colleges with a Cisco Networking Academy, with a CGPA of 6 or more",
+  "years": [3, 4],
+  "colleges": true,
+  "team": "Alone",
+  "cost": "Free",
+  "months": [6],
+  "before": [
+    ["opens", "2026-06-08"],
+    ["closes", "2026-06-12"],
+    ["Online test", "2026-06-25"],
+    ["Results", "2026-08-31"]
+  ],
+  "last": "Open 8 to 12 June 2026, test on 25 June",
+  "note": "It is open for only five days, and the link comes on a poster sent to colleges with a Networking Academy. Ask yours in May.",
+  "official": "https://careers.cisco.com/global/en/india/etr/ideathon",
+  "check": {
+    "url": "https://careers.cisco.com/global/en/india/etr/ideathon",
+    "on": "2026-12-28",
+    "open": "It shows the 2026 dates. One student's test was five days later than planned."
+  },
+  "sources": ["https://www.geeksforgeeks.org/interview-experiences/cisco-ideathon-2026-process-consulting-engineer/"],
+  "rounds": [
+    ["Online test", "Networking at the level of Cisco's CCNA course, some reasoning and a little code. 90 minutes on the official page."],
+    ["Slides", "Pick a problem and get about a week to answer it."],
+    ["Interviews", "You defend your slides and answer network questions, then meet a manager and HR."]
+  ],
+  "prizes": [
+    "A full-time offer, or an internship from January to June with a job offer.",
+    "Consulting engineer roles in six cities, from Bengaluru to Gurgaon."
+  ],
+  "tips": [
+    "Do the CCNA course first. In 2026 one student counted 60 to 70% of the test as networking.",
+    "Know your slides deeply. The technical interview starts there.",
+    "Say what you don't know. Two people who went through it warn against bluffing."
+  ],
+  "learn": ["networks", "core"],
+  "people": [
+    {
+      "name": "Jasmehr Kaur",
+      "when": "2023",
+      "got": "Intern",
+      "kind": "hired",
+      "result": "Got into Cisco as a consulting engineer intern, from Manipal University Jaipur",
+      "hook": "Passed the online test without fully solving the coding question.",
+      "did": [
+        "Passed the online test without fully solving the coding question.",
+        "Spent about a week on slides that used Cisco's own products.",
+        "Went through three interviews in one day, about an hour each."
+      ],
+      "story": "https://medium.com/@jasmehrkaur/cracking-cisco-ideathon-40898ddcafdd",
+      "links": [],
+      "sections": [
+        [
+          "The rounds",
+          [
+            ["Online test", "Reasoning, two parts on networking, and code. You can't go back to an earlier question."],
+            ["Idea and slides", "Five to six days to answer one of the problems. A resume goes in as well."],
+            ["Technical interview", "15 to 20 minutes on the slides, then about an hour on networks, SQL and security."],
+            ["Manager and HR", "What you would do in a given situation, your projects, and your plans after college."]
+          ],
+          "steps"
+        ],
+        [
+          "Their advice",
+          [
+            "Pick the consulting roles. They have the most openings.",
+            "Study from Cisco's own courses, because most questions come from there.",
+            "Leave out any skill you can't talk about.",
+            "If you go blank, ask to come back to the question later.",
+            "Read up on what Cisco sells before you meet the manager."
+          ],
+          "tips"
+        ],
+        ["Good to know", ["Results can take three to four weeks.", "The post is from June 2024. The rounds were much the same in 2026."]]
+      ]
+    }
+  ],
+  "more": [
+    [
+      "selected in 2026, with the questions from every round",
+      2026,
+      "https://www.geeksforgeeks.org/interview-experiences/cisco-ideathon-2026-process-consulting-engineer/"
+    ],
+    ["reached the last interview and was turned down", 2024, "https://imlamrin.medium.com/cisco-ideathon-interview-experience-2024-f350d9aeb980"]
+  ]
+}

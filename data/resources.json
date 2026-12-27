@@ -34,6 +34,26 @@
       ]
     ]
   },
+  "networks": {
+    "title": "Computer networks",
+    "short": "Networks",
+    "about": "For Cisco, and for the network questions in many interviews.",
+    "links": [
+      [
+        "Computer Networking, the authors' lectures",
+        "https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
+        "Short videos for each chapter of the book most colleges use.",
+        "Course"
+      ],
+      ["Beej's Guide to Networking Concepts", "https://beej.us/guide/bgnet0/", "Free to read, with small programs to write as you go.", "Book"],
+      [
+        "Cisco Networking Academy",
+        "https://www.netacad.com/",
+        "Cisco's own courses. Some are free to join alone, others run through a college.",
+        "Course"
+      ]
+    ]
+  },
   "ml": {
     "title": "Machine learning",
     "short": "Machine learning",

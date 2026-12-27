@@ -1,0 +1,36 @@
+{
+  "name": "VoyageHack by TBO",
+  "type": "Hackathon",
+  "kind": "interview",
+  "lead": "Interviews with TBO for the finalists, and ₹3 lakh for the winners",
+  "about": "TBO sells travel to agents around the world. You send an idea for travel software, then a working prototype.",
+  "who": "Anyone, from any college and any subject",
+  "team": "Two to five people",
+  "cost": "Free",
+  "months": [11],
+  "before": [
+    ["closes", "2026-11-12"],
+    ["Prototype", "2026-12-02", "2026-12-27"],
+    ["Finale", "2027-01-08"]
+  ],
+  "last": "Closed 12 Nov 2026, finale 8 Jan 2027",
+  "official": "https://unstop.com/competitions/crp-voyagehack-40-tbocom-1774031",
+  "check": {
+    "url": "https://unstop.com/competitions/crp-voyagehack-40-tbocom-1774031",
+    "on": "2026-12-28",
+    "open": "Entries for this one are closed. TBO hasn't announced the next."
+  },
+  "sources": ["https://hirastra.com/hackathons"],
+  "rounds": [
+    ["Idea", "A two-slide deck and a video. Say who it helps and what could stop people using it."],
+    ["Prototype", "About four weeks. Send ten slides, the code and a video that explains it."],
+    ["Finale", "You present to TBO's people and a jury."]
+  ],
+  "prizes": ["₹3 lakh, 2 lakh and 1 lakh for the top three teams.", "Interviews for paid internships and jobs, for finalists."],
+  "tips": [
+    "Book a trip on two or three travel sites first and write down what annoys you.",
+    "Come to the briefing. It was online, on the last day to enter, and compulsory.",
+    "Keep the first deck to two slides, as they ask."
+  ],
+  "learn": ["build"]
+}
