@@ -50,9 +50,9 @@ def read_event(file):
         assert e.get(key), f"{where}: {key} is missing"
     assert e["type"] in TYPES and e["kind"] in KINDS, f"{where}: type or kind"
     assert all(0 <= m <= 12 for m in e["months"]), f"{where}: months"
-    for key in TEXT:
+    for key in sorted(TEXT):
         e.setdefault(key, "")
-    for key in LISTS:
+    for key in sorted(LISTS):
         e.setdefault(key, [])
     e.setdefault("years", None)
     e.setdefault("check", None)
