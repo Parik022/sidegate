@@ -1,7 +1,14 @@
 /* Runs in the background of the browser: keeps the pages you have opened for when there is no connection, and shows notifications. */
-const KEPT = "pages-1", ASSETS = "assets-1", MOST = 80, FIRST = ["/offline", "/my-events", "/plan"];
+const KEPT = "pages-1", ASSETS = "assets-1", MOST = 80, FIRST = ["/offline", "/", "/my-events", "/plan", "/events"];
 
-self.addEventListener("install", ev => ev.waitUntil(caches.open(KEPT).then(c => c.addAll(FIRST)).catch(() => {}).then(() => self.skipWaiting())));
+/* Keeps a page with every file it names, so that it works on its own. */
+async function keep(path) {
+  const page = await fetch(path); if (!page.ok) return;
+  const files = [...new Set((await page.clone().text()).match(/\/assets\/[\w.-]+/g))], assets = await caches.open(ASSETS);
+  await Promise.all(files.map(async f => await assets.match(f) || assets.add(f)));
+  await (await caches.open(KEPT)).put(path, page);
+}
+self.addEventListener("install", ev => ev.waitUntil(Promise.all(FIRST.map(path => keep(path).catch(() => {}))).then(() => self.skipWaiting())));
 self.addEventListener("activate", ev => ev.waitUntil((async () => {
   for (const name of await caches.keys()) if (name !== KEPT && name !== ASSETS) await caches.delete(name);
   await self.clients.claim();
@@ -26,7 +33,7 @@ async function pageFor(request, ev) {
 async function assetFor(request, ev) {
   const kept = await caches.open(ASSETS), have = await kept.match(request); if (have) return have;
   const res = await fetch(request);
-  if (res.ok) ev.waitUntil(kept.put(request, res.clone()).then(() => trim(ASSETS, 60)));
+  if (res.ok) ev.waitUntil(kept.put(request, res.clone()).then(() => trim(ASSETS, 80)));
   return res;
 }
 self.addEventListener("fetch", ev => {

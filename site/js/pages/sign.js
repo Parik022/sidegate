@@ -90,7 +90,7 @@ async function submitAuth(form) {
 async function submitCode(form) {
   const digits = $("c-code").value.replace(/\D/g, "");
   if (digits.length !== 6) return complain("The code has six digits.", $("c-code"));
-  const [ok, answer] = await send(form, "join", {ticket: code.ticket, code: digits, events: pack(my.events), year: my.year, weekly: code.weekly});
+  const [ok, answer] = await send(form, "join", {ticket: code.ticket, code: digits, events: pack(my.events), ...(code.weekly && {weekly: my.year})});
   if (ok) { write("sessionStorage", "new-account", PAGE === "signup"); return welcome(); }
   if (answer.over) { setCode(null); drawAuth(); complain(answer.error); }
 }
