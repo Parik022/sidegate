@@ -24,11 +24,14 @@ kbd{display:grid;place-items:center;min-width:1.2rem;height:1.2rem;margin-left:1
 /* The top of every page but the front one: the way back, the title, and planner paper behind them */
 .hero,.head,.auth{position:relative;isolation:isolate;overflow:clip}
 .head,.auth{border-bottom:1px solid var(--line)}
-.head::before,.head::after,.auth::before,.auth::after{content:"";position:absolute;inset:0;z-index:-1;-webkit-mask-image:linear-gradient(100deg,transparent 30%,rgb(0 0 0/.12) 46%,rgb(0 0 0/.5) 68%,#000 92%);mask-image:linear-gradient(100deg,transparent 30%,rgb(0 0 0/.12) 46%,rgb(0 0 0/.5) 68%,#000 92%)}
+.head::before,.head::after,.auth::before,.auth::after{content:"";position:absolute;inset:0;z-index:-1;-webkit-mask-image:var(--paper);mask-image:var(--paper);--paper:linear-gradient(100deg,rgb(0 0 0/.3) 0,rgb(0 0 0/.34) 30%,rgb(0 0 0/.5) 55%,rgb(0 0 0/.8) 78%,#000)}
 .head::before,.auth::before{background:var(--dots),radial-gradient(34rem 15rem at 100% 0,rgb(255 90 31/.13),transparent)}
 /* The filled days sit exactly on dots of the grid. Two sets take turns. */
-.head::after,.auth::after{background:var(--lit) 98px 28px/238px 126px,var(--lit) 28px 70px/308px 154px}
-.head .wrap{padding-block:.55rem 1.15rem}
+.head::after,.auth::after{background:var(--lit) 98px 28px/266px 126px,var(--lit) 28px 70px/350px 154px,var(--lit) 182px 98px/434px 196px;--paper:linear-gradient(100deg,transparent 42%,rgb(0 0 0/.5) 62%,#000 80%)}
+.head .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.5rem;padding-block:.55rem 1.15rem}
+.way,.more{grid-column:1/-1}
+.name,.head .lead{grid-column:1}
+.side{grid-area:2/2/4/3;align-self:center}
 .way{display:flex;align-items:center;gap:.6rem;min-height:2rem;color:var(--edge);font-size:var(--sm)}
 .back{display:inline-flex;align-items:center;gap:.3rem;flex:none;min-height:1.75rem;padding:0 .6rem 0 .4rem;border:1px solid var(--line);border-radius:var(--r);background:var(--page);color:var(--ink);font-weight:500;text-decoration:none;white-space:nowrap}
 .back .icon{width:.95rem;height:.95rem;transition:transform .2s}
@@ -42,15 +45,17 @@ kbd{display:grid;place-items:center;min-width:1.2rem;height:1.2rem;margin-left:1
 .trail a{display:block;line-height:2rem;color:var(--soft);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .trail a:hover{color:var(--deep);text-decoration:underline}
 .name{display:flex;align-items:center;gap:.9rem;margin-top:.55rem}
-.name>div{min-width:0;margin-right:auto}
+.name>div{min-width:0}
 .head h1{font-weight:600;font-size:1.625rem;line-height:1.2;letter-spacing:-.028em}
 .head .lead{margin-top:.35rem}
 .head .names{max-width:44rem;margin-top:.3rem;color:var(--soft);font-size:var(--sm);text-wrap:pretty}
 .head .buttons{margin-top:.9rem}
 /* A page with nothing above it: the way back stands beside the title. */
-.head.top .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.75rem;padding-top:1.1rem}
-.head.top>.wrap>*{grid-column:2}
-.head.top>.wrap>.way{grid-area:1/1;min-height:0}
+.head.top .wrap{grid-template-columns:auto minmax(0,1fr) auto;column-gap:.75rem;padding-top:1.1rem}
+.head.top :is(.name,.lead){grid-column:2}
+.head.top .more{grid-column:2/-1}
+.head.top .way{grid-area:1/1;min-height:0}
+.head.top .side{grid-area:1/3/4/4;align-self:end}
 .head.top .name{margin-top:0}
 .head.top .back{width:2rem;min-height:2rem;padding:0;justify-content:center}
 .head.top .back span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

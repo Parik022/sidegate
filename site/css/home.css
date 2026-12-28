@@ -20,14 +20,15 @@
 .or a{display:inline-flex;align-items:center;min-height:2.25rem;font-weight:500}
 
 /* Every company, going past slowly. It stops while someone points at it, and for good when asked to. */
-.strip-of{position:relative;padding-block:.7rem;border-block:1px solid var(--line);overflow:hidden}
+.strip-of{position:relative;padding-block:.7rem;border-block:1px solid var(--line);overflow:hidden;--ends:linear-gradient(90deg,transparent,rgb(0 0 0/.35) 1.2rem,#000 3rem calc(100% - 6rem),rgb(0 0 0/.35) calc(100% - 4rem),transparent calc(100% - 3rem))}
+.belt-in{overflow:hidden;-webkit-mask-image:var(--ends);mask-image:var(--ends)}
 .belt{display:flex;width:max-content;animation:belt 150s linear infinite}
 .belt ul{display:flex}
 .belt a{display:flex;align-items:center;gap:.5rem;padding:.2rem .85rem .2rem 0;margin-left:.6rem;color:var(--ink);font-weight:500;font-size:var(--sm);text-decoration:none;white-space:nowrap}
 .belt a:hover{color:var(--deep)}
 .belt .logo{width:1.75rem;height:1.75rem}
 .strip-of:is(:hover,:focus-within,.held) .belt{animation-play-state:paused}
-.hold{position:absolute;right:.75rem;top:50%;translate:0 -50%;display:grid;place-items:center;width:2rem;height:2rem;border:1px solid var(--line);border-radius:var(--r);background:var(--page);color:var(--soft);cursor:pointer;box-shadow:0 0 0 .6rem var(--page)}
+.hold{position:absolute;right:.75rem;top:50%;translate:0 -50%;display:grid;place-items:center;width:2rem;height:2rem;border:1px solid var(--line);border-radius:var(--r);background:var(--page);color:var(--soft);cursor:pointer;}
 .hold:hover{color:var(--deep);border-color:var(--deep)}
 .hold .icon{width:.9rem;height:.9rem}
 .held .hold .icon:first-child,.strip-of:not(.held) .hold .icon+.icon{display:none}

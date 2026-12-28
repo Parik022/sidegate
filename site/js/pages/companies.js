@@ -11,7 +11,7 @@ function one(name) {
   const c = COMPANIES[name], runs = inTime(c.events).filter(e => e.by.includes(name)), pays = inTime(c.events).filter(e => !e.by.includes(name));
   const people = [...runs, ...pays].flatMap(e => e.people), learn = [...new Set(runs.concat(pays).flatMap(e => e.learn))].slice(0, 5);
   const what = [...new Set(c.events.map(eventOf).map(e => WAYS[e.type]))];
-  return `${head([["/companies", "Companies"]], esc(name), `${plural(c.events.length, "way")} in that students in India can enter without a campus drive: ${andList(what)}.`, {mark: logo(name, "big")})}
+  return `${head([["/companies", "Companies"]], esc(name), `${plural(c.events.length, "way")} in that students in India can enter without a campus drive: ${andList(what)}.`, {mark: logo(name, "large")})}
     <div class="content">${runs.length ? part(`Run by ${esc(name)}`, eventLines(runs), "first") : ""}
     ${pays.length ? part(`Backed by ${esc(name)}`, `<p class="lead">Run by student clubs and paid for by ${esc(name)}, whose people often judge the final or meet the winners.</p>${eventLines(pays)}`, runs.length ? "" : "first") : ""}
     ${people.length ? part("From people who did it", storyCards(people.slice(0, 6), true), "tint") : ""}

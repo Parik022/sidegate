@@ -36,7 +36,7 @@ export function html() {
       ${deck()}
     </div></header>
     <div class="content">
-    <section class="strip-of" id="strip" aria-label="The companies"><div class="belt">${belt()}${belt(' aria-hidden="true"')}</div><button class="hold" id="hold" aria-pressed="false" aria-label="Stop the moving row">${draw("pause")}${draw("play")}</button></section>
+    <section class="strip-of" id="strip" aria-label="The companies"><div class="belt-in"><div class="belt">${belt()}${belt(' aria-hidden="true"')}</div></div><button class="hold" id="hold" aria-pressed="false" aria-label="Stop the moving row">${draw("pause")}${draw("play")}</button></section>
     ${part("Open now and closing next", `${eventLines(soon)}<p class="buttons"><a class="btn line" href="/events">See all ${EVENTS.length} events</a><button class="btn line" data-calendar="" data-name="Add every date">${draw("calendar")}Add these dates to your calendar</button></p>`, "soon")}
     ${part("Your year on one page", `<p class="lead">What is worth entering in each month, picked by what it can lead to and by the stories we found. The full plan also says what to learn first.</p>
       <form class="plan-year" id="home-year">${chips("home-year", "Your year of study", YEARS.slice(1).map(([v, t]) => [v, t]), "2")}</form><div id="home-plan">${myPlan("2")}</div>${legend()}

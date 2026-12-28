@@ -13,7 +13,7 @@ let wish = {...ANY};
 
 const box = (name, value, text, on) => `<label><input type="checkbox" name="${name}" value="${esc(value)}"${on ? " checked" : ""}><span>${text}</span></label>`;
 const choices = () => `<form class="wishes" id="wishes">
-    ${chips("year", "Your year", YEARS.map(([v, t]) => [v, t]), wish.year)}
+    ${chips("year", "Your year", YEARS.map(([v, t]) => [v, v ? t : "Any year"]), wish.year)}
     <fieldset><legend>Also show</legend><div class="chips">${box("women", "1", "Women only", wish.women)}${box("colleges", "1", "Selected colleges only", wish.colleges)}</div></fieldset>
     <fieldset><legend>What you like</legend><div class="chips">${TYPES.map(([v, t]) => box("like", v, t, wish.like.includes(v))).join("")}</div></fieldset></form>`;
 
@@ -27,9 +27,9 @@ function body() {
   const plan = planFor(wish), n = plan.all.length, learn = learning(plan), list = `/events${wish.year ? `?year=${wish.year}` : ""}`;
   if (!n) return `<p class="empty">Nothing fits all of that. Try fewer choices.</p>`;
   const have = plan.all.filter(e => stepOf(e.id)).length;
-  return `<div class="plan-do"><p><b>${plural(n, "event")}</b> picked for you</p>
+  return `<div class="plan-do"><p><b>${plural(n, "event")}</b><span class="word"> picked for you</span></p>
       <button class="btn" id="save-all"${have === n ? " disabled" : ""}>${draw(have === n ? "check" : "mine")}${have === n ? "All saved" : `Save all ${n}`}</button>
-      <button class="btn line" id="plan-calendar">${draw("calendar")}Add to calendar</button><button class="btn line" id="plan-share">${draw("share")}Share</button><button class="btn line" id="plan-print">${draw("print")}Print</button></div>
+      ${[["calendar", "Add to calendar"], ["share", "Share"], ["print", "Print"]].map(([k, t]) => `<button class="btn line" id="plan-${k}" aria-label="${t}">${draw(k)}<span class="word">${t}</span></button>`).join("")}</div>
     ${sheet(plan, planTitle(wish.year), {more: list})}
     ${legend()}
     ${learn ? group("", "What to learn, in order", "Two months before the first event that asks for it.", learn) : ""}

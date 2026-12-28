@@ -7,7 +7,7 @@ import {STEPS, my, setStep, stepOf} from "../store.js";
 import {pushIsOn} from "../push.js";
 
 const by = e => `<p class="by">${e.by.length ? "By" : "Backed by"} ${companiesOf(e).map(c => `<a href="${COMPANIES[c].events.length > 1 ? companyLink(c) : `/companies#${COMPANIES[c].id}`}">${esc(c)}</a>`).join(", ")}</p>`;
-const mark = e => `<span class="logos">${companiesOf(e).slice(0, 2).map(c => logo(c, "big")).join("")}</span>`;
+const mark = e => `<span class="logos">${companiesOf(e).slice(0, 2).map(c => logo(c, "large")).join("")}</span>`;
 
 /* The dates as a line from top to bottom, with today on it. */
 function dateLine(e) {

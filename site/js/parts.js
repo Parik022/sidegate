@@ -46,7 +46,7 @@ export const way = trail => `<div class="way"><a class="back" href="${trail.leng
   trail.length ? `<nav class="trail" aria-label="You are here"><ol>${trail.map(([to, text]) => `<li><a href="${to}">${esc(text)}</a></li>`).join("")}</ol></nav>` : ""}</div>`;
 /* The top of a page. title may hold one <em>. mark stands before it (a logo), by right under it, side at the right edge, and more below everything. */
 export const head = (trail, title, under = "", {mark = "", by = "", side = "", more = ""} = {}) => `<header class="head${trail.length ? "" : " top"}"><div class="wrap">${way(trail)}
-    <div class="name">${mark}<div><h1>${title}</h1>${by}</div>${side}</div>${under ? `<p class="lead">${esc(under)}</p>` : ""}${more}</div></header>`;
+    <div class="name">${mark}<div><h1>${title}</h1>${by}</div></div>${side && `<div class="side">${side}</div>`}${under ? `<p class="lead">${esc(under)}</p>` : ""}${more && `<div class="more">${more}</div>`}</div></header>`;
 /* Places on a long page, in a row that stays at the top. list: [[id, name, how many], …] */
 export const jumpLinks = list => list.map(([id, name, n]) => `<a href="#${id}"${n === 0 ? ' class="none"' : ""}>${name}${n ? ` <small>${n}</small>` : ""}</a>`).join("");
 export const jump = (label, list) => `<nav class="jump" aria-label="${label}"><div class="wrap" id="jump">${jumpLinks(list)}</div></nav>`;

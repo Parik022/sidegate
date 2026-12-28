@@ -29,10 +29,12 @@ function toAddress() {
   history.replaceState(history.state, "", `/events${q.size ? `?${q}` : ""}${location.hash}`);
 }
 
+/* Whose it is, unless the name of the event already says so. */
+const whose = e => { const others = companiesOf(e).filter(c => !e.name.includes(c)); return others.length ? `${others.join(", ")}. ` : ""; };
 /* Pressing a row opens it where it is. The page for the event is one more press away. */
 const eventRow = (e, month) => { const box = `look-${e.id}-${month}`; return `<article class="row">
-  ${tearOff(e)}${logos(e)}<div class="line-1"><h3><button class="open" aria-expanded="false" aria-controls="${box}">${esc(e.name)}</button></h3><p class="meta">${esc(companiesOf(e).join(", "))}. ${esc(tags(e))}</p></div>
-  <p class="lead-to">${esc(e.lead)}</p>${dateHtml(e, month)}${saveButton(e)}
+  ${tearOff(e)}${logos(e)}<div class="what"><h3><button class="open" aria-expanded="false" aria-controls="${box}">${esc(e.name)}</button></h3><p class="meta">${esc(whose(e))}${esc(tags(e))}</p><p class="lead-to">${esc(e.lead)}</p></div>
+  ${dateHtml(e, month)}${saveButton(e)}
   <div class="look" id="${box}" inert><div><div class="look-in"><p>${esc(e.about)}</p>
     <dl>${[["Who can apply", e.who], ["Team", e.team], ["First round", e.first?.[0] ?? e.rounds[0]?.join(". ")], ["First step", e.first?.[1] ?? e.tips[0]]].filter(x => x[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
     <p class="buttons"><a class="btn" href="/${e.id}">Open the full page</a>${e.people.length ? `<a class="btn line" href="/${e.people.length > 1 ? `${e.id}-stories` : e.people[0].id}">${e.people.length > 1 ? `${e.people.length} stories` : `Read ${esc(shortName(e.people[0]))}'s story`}</a>` : ""}<button class="btn line" data-share="${e.id}">${draw("share")}Share</button></p></div></div></div></article>`; };
@@ -51,12 +53,12 @@ const pick = (name, label, list) => `<select id="f-${name}" name="${name}" aria-
 const toggle = (name, text) => `<label class="toggle"><input id="f-${name}" name="${name}" type="checkbox"${filters[name] ? " checked" : ""}>${text}</label>`;
 const filterForm = (list = found()) => `<div class="filters" id="filters">
     <input id="f-text" name="text" type="search" aria-label="Search the events" placeholder="Event, company or person" autocomplete="off" value="${esc(filters.text)}">
-    <div class="pick-row">${pick("year", "Your year of study", YEARS.map(([v, t]) => [v, `${t} year`]))}${pick("kind", "Leads to", [["", "Leads to anything"], ...Object.entries(leadsTo)])}${pick("type", "Type of event", typesOf(EVENTS))}${pick("who", "Who can apply", [["", "Anyone"], ["open", "Open to all"], ["women", "Women only"]])}${toggle("open", "Open now")}${toggle("story", "Has a story")}</div>
-    <p class="count"><span id="count" role="status">${countText(list)}</span><button class="btn line" id="clear" data-clear${list.length === EVENTS.length ? " hidden" : ""}>Clear</button><button class="btn line" data-calendar="" data-name="Add these dates" id="list-calendar">${draw("calendar")}Calendar</button></p></div>`;
+    <div class="pick-row">${pick("year", "Your year of study", YEARS.map(([v, t]) => [v, `${t} year`]))}${pick("kind", "Leads to", [["", "Any outcome"], ...Object.entries(leadsTo)])}${pick("type", "Type of event", typesOf(EVENTS))}${pick("who", "Who can apply", [["", "Anyone"], ["open", "Open to all"], ["women", "Women only"]])}${toggle("open", "Open now")}${toggle("story", "Has a story")}</div>
+    <p class="count"><span id="count" role="status">${countText(list)}</span><button class="btn line" id="clear" data-clear${list.length === EVENTS.length ? " hidden" : ""}>Clear</button><button class="btn line" data-calendar="" data-name="Add these dates" id="list-calendar" aria-label="Add these dates to your calendar" title="Add these dates to your calendar">${draw("calendar")}</button></p></div>`;
 
 export function html() {
   const list = found(), all = groups(list);
-  return `${head([], "Every event, <em>month by month</em>", "All run or paid for by companies that hire. A highlighted date has been announced, and the rest are expected.")}
+  return `${head([], "Every event, <em>month by month</em>", `${EVENTS.length} of them, all run or paid for by companies that hire. A highlighted date has been announced, and the rest are expected.`)}
   <div class="content"><div class="wrap" id="filter-box">${filterForm(list)}</div>
     ${jump("Months", monthLinks(all))}
     <div class="wrap" id="list">${listHtml(list, all)}</div>

@@ -70,7 +70,7 @@ button.flip{min-height:2.4rem;padding:0;border:0;background:none;cursor:pointer;
 
 /* A company's own logo on a small white card */
 .logo{flex:none;display:block;width:2rem;height:2rem;border:1px solid var(--line);border-radius:7px;background:var(--page);object-fit:cover}
-.logo.big{width:3rem;height:3rem;border-radius:10px;box-shadow:var(--rest)}
+.logo.large{width:3rem;height:3rem;border-radius:10px;box-shadow:var(--rest)}
 .logos{display:flex;align-items:center}
 .logos .logo+.logo{margin-left:-.85rem}
 

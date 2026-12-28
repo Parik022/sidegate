@@ -25,15 +25,16 @@
   .filters{flex-wrap:wrap}
   .filters input[type=search]{flex:1 1 14rem;width:auto}
   /* On a narrow screen an event takes a few short lines, with its logo and Save at the right edge. */
-  .row{grid-template-columns:auto minmax(0,1fr) auto;gap:0 .75rem;align-items:start}
-  .row .tear{grid-area:1/1/5/2}
-  .row .line-1{grid-area:1/2}
-  .row .lead-to{grid-area:2/2}
-  .row .date{grid-area:3/2}
-  .row .logos{grid-area:1/3/3/4;justify-self:center}
+  .row{grid-template-columns:auto minmax(0,1fr) auto;gap:0 .65rem;align-items:start}
+  .row .tear{grid-area:1/1/4/2}
+  .what{grid-area:1/2;display:block;font-size:var(--sm);line-height:1.42}
+  .what p{display:inline}
+  .what .meta::after{content:". "}
+  .row .date{grid-area:2/2}
+  .row .logos{grid-area:1/3;justify-self:center}
   .row .logo:nth-child(n+2){display:none}
-  .row .save{grid-area:3/3;align-self:end;margin-block:-.6rem -.3rem;justify-self:center}
-  .row .look{grid-area:5/1/6/-1}
+  .row .save{grid-area:2/3;align-self:end;margin-block:-.8rem -.4rem;justify-self:center}
+  .row .look{grid-area:4/1/5/-1}
   .date span{display:inline}
   .date span::before{content:". "}
   /* The site is steered from the bottom, where a thumb is. */
@@ -69,37 +70,48 @@
 
   .head .wrap{padding-block:.4rem .8rem}
   .head.top .wrap{padding-top:.7rem;column-gap:.6rem}
-  .head.top>.wrap>.lead,.head.top>.wrap>:is(.buttons,.kept){grid-column:1/-1}
+  .head .lead,.head.top :is(.lead,.more){grid-column:1/-1}
+  .side{grid-row-end:3}
   .head h1{font-size:1.3125rem}
   .head .lead{font-size:var(--sm);line-height:1.45}
-  .head::before,.head::after{-webkit-mask-image:linear-gradient(105deg,transparent 45%,rgb(0 0 0/.3) 72%,#000);mask-image:linear-gradient(105deg,transparent 45%,rgb(0 0 0/.3) 72%,#000)}
+  .head::after{--paper:linear-gradient(105deg,transparent 60%,#000 85%)}
   .name{gap:.7rem;margin-top:.35rem}
-  .logo.big{width:2.5rem;height:2.5rem}
+  .logo.large{width:2.5rem;height:2.5rem}
   .big-tear{width:3.4rem;margin-right:.2rem}
   .big-tear span{font-size:.6875rem;padding-block:.26rem;letter-spacing:-.01em}
   .big-tear b{height:2.05rem;font-size:1.25rem}
   .big-tear.guess b{font-size:1rem}
   .big-tear.long b{font-size:var(--sm)}
 
-  .event-line .logos .logo:nth-child(n+2){display:none}
+  /* The logo stands above Save, so the words get the whole width. */
+  .event-line{grid-template-columns:auto minmax(0,1fr) auto;gap:0 .65rem;align-items:start}
+  .event-line .tear{grid-row:1/3}
+  .event-line>div{grid-area:1/2/3/3}
+  .event-line .logos{grid-area:1/3;justify-self:center}
+  .event-line .logo:nth-child(n+2){display:none}
+  .event-line .save{grid-area:2/3;align-self:end;margin-block:-.3rem -.4rem}
   .route.wide{grid-auto-flow:row;gap:.35rem;padding:.8rem .9rem;margin-bottom:1.25rem}
   .route.wide li{padding:0 0 0 1.25rem}
   .route.wide li::before{top:.28rem;width:.65rem;height:.65rem}
   .route.wide li:not(:last-child)::after{left:.28rem;right:auto;top:1.05rem;bottom:-.5rem;width:1.5px;height:auto}
 
   /* The filters slide sideways in one row under the search box. */
-  .filters{gap:.5rem;padding-block:.6rem .2rem}
-  .filters input[type=search]{flex-basis:100%}
+  .filters{gap:.5rem;padding-block:.6rem .35rem}
+  .filters input[type=search]{flex:1 1 60%}
+  .count{display:contents}
+  .count span[role]{order:4;margin-right:auto}
+  .count:has(#clear[hidden]) span[role]{position:absolute;clip-path:inset(50%)}
+  .count .btn{order:5;min-height:0;padding:0;border:0;background:none;color:var(--deep);text-decoration:underline;text-underline-offset:.2em}
+  .count #list-calendar{order:2;width:2.375rem;border:1px solid #d9cfc9}
   .pick-row{order:3;flex:1 1 100%;overflow-x:auto;scrollbar-width:none;margin-inline:-1rem;padding:2px 1rem}
   .pick-row>*{flex:none}
-  .filters>label{flex:1 1 auto}
-  .filters .chips,.plan-year .chips,.wishes .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-1rem;padding:2px 1rem}
-  .filters fieldset,.wishes fieldset{flex:1 1 100%}
-  .filters .chips label,.plan-year .chips label,.wishes .chips label{flex:none}
-  .count{flex:1 1 100%;margin:0;order:4}
-  .count span[role]{margin-right:auto}
+  .plan-year .chips,.wishes .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-1rem;padding:2px 1rem}
+  .wishes fieldset{flex:1 1 100%}
+  .plan-year .chips label,.wishes .chips label{flex:none}
   .group,.groups .group,[data-page=companies] .groups .group{grid-template-columns:minmax(0,1fr);padding-top:1rem}
   .group h2,[data-page=companies] .groups .group h2{position:static;padding:0;margin-bottom:.25rem}
+  [data-page=companies] .groups .group{padding-top:.7rem}
+  [data-page=companies] .groups .group h2{margin:0;font-size:var(--sm)}
   [data-page=events] .group h2 span{display:inline}
   .rows li,.learning li{grid-template-columns:minmax(0,1fr)}
   .two section+section{margin-top:1.4rem}
@@ -111,8 +123,13 @@
   .planner>ol{grid-template-columns:minmax(0,1fr)}
   .planner>ol>li:nth-child(n){min-height:0;border-width:0 0 1px}
   .planner>ol>li:last-child{border:0}
-  .plan-do p{flex-basis:100%}
-  .plan-do .btn{flex:1 0 auto}
+  /* On the front page the months lie side by side instead, and slide. */
+  [data-page=home] .planner>ol{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+  [data-page=home] .planner>ol>li:nth-child(n){flex:0 0 72%;border-width:0 1px 0 0;scroll-snap-align:start}
+  .wishes{gap:.45rem}
+  .wishes legend{position:absolute;clip-path:inset(50%)}
+  .plan-do .word{display:none}
+  .plan-do .btn.line{width:2.5rem;padding:0}
   .board{grid-template-columns:minmax(0,1fr)}
   .score p{flex:1;width:auto}
 
@@ -134,16 +151,18 @@
 }
 /* With a finger, things to press are taller, and a little text in a field doesn't make the phone zoom in. */
 @media (pointer:coarse){
-  :root{--tall:2.5rem;--md:.9375rem;--sm:.875rem;--xs:.8125rem}
-  .btn,.save,.back,.move,.hold{position:relative}
+  :root{--tall:2.5rem;--md:.9375rem}
+  .btn,.save,.back{position:relative}
   :is(.btn,.save,.back,.hold)::after{content:"";position:absolute;inset:-.3rem 0}
   input:not([type=checkbox],[type=radio]),textarea{font-size:1rem!important}
   select{font-size:1rem}
   .pick-row select{font-size:var(--sm)}
   .chips label>span,.pick-row :is(select,.toggle),.count .btn{height:2.375rem;min-height:0}
-  .linkish,.end li a,.also li,.companies p a{min-height:2rem}
-  .also li,.companies p a{display:inline-flex;align-items:center}
+  .linkish,.end li a{min-height:2rem}
+  .also li{padding-block:.32rem}
+  .companies p a{padding-block:.28rem}
   .mine .btn,.find{min-height:2.25rem}
+  .back{min-height:2.125rem}
   .find{width:2.25rem}
 }
 /* Small movements: filled days come and go, the company strip drifts. Nothing moves for people who asked for that. */
