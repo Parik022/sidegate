@@ -32,7 +32,7 @@ function details(e) {
       `<div class="buttons">${goButton(e, "big")}${saveButton(e, "btn big line")}<button class="btn big line" data-calendar="" data-id="${e.id}">${draw("calendar")}Calendar</button><button class="btn big line" data-share="${e.id}">${draw("share")}Share</button></div>
        <div id="where"></div>`, tearOff(e, "big-tear"), "event-head").replace("<h1>", `${by(e)}<h1>`)}
     ${eventTabs(e, "")}
-    <main>
+    <div class="content">
     <section class="part first"><div class="wrap two">
       <aside class="paper"><p class="gain"><span>Can lead to</span><b>${esc(e.lead)}</b></p>
         ${facts([["Dates", dateLine(e) + monthStrip(e)], ["Who can apply", esc(who)], ["Team", esc(e.team)], ["Cost", esc(e.cost)], ["Good to know", esc(e.note)]])}
@@ -43,7 +43,7 @@ function details(e) {
         ${e.prizes.length ? `<section><h2>What you can get</h2>${items(e.prizes)}</section>` : ""}</div>
     </div></section>
     ${e.people.length ? part("From people who did it", storyCards(e.people, false), "tint") : ""}
-    ${part("More like this", eventLines(likeThis(e, 4)))}</main>
+    ${part("More like this", eventLines(likeThis(e, 4)))}</div>
     <div class="action-bar">${goButton(e, "", true)}${saveButton(e, "btn line")}<button class="btn line" data-share="${e.id}" aria-label="Share">${draw("share")}</button></div>`;
 }
 
@@ -56,16 +56,16 @@ function drawWhere(id) {
 }
 
 const storiesPage = e => `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${esc(e.name)} <em>stories</em>`, "From people who won, placed high or got in.", "", tearOff(e, "big-tear"))}${eventTabs(e, "-stories")}
-  <main>${e.people.length ? part("", storyCards(e.people, false), "first") : ""}
+  <div class="content">${e.people.length ? part("How they did it", storyCards(e.people, false), "first") : ""}
   ${e.more.length ? part(e.people.length ? "More write-ups" : "Write-ups", lessons(e.more.map(([r, y, u]) => [cap(r) + (y ? `, ${y}` : ""), u, "", "Write-up"]))) : ""}
-  ${part("Did you take part?", `<p class="lead">The next person would love to know how it went, win or not. A few lines are enough.</p><p class="buttons"><a class="btn line" href="/suggest?about=story&event=${e.id}">Share your story</a></p>`, "tint")}</main>`;
+  ${part("Did you take part?", `<p class="lead">The next person would love to know how it went, win or not. A few lines are enough.</p><p class="buttons"><a class="btn line" href="/suggest?about=story&event=${e.id}">Share your story</a></p>`, "tint")}</div>`;
 
 function resourcesPage(e) {
   const written = e.people.map(p => [`${shortName(p)}'s story`, p.story, p.result, "Write-up"]);
   const own = [...e.own, ...written.filter(w => !e.own.some(o => o[1] === w[1]))];
   return `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${esc(e.name)} <em>resources</em>`, "What to use to prepare, starting with things made for this event.", "", tearOff(e, "big-tear"))}${eventTabs(e, "-resources")}
-    <main class="wrap groups">${own.length ? group("", "Made for this event", "Past questions, code and stories.", lessons(own)) : ""}
-    ${e.learn.map(k => group(k, esc(SETS[k].title), esc(SETS[k].about), lessons(SETS[k].links.filter(r => !e.own.some(o => o[1] === r[1]))))).join("")}</main>`;
+    <div class="content wrap groups">${own.length ? group("", "Made for this event", "Past questions, code and stories.", lessons(own)) : ""}
+    ${e.learn.map(k => group(k, esc(SETS[k].title), esc(SETS[k].about), lessons(SETS[k].links.filter(r => !e.own.some(o => o[1] === r[1]))))).join("")}</div>`;
 }
 
 export const html = page => ({event: details, "event-stories": storiesPage, "event-resources": resourcesPage})[page.name](eventOf(page.id));

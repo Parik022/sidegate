@@ -50,7 +50,7 @@ kbd{display:grid;place-items:center;min-width:1.5rem;height:1.5rem;margin-left:.
 
 /* Footer */
 .end{background:var(--tint);border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
-.tint+.end,main:has(>.tint:last-child)+.end,#page:has(>main>.tint:last-child)~.end{border-top:1px solid var(--line)}
+#page:has(>.content>.tint:last-child)~.end{border-top:1px solid var(--line)}
 .end .wrap{display:grid;grid-template-columns:1.9fr 1fr 1fr 1.3fr;gap:2.5rem 3rem;padding-block:3.5rem 2.5rem}
 .end h2{font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:.5rem}
 .end section>p{max-width:24rem;margin-top:.8rem}

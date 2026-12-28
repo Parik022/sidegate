@@ -99,7 +99,7 @@ const drawAuth = () => { $("auth").innerHTML = form(); };
 
 export function html(page) {
   PAGE = page.name;
-  return `${backBar([])}<main class="auth"><div class="wrap"><section class="auth-form" id="auth" aria-live="polite">${form()}</section>${sampleLetter()}</div></main>`;
+  return `${backBar([])}<div class="content auth"><div class="wrap"><section class="auth-form" id="auth" aria-live="polite">${form()}</section>${sampleLetter()}</div></div>`;
 }
 /* The account has been loaded, or turned out not to exist any more. */
 export const changed = by => { if (by === "account") drawAuth(); };

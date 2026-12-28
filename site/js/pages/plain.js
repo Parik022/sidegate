@@ -6,7 +6,7 @@ import {group, head, tear} from "../parts.js";
 
 const REPO = "https://github.com/Parik022/sidegate";
 const out = (url, text) => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
-const texts = list => `<main class="wrap groups reading">${list.map(([title, body]) => group("", title, "", body)).join("")}</main>`;
+const texts = list => `<div class="content wrap groups reading">${list.map(([title, body]) => group("", title, "", body)).join("")}</div>`;
 
 const privacy = () => head([], "What we keep and why", "Sidegate works without an account. This is what is stored if you make one, and what isn't.") + texts([
   ["If you have an account", items(["Your email address, to sign you in and to send what you asked for.", "Your password, scrambled so that nobody can read it, including us.", "The events you saved, how far you got with each, and which reminders we already sent, so you never get one twice.", "A note that this browser is signed in. It lasts 90 days, or until you sign out."])],
@@ -35,7 +35,7 @@ const about = () => head([], "A side gate into <em>big companies</em>", "Most co
   ["Say something", `<p><a href="/suggest">Suggest an event, correct a date or send your story</a>. For the code, open ${out(`${REPO}/issues/new/choose`, "an issue on GitHub")}.</p>`],
 ]);
 
-const offline = () => `${head([], "You're offline", "This page isn't kept on your device yet. Pages you have opened before still work, and so do your saved events.", `<div class="buttons"><a class="btn big" href="/my-events">My events</a><a class="btn big line" href="/">Front page</a></div>`)}<main></main>`;
-const lost = () => `${head([], "Page not found", "The address may be mistyped, or the page may have moved.", `<div class="buttons"><a class="btn big" href="/events">See all events</a><button class="btn big line" data-search>Search</button></div>`, tear("Page", 404, "big-tear"))}<main></main>`;
+const offline = () => `${head([], "You're offline", "This page isn't kept on your device yet. Pages you have opened before still work, and so do your saved events.", `<div class="buttons"><a class="btn big" href="/my-events">My events</a><a class="btn big line" href="/">Front page</a></div>`)}<div class="content"></div>`;
+const lost = () => `${head([], "Page not found", "The address may be mistyped, or the page may have moved.", `<div class="buttons"><a class="btn big" href="/events">See all events</a><button class="btn big line" data-search>Search</button></div>`, tear("Page", 404, "big-tear"))}<div class="content"></div>`;
 
 export const html = page => ({privacy, about, offline, lost})[page.name]();

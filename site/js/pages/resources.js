@@ -9,7 +9,7 @@ export function html() {
   const sets = Object.entries(SETS), usedBy = k => EVENTS.filter(e => e.learn.includes(k)).length;
   const own = EVENTS.filter(e => e.own.length).sort((a, b) => a.name.localeCompare(b.name));
   return `${head([], "What to <em>learn from</em>", "Free places to learn and practise, picked for the events here. Take a subject off the shelf, or go to one event's list.", `<div class="buttons"><a class="btn big line" href="#one-event">Find an event</a></div>`, shelf(sets))}
-    <main><div class="wrap groups">${sets.map(([k, s]) => group(k, esc(s.title), `${esc(s.about)}<em>For ${plural(usedBy(k), "event")}</em>`, lessons(s.links))).join("")}</div>
+    <div class="content"><div class="wrap groups">${sets.map(([k, s]) => group(k, esc(s.title), `${esc(s.about)}<em>For ${plural(usedBy(k), "event")}</em>`, lessons(s.links))).join("")}</div>
     <section class="part tint" id="one-event"><div class="wrap"><h2>Made for one event</h2><p class="lead">Past questions, winning code and first-hand accounts, for the ones where we found some.</p>
-      <ul class="picks">${own.map(e => `<li><a href="/${e.id}-resources">${esc(e.name)}</a></li>`).join("")}</ul></div></section></main>`;
+      <ul class="picks">${own.map(e => `<li><a href="/${e.id}-resources">${esc(e.name)}</a></li>`).join("")}</ul></div></section></div>`;
 }

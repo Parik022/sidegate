@@ -25,8 +25,8 @@ const form = () => { const a = ABOUT[about]; return `${a.fields.map(field).join(
   <p class="said" id="said" role="alert"></p><button class="btn big">${a.send}</button>`; };
 
 export const html = () => `${head([], "Tell us something", "Sidegate is kept right by the people who use it. Everything you send is read by a person.")}
-  <main class="wrap suggest"><div id="tell">${chips("about", "What is it about?", Object.entries(ABOUT).map(([k, a]) => [k, a.tab]), about)}<form id="suggest" novalidate>${form()}</form></div>
-  <aside class="paper"><h2>What helps most</h2><ul class="bullets"><li>A link to the official page. We can only list what we can check.</li><li>For a story: the rounds, in order, and what you would do differently.</li><li>Not winning is a story too. Many offers here went to people who didn't place.</li></ul></aside></main>`;
+  <div class="content wrap suggest"><div id="tell">${chips("about", "What is it about?", Object.entries(ABOUT).map(([k, a]) => [k, a.tab]), about)}<form id="suggest" novalidate>${form()}</form></div>
+  <aside class="paper"><h2>What helps most</h2><ul class="bullets"><li>A link to the official page. We can only list what we can check.</li><li>For a story: the rounds, in order, and what you would do differently.</li><li>Not winning is a story too. Many offers here went to people who didn't place.</li></ul></aside></div>`;
 
 export function start() {
   const q = new URLSearchParams(location.search), kept = read("sessionStorage", "suggest", {});

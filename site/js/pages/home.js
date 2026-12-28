@@ -30,11 +30,11 @@ export function html() {
       <div><h1>Off-campus routes into <em>big companies</em></h1>
         <p class="sub">Hackathons, contests and programs you can enter without a campus drive.</p>
         <nav class="pick-year" aria-labelledby="pick"><p id="pick">Which year are you in? Get your next twelve months.</p>
-          <ul>${YEARS.slice(1).map(([v, t]) => `<li><a href="/${YEAR_PAGES[v]}" aria-label="${t} year"><span>${v === "4" ? "Final" : "Year"}</span><b>${v}</b></a></li>`).join("")}</ul></nav>
+          <ul>${YEARS.slice(1).map(([v, t]) => `<li><a href="/${YEAR_PAGES[v]}"><span>${v === "4" ? "Final" : "Year"}</span> <b>${v}</b></a></li>`).join("")}</ul></nav>
         <p class="or"><a href="/events">Browse all ${EVENTS.length} events</a><a href="/stories">Read ${STORIES.length} stories</a></p></div>
       ${deck()}
     </div></header>
-    <main>
+    <div class="content">
     <section class="wall"><div class="wrap"><ul aria-label="Some of the companies">${WALL.map(c => `<li><a href="${companyLink(c)}">${logo(c)}${esc(c)}</a></li>`).join("")}<li><a class="all" href="/companies">and ${count - WALL.length} more</a></li></ul></div></section>
     ${part("Open now and closing next", `${eventLines(soon)}<p class="buttons"><a class="btn line" href="/events">See all ${EVENTS.length} events</a><button class="btn line" data-calendar="" data-name="Add every date">${draw("calendar")}Add these dates to your calendar</button></p>`, "soon")}
     ${part("Your year on one page", `<p class="lead">What is worth entering in each month, picked by what it can lead to and by the stories we found. The full plan also says what to learn first.</p>
@@ -46,7 +46,7 @@ export function html() {
       <div class="phone" aria-hidden="true"><p class="clock">8:40</p>${soonest().filter(x => daysTo(x.a.iso) > 0).slice(0, 3).map(({e, a}) => `<div class="note-card">${draw("bell")}<p><b>${esc(e.name)} ${esc(soonText(a).toLowerCase())}</b><span>${esc(e.lead)}</span></p></div>`).join("")}</div></div></section>
     ${part("What one entry can lead to", `<ul class="figures">${CAN_LEAD.map(([id, big, small]) => `<li><p class="big-figure">${big}</p><p>${small}</p><a href="/${id}">${esc(eventOf(id).name)}</a></li>`).join("")}</ul>`)}
     ${part("Questions", `<div class="questions">${QUESTIONS.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("")}</div>`, "tint")}
-    </main>`;
+    </div>`;
 }
 
 export function start() {

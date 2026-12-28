@@ -80,7 +80,8 @@ input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{b
 .chips input:hover+span{border-color:var(--deep)}
 .chips input:checked+span{background:var(--button);border-color:var(--button);color:#fff}
 .chips input:focus-visible+span{outline:3px solid var(--deep);outline-offset:3px}
-.chips small{font-size:.9em;opacity:.75}
+.chips small{font-size:.9em;color:var(--soft)}
+.chips input:checked+span small{color:inherit}
 .switch{display:flex;gap:1rem;align-items:start;margin-top:1.5rem;font-weight:600;cursor:pointer}
 .switch>span{color:var(--ink);font-weight:600}
 .switch small{display:block;margin-top:.15rem;color:var(--soft);font-weight:400;font-size:.95rem;line-height:1.45}

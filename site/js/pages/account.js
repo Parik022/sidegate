@@ -7,7 +7,7 @@ import {head, options} from "../parts.js";
 import {drawWays, ways} from "../reminders.js";
 import {followed, my} from "../store.js";
 
-export const html = () => `${head([], "Your account")}<main><section class="part first"><div class="wrap" id="account"><p class="lead">Getting your account…</p></div></section></main>`;
+export const html = () => `${head([], "Your account")}<div class="content"><section class="part first"><div class="wrap" id="account"><p class="lead">Getting your account…</p></div></section></div>`;
 
 function coming(me) {
   if (!me.reminders) return `<p class="lead">Reminder emails are off, so none will be sent.</p>`;

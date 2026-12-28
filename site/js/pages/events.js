@@ -61,11 +61,11 @@ const filterForm = () => `<div class="filters" id="filters">
 export function html() {
   const list = found(), all = groups(list);
   return `${head([], "Every event, <em>month by month</em>", "All run or paid for by companies that hire. A highlighted date has been announced, and the rest are expected.", "", yearTiles())}
-  <main><div class="wrap" id="filter-box">${filterForm()}</div>
+  <div class="content"><div class="wrap" id="filter-box">${filterForm()}</div>
     <div class="wrap"><p class="count"><span id="count" role="status">${countText(list)}</span><button class="btn line" id="clear" data-clear hidden>Clear filters</button><button class="btn line" data-calendar="" data-name="Add these dates" id="list-calendar">${draw("calendar")}Add to calendar</button></p></div>
     <nav class="months" aria-label="Months"><div class="wrap" id="months">${monthLinks(all)}</div></nav>
     <div class="wrap" id="list">${listHtml(list, all)}</div>
-    ${part("Not running lately", `<ul class="rows">${(DATA.stopped || []).map(s => `<li>${link(s.source, s.name)}<p>${esc(s.notes)}</p></li>`).join("")}</ul>`, "tint", "stopped")}</main>`;
+    ${part("Not running lately", `<ul class="rows">${(DATA.stopped || []).map(s => `<li>${link(s.source, s.name)}<p>${esc(s.notes)}</p></li>`).join("")}</ul>`, "tint", "stopped")}</div>`;
 }
 
 function openRow(row, on = !row.classList.contains("is-open")) {
