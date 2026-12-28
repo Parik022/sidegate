@@ -45,7 +45,7 @@ An event needs `name`, `type`, `kind` (`offer`, `interview` or `experience`), `l
 | `picked` | `true` if the organisers choose who takes part, so applying isn't the same as getting in |
 | `unofficial`, `unsure` | `true` if the date isn't on the organisers' own page, or if we don't know that it will happen again |
 | `check` | The official page we looked at, the day, and what we couldn't confirm there |
-| `own`, `learn` | Links made for this event, and the subjects from `resources.json` that fit it |
+| `own`, `learn` | Links made for this event, and the subjects from `resources.json` that fit it. The `words` of a subject are what else people type to find it |
 | `people`, `more` | Stories with a page of their own, and links to other write-ups |
 
 A story needs `name`, `when`, `got` (one or two words for the torn-off calendar page, like "Won" or "Intern"), `kind` (`hired`, `won`, `placed` or `in`), `result`, `did`, `route` (three to five short stops, from the first round to the result) and `story`, the link to the original. If someone else wrote the original, such as a newspaper, add `told` ("in The Hindu") so the button says so. Its `sections` can end in `"steps"` for a numbered path or `"tips"` for advice. Write it in your own words, quote at most one short line, and only link to profiles people shared themselves.

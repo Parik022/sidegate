@@ -66,7 +66,7 @@ const LIGHT = ["id", "name", "by", "backed", "type", "kind", "lead", "about", "w
 const filled = v => v && (!Array.isArray(v) || v.length) || v === 0;
 export const light = {
   checked: everything.checked, companies,
-  sets: Object.fromEntries(Object.entries(sets).map(([k, s]) => [k, {title: s.title, short: s.short}])),
+  sets: Object.fromEntries(Object.entries(sets).map(([k, s]) => [k, {title: s.title, short: s.short, words: s.words}])),
   events: events.map(e => ({...Object.fromEntries(LIGHT.filter(k => filled(e[k])).map(k => [k, e[k]])),
     first: [e.rounds[0]?.join(". ") || "", e.tips[0] || ""], more: e.more.length,
     people: e.people.map(({id, name, short, when, got, kind, result, route, hook}) => ({id, name, short, when, got, kind, result, route, hook}))})),

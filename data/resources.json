@@ -2,6 +2,7 @@
   "dsa": {
     "title": "Coding contests and data structures",
     "short": "Coding contests",
+    "words": "dsa algorithms dp graphs leetcode codeforces codechef cp competitive programming",
     "about": "For every coding test here. Solve problems, don't only read about them.",
     "links": [
       ["CSES problem set", "https://cses.fi/problemset/", "Hundreds of problems in a good order. Start here.", "Practice"],
@@ -21,6 +22,7 @@
   "core": {
     "title": "Operating systems, databases and design",
     "short": "CS basics",
+    "words": "os dbms sql oops system design",
     "about": "Quiz rounds and interviews ask about these as often as about code.",
     "links": [
       ["Operating Systems: Three Easy Pieces", "https://pages.cs.wisc.edu/~remzi/OSTEP/", "The whole book, free to read a chapter at a time.", "Book"],
@@ -37,6 +39,7 @@
   "networks": {
     "title": "Computer networks",
     "short": "Networks",
+    "words": "cn networking tcp",
     "about": "For Cisco, and for the network questions in many interviews.",
     "links": [
       [
@@ -57,6 +60,7 @@
   "ml": {
     "title": "Machine learning",
     "short": "Machine learning",
+    "words": "ai ml deep learning data science kaggle llm genai",
     "about": "Enough to enter a data contest, then to do well in one.",
     "links": [
       [
@@ -78,6 +82,7 @@
   "probability": {
     "title": "Probability",
     "short": "Probability",
+    "words": "statistics maths puzzles brainteasers",
     "about": "The base of every quant test, and useful in most aptitude rounds.",
     "links": [
       ["Harvard Stat 110", "https://stat110.hsites.harvard.edu/", "Free lectures, problems and the full book.", "Course"],
@@ -88,6 +93,7 @@
   "quant": {
     "title": "Quant and trading",
     "short": "Quant",
+    "words": "hft finance options",
     "about": "You don't need finance to start. These teach how trading firms think.",
     "links": [
       [
@@ -110,6 +116,7 @@
   "opensource": {
     "title": "Open source",
     "short": "Open source",
+    "words": "git github contributing",
     "about": "Start months before a program opens. Mentors pick people they already know.",
     "links": [
       [
@@ -125,6 +132,7 @@
   "build": {
     "title": "Building at a hackathon",
     "short": "Hackathons",
+    "words": "web app project react demo pitch",
     "about": "Judges see your demo for a few minutes. Plan for those minutes first.",
     "links": [
       [
@@ -146,6 +154,7 @@
   "security": {
     "title": "Security",
     "short": "Security",
+    "words": "ctf cyber hacking",
     "about": "All practice. You learn it by breaking things that were built to be broken.",
     "links": [
       [
@@ -161,6 +170,7 @@
   "cpp": {
     "title": "C++ and systems",
     "short": "C++",
+    "words": "low latency",
     "about": "Trading firms and chip makers ask for it.",
     "links": [
       ["LearnCpp", "https://www.learncpp.com/", "A full free course.", "Course"],
@@ -170,6 +180,7 @@
   "hardware": {
     "title": "Chips, circuits and robots",
     "short": "Hardware",
+    "words": "vlsi verilog fpga embedded robotics electronics ece",
     "about": "For the contests where code meets a real machine.",
     "links": [
       ["HDLBits", "https://hdlbits.01xz.net/wiki/Main_Page", "Small circuits to write in Verilog, checked as you go.", "Practice"],
@@ -185,6 +196,7 @@
   "case": {
     "title": "Case contests",
     "short": "Case contests",
+    "words": "business consulting ppt",
     "about": "A clear structure beats a clever idea told badly.",
     "links": [
       [

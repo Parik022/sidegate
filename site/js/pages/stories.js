@@ -1,6 +1,7 @@
 /* Every story, and the page for one of them. */
 import {$, esc, items, link} from "../util.js";
 import {STORIES, dateHtml, isTeam, shortName, storyOf} from "../events.js";
+import {fit, storyWords} from "../find.js";
 import {advice, chips, draw, facts, group, head, monthStrip, options, part, route, saveButton, steps, storyCards, storyTear, typesOf} from "../parts.js";
 import {topOf, toss} from "../deck.js";
 
@@ -29,7 +30,7 @@ const lessonCard = p => `<div class="sheet"><div class="face note"><div class="w
   <p class="says">${esc(p.hook)}</p><p class="foot"><a href="/${p.id}">Read the story</a><button class="flip" id="next-card">Next one</button></p></div></div>`;
 
 const listed = (type, outcome, text) => {
-  const found = STORIES.filter(s => (!type || s.event.type === type) && (!outcome || s.kind === outcome) && (!text || [s.name, s.short, s.result, s.event.name, ...s.event.by].join(" ").toLowerCase().includes(text)));
+  const found = STORIES.filter(s => (!type || s.event.type === type) && (!outcome || s.kind === outcome) && (!text || fit(storyWords(s), text)));
   return OUTCOMES.map(([kind, title, under]) => { const list = found.filter(s => s.kind === kind).sort(newestFirst); return list.length ? group("", title, under, storyCards(list, true)) : ""; }).join("")
     || `<div class="empty"><p>No stories match. Try another type or name.</p></div>`;
 };
@@ -48,7 +49,8 @@ export function start(page) {
     cardAt = (cardAt + 1) % CARDS.length; toss(stack, () => { stack.innerHTML = lessonCard(CARDS[cardAt]); }, 1);
     topOf(stack).querySelector("#next-card").focus({preventScroll: true});
   });
-  const draw = () => { $("stories-list").innerHTML = listed($("s-type").value, document.querySelector("[name=outcome]:checked").value, $("s-text").value.trim().toLowerCase()); };
+  const draw = () => { $("stories-list").innerHTML = listed($("s-type").value, document.querySelector("[name=outcome]:checked").value, $("s-text").value.trim()); };
   document.querySelector(".filters").addEventListener("input", draw);
+  const asked = new URLSearchParams(location.search).get("text"); if (asked) $("s-text").value = asked;     // from the search box
   if ($("s-type").value || $("s-text").value || !document.querySelector("#outcome-0").checked) draw();     // the browser put old choices back
 }

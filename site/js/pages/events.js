@@ -2,6 +2,7 @@
 import {$, clear, esc, link, plural, read, write} from "../util.js";
 import {calendar, monthId, monthName} from "../dates.js";
 import {DATA, EVENTS, YEARS, announced, dateHtml, forYear, inMonth, inOrder, leadsTo, marksText, shortName, tags} from "../events.js";
+import {eventWords, fit} from "../find.js";
 import {chips, draw, group, head, logos, options, part, saveButton, tearOff, typesOf} from "../parts.js";
 
 const NONE = {year: "", kind: "", type: "", who: "", text: "", story: false, open: false};
@@ -15,7 +16,7 @@ const matches = e =>
   (filters.who !== "women" || e.women) &&
   (!filters.story || e.people.length > 0) &&
   (!filters.open || announced(e)?.on) &&
-  (!filters.text || [e.name, e.about, e.who, e.lead, ...e.by, ...e.backed, ...e.people.map(p => p.name)].join(" ").toLowerCase().includes(filters.text.trim().toLowerCase()));
+  (!filters.text.trim() || fit(eventWords(e), filters.text));
 
 /* The filters are part of the address, so a list can be sent to a friend: /events?year=2&type=Quant */
 function fromAddress() {
