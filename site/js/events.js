@@ -47,9 +47,11 @@ export const soonText = a => a.what === "closes" ? `Closes ${inDays(daysTo(a.iso
 /* Every event with an announced date, soonest first: [{e, a}] */
 export const soonest = () => EVENTS.map(e => ({e, a: announced(e)})).filter(x => x.a).sort((x, y) => x.a.iso.localeCompare(y.a.iso));
 
+/* Whether this month's round of an event is already over, so that the next one in this month is a year away. */
+const ranThisMonth = (e, m) => m === (thisMonth - 1) % 12 + 1 && e.before.some(([, first, last = first]) => monthNo(first) === thisMonth && last < today);
 /* The months an event is listed under: the month of its next date (this month if it is on), and later months it usually opens in. */
 export function monthsOf(e) {
-  const a = announced(e); if (!a) return e.months;
+  const a = announced(e); if (!a) { const ahead = e.months.filter(m => !ranThisMonth(e, m)); return ahead.length ? ahead : e.months; }
   const here = (a.on ? thisMonth - 1 : monthNo(a.iso) - 1) % 12 + 1;
   return [here, ...e.months.filter(m => m && m !== here && !announcedNear(e, inCalendar(m).at))];
 }
@@ -57,6 +59,7 @@ export const mainMonth = e => monthsOf(e)[0];
 /* Where an event comes in the next twelve months, as a number to sort by. */
 export const comesAt = e => announced(e)?.iso || (mainMonth(e) ? `${isoOf(inCalendar(mainMonth(e)).year, mainMonth(e), 32)}` : "9");
 
+const lastTime = text => `Last time: ${text.replace(/^(Closed|Opened|Registration|Stage|It)\b/, w => w.toLowerCase())}`;
 /* [headline, is it announced, extra lines] */
 export function dateParts(e, month = mainMonth(e)) {
   const a = announced(e);
@@ -65,9 +68,9 @@ export function dateParts(e, month = mainMonth(e)) {
     return [a.text, true, [...later, ...(e.unofficial ? ["Date from an unofficial page"] : [])]];
   }
   if (month === 0) return [e.last || "Open all year", false, []];
-  if (e.unsure) return ["No new round found", false, [`Last time: ${e.last}`]];
+  if (e.unsure) return ["No new round found", false, [lastTime(e.last)]];
   const last = e.last || inWords(e.dates, () => true);
-  return [`Expected ${monthName(month)} ${inCalendar(month).year}`, false, [!last ? "No past dates found yet" : /^Usually/.test(last) ? last : `Last time: ${last}`]];
+  return [`Expected ${monthName(month)} ${inCalendar(month).year + ranThisMonth(e, month)}`, false, [!last ? "No past dates found yet" : /^Usually/.test(last) ? last : lastTime(last)]];
 }
 export function dateHtml(e, month) {
   const [text, sure, more] = dateParts(e, month);

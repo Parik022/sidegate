@@ -65,8 +65,8 @@ export const chips = (name, legend, list, chosen, cls = "") => `<fieldset class=
 /* A page torn off a wall calendar. For an event: the day once it is announced, only the month until then. For a story: the year, and how far they got. */
 export const tear = (top, big, cls = "") => `<p class="tear ${cls}${String(big).length > 4 ? " long" : ""}"><span>${esc(top)}</span><b>${esc(big)}</b></p>`;
 export const storyTear = (p, cls) => tear(p.when, p.got, cls);
-export function tearOff(e, cls = "") {
-  const a = announced(e), month = mainMonth(e);
+export function tearOff(e, cls = "", month = mainMonth(e)) {
+  const a = month === mainMonth(e) && announced(e);
   if (a) {
     const what = !cls ? "" : a.what === "opens" || a.what === "closes" ? `${verb(a.what)} ` : a.on && !a.noEnd ? "Until " : "Starts ";     // only the big one has room for it
     return tear(what + MONTHS[a.iso.slice(5, 7) - 1].slice(0, 3), +a.iso.slice(8), cls);

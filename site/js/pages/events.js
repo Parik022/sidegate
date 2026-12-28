@@ -33,7 +33,7 @@ function toAddress() {
 const whose = e => { const others = companiesOf(e).filter(c => !e.name.includes(c)); return others.length ? `${others.join(", ")}. ` : ""; };
 /* Pressing a row opens it where it is. The page for the event is one more press away. */
 const eventRow = (e, month) => { const box = `look-${e.id}-${month}`; return `<article class="row">
-  ${tearOff(e)}${logos(e)}<div class="what"><h3><button class="open" aria-expanded="false" aria-controls="${box}">${esc(e.name)}</button></h3><p class="meta">${esc(whose(e))}${esc(tags(e))}</p><p class="lead-to">${esc(e.lead)}</p></div>
+  ${tearOff(e, "", month)}${logos(e)}<div class="what"><h3><button class="open" aria-expanded="false" aria-controls="${box}">${esc(e.name)}</button></h3><p class="meta">${esc(whose(e))}${esc(tags(e))}</p><p class="lead-to">${esc(e.lead)}</p></div>
   ${dateHtml(e, month)}${saveButton(e)}
   <div class="look" id="${box}" inert><div><div class="look-in"><p>${esc(e.about)}</p>
     <dl>${[["Who can apply", e.who], ["Team", e.team], ["First round", e.first?.[0] ?? e.rounds[0]?.join(". ")], ["First step", e.first?.[1] ?? e.tips[0]]].filter(x => x[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
