@@ -82,7 +82,7 @@ export function monthStrip(e) {
 /* ---------- events and stories in lists ---------- */
 
 /* One event as a line: its calendar page, what it is, when, and Save. */
-export function eventLine(e, {under = e.lead, button = true} = {}) {
+function eventLine(e, {under = e.lead, button = true} = {}) {
   const a = announced(e), [text] = dateParts(e);
   return `<li class="event-line">${tearOff(e)}<div><h3><a href="/${e.id}">${esc(e.name)}</a></h3><p>${esc(under)}</p>
     <p class="when${a ? " sure" : ""}">${esc(a ? soonText(a) : text)}</p></div>${logos(e)}${button ? saveButton(e) : ""}</li>`;
@@ -96,7 +96,7 @@ export const eventTabs = (e, here) => `<nav class="tabs" aria-label="${esc(e.nam
 
 /* The way someone got through, as stops on a line. */
 export const route = p => `<ol class="route">${p.route.map((stop, i) => `<li${i === p.route.length - 1 ? ' class="goal"' : ""}>${esc(stop)}</li>`).join("")}</ol>`;
-export const storyCard = (p, showEvent = true) => `<article class="story-card"><div class="story-top">${storyTear(p)}<div><h3><a href="/${p.id}">${esc(shortName(p))}</a></h3>
+const storyCard = (p, showEvent = true) => `<article class="story-card"><div class="story-top">${storyTear(p)}<div><h3><a href="/${p.id}">${esc(shortName(p))}</a></h3>
   ${showEvent ? `<p class="from">${esc(p.event.name)}</p>` : `<p class="from">${esc(p.result)}</p>`}</div></div>${route(p)}<p class="hook">${esc(p.hook)}</p></article>`;
 export const storyCards = (list, showEvent) => `<div class="story-cards">${list.map(p => storyCard(p, showEvent)).join("")}</div>`;
 

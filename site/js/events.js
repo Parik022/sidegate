@@ -103,5 +103,4 @@ export function likeThis(e, count = 3) {
   const near = x => 6 * companiesOf(x).some(c => companiesOf(e).includes(c)) + 4 * (x.type === e.type) + 2 * (x.kind === e.kind) + x.learn.filter(k => e.learn.includes(k)).length + (announced(x) ? 2 : 0) + (x.people.length ? 1 : 0) - (x.women && !e.women ? 5 : 0) - (x.unsure ? 6 : 0);
   return EVENTS.filter(x => x !== e).sort((a, b) => near(b) - near(a) || comesAt(a).localeCompare(comesAt(b))).slice(0, count);
 }
-export const monthShort = m => MONTHS[m - 1].slice(0, 3);
 export {calendar};

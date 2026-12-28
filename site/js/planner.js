@@ -29,7 +29,7 @@ function dayIn(e, at) {
   return mark ? [+mark.first.slice(8), `${mark.what === "opens" || mark.what === "closes" ? verb(mark.what, true) : mark.what} last time`, false] : [MONTHS[(at - 1) % 12].slice(0, 3), "Usually opens", false];
 }
 /* What an event can lead to, as a small drawing after its name. The legend under the sheet says what they mean. */
-export const LEADS = {offer: ["job", "Can lead to a job or internship"], interview: ["talk", "Can lead to interviews"]};
+const LEADS = {offer: ["job", "Can lead to a job or internship"], interview: ["talk", "Can lead to interviews"]};
 
 /* The drawing stays on the same line as the last word. */
 const named = e => { const at = e.name.lastIndexOf(" ") + 1, [icon, text] = LEADS[e.kind] || [];

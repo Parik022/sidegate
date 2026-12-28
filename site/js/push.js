@@ -6,7 +6,7 @@ import {my, whenChanged} from "./store.js";
 
 const able = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
 const isApple = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-export const installed = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const installed = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 
 export const pushIsOn = () => !!read("localStorage", "push", false) && globalThis.Notification?.permission === "granted";
 /* on, off, blocked (the browser was told no), install (an iPhone needs the site on its home screen first), never */

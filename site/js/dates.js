@@ -27,8 +27,9 @@ export const monthName = m => m ? MONTHS[m - 1] : "All year";
 export const monthId = m => monthName(m).toLowerCase().replace(" ", "-");
 export const inCalendar = month => calendar.find(c => c.month === month);
 
-/* "Opens 3 Feb, closes 16 Feb, Finale 12 to 14 Mar". A round keeps its capital, the verbs don't after the first. */
+/* "Opens 3 Feb, closes 16 Feb, Finale 12 to 14 Mar". A round keeps its capital, the verbs don't after the first.
+   A name that ends in a number gets a colon: "Round 1: 5 Dec". */
 const VERBS = {opens: ["Opens", "Opened"], closes: ["Closes", "Closed"]};
 export const verb = (what, over = false) => VERBS[what]?.[+over] || what;
 export const small = what => VERBS[what] ? s => s.toLowerCase() : s => s;
-export const inWords = (days, over, from = 0) => days.map(([what, first, last], i) => { const word = verb(what, over(last || first)); return `${i + from ? small(what)(word) : word} ${span(first, last)}`; }).join(", ");
+export const inWords = (days, over, from = 0) => days.map(([what, first, last], i) => { const word = verb(what, over(last || first)); return `${i + from ? small(what)(word) : word}${/\d$/.test(word) ? ":" : ""} ${span(first, last)}`; }).join(", ");
