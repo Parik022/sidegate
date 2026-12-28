@@ -7,7 +7,7 @@
   },
   "scripts": {
     "build": "node build/index.mjs",
-    "dev": "node build/serve.mjs",
+    "dev": "node build/index.mjs --quick && node build/serve.mjs --watch",
     "test": "node --test \"test/*.test.js\""
   },
   "dependencies": {

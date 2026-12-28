@@ -2,7 +2,7 @@
 import {MONTHS, esc} from "./util.js";
 import {calendar, monthId, monthNo, thisMonth, verb} from "./dates.js";
 import {draw} from "./parts.js";
-import {EVENTS, MARKS, SETS, YEARS, announced, comesAt, forYear, mainMonth, worth} from "./events.js";
+import {DATA, EVENTS, MARKS, SETS, YEARS, announced, comesAt, forYear, mainMonth, worth} from "./events.js";
 
 export const TYPES = [["Hackathon", "Hackathons"], ["Coding contest", "Coding contests"], ["Quant", "Quant"], ["Open source", "Open source"], ["Student program", "Programs"], ["Case or quiz", "Cases and quizzes"]];
 export const ANY = {year: "", like: [], women: false, colleges: false};
@@ -43,7 +43,7 @@ export function sheet(plan, title, {learn = true, more = ""} = {}) {
     <ol>${plan.months.map(m => `<li${m.at === thisMonth ? ' class="now"' : ""}><h3>${MONTHS[m.month - 1]}${m.month === 1 || m === first ? ` <span>${m.year}</span>` : ""}</h3>
       ${m.picks.length ? `<ul>${m.picks.map(e => entry(e, m.at)).join("")}</ul>` : `<p class="free">Nothing big. Use it to learn.</p>`}
       ${more && m.more ? `<p class="rest"><a href="${more}#${monthId(m.month)}">and ${m.more} more</a></p>` : ""}
-      ${learn && m.learn.length ? `<p class="learn"><b>Start learning</b> ${m.learn.slice(0, 3).map(k => `<a href="/resources#${k}">${esc(SETS[k].short)}</a>`).join(", ")}</p>` : ""}</li>`).join("")}</ol></section>`;
+      ${learn && m.learn.length ? `<p class="learn"><b>Start learning</b> ${m.learn.slice(0, 3).map(k => `<a href="/resources#${k}">${esc(SETS[k].short)}</a>`).join(", ")}</p>` : ""}</li>`).join("")}</ol><p class="on-paper">${DATA.site}. Lighter dates are from last time, so check before you plan around them.</p></section>`;
 }
 export const planTitle = year => year ? `${YEARS.find(y => y[0] === year)[1]} year` : "Any year";
 export const legend = () => `<p class="legend"><span><i class="key on"></i>Announced</span><span><i class="key maybe"></i>Expected, from last time's date</span>${Object.values(LEADS).map(([icon, text]) => `<span>${draw(icon)}${text}</span>`).join("")}</p>`;

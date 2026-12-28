@@ -1,6 +1,8 @@
 /* npm run dev. A stand-in for Vercel on your own computer: the pages from public/, the functions from api/ and the
-   headers from vercel.json. The functions need the settings listed in CONTRIBUTING.md. */
-import {existsSync, readFileSync, statSync} from "node:fs";
+   headers from vercel.json. The functions need the settings listed in CONTRIBUTING.md.
+   --watch builds the pages again when something in site/ or data/ changes. */
+import {spawn} from "node:child_process";
+import {existsSync, readFileSync, statSync, watch} from "node:fs";
 import http from "node:http";
 
 const PORT = +process.env.PORT || 8124, root = new URL("../", import.meta.url), HERE = `http://localhost:${PORT}`;
@@ -26,3 +28,9 @@ http.createServer(async (req, res) => {
   res.writeHead(file ? 200 : 404, {"content-type": TYPES[(file?.pathname || ".html").split(".").pop()] || "application/octet-stream"});
   res.end(readFileSync(file || new URL("public/404.html", root)));
 }).listen(PORT, () => console.log(`Sidegate is at ${HERE}`));
+
+if (process.argv.includes("--watch")) {
+  let soon;
+  const build = () => { clearTimeout(soon); soon = setTimeout(() => spawn(process.execPath, ["build/index.mjs", "--quick"], {cwd: root, stdio: "inherit"}), 150); };
+  for (const folder of ["site", "data"]) watch(new URL(folder, root), {recursive: true}, build);
+}

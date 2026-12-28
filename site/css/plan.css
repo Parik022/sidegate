@@ -1,4 +1,5 @@
 /* The year on one sheet, like a wall planner */
+.on-paper{display:none}
 .planner{position:relative;border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);box-shadow:var(--lift)}
 .planner header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 2rem;padding:1.6rem 1.6rem .85rem;border-radius:7px 7px 0 0;background:radial-gradient(circle at 50% .55rem,#fff 0,#fff .2rem,transparent .22rem) center top/2.4rem 1.1rem repeat-x var(--button);color:#fff}
 .planner header h2{margin:0;font-weight:800;font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.035em;line-height:1.15}

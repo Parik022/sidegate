@@ -38,13 +38,13 @@ const logo = (name, size = 64) => { const c = COMPANIES[name];
     c.logo ? svg("0 0 24 24", `<g fill="${INK}">${readFileSync(new URL(`../site/logos/${c.logo}.svg`, import.meta.url), "utf8").match(/<path.*\/>/)[0]}</g>`, size * (c.wide ? .78 : .56), size * (c.wide ? .78 : .56)) : text({fontWeight: 800, fontSize: size * (c.short.length > 2 ? .3 : .4), color: INK, letterSpacing: "-0.03em"}, c.short)); };
 
 const sized = words => words.length > 46 ? 56 : words.length > 30 ? 66 : words.length > 18 ? 80 : 94;
-const frame = (left, right) => box({width: 1200, height: 630, background: "#fff", fontFamily: "Inter", color: INK, position: "relative"},
+const frame = (left, right, room = right ? 660 : 1000) => box({width: 1200, height: 630, background: "#fff", fontFamily: "Inter", color: INK, position: "relative"},
   box({position: "absolute", right: 0, top: 0}, days),
   box({position: "absolute", left: 0, bottom: 0, width: 1200, height: 12, background: ORANGE}),
   box({position: "absolute", left: 68, top: 52, alignItems: "center"}, gate(50), text({marginLeft: 12, fontSize: 38, fontWeight: 800, letterSpacing: "-0.035em"}, "Sidegate")),
-  box({position: "absolute", left: 68, top: 128, bottom: 56, width: right ? 660 : 1000, flexDirection: "column", justifyContent: "center"}, left),
+  box({position: "absolute", left: 68, top: 128, bottom: 56, width: room, flexDirection: "column", justifyContent: "center"}, left),
   right && box({position: "absolute", right: 78, top: 136}, right));
-const title = words => text({fontSize: sized(words), fontWeight: 800, letterSpacing: "-0.045em", lineHeight: 1.04}, words);
+const title = (words, size = sized(words)) => text({fontSize: size, fontWeight: 800, letterSpacing: "-0.045em", lineHeight: 1.04}, words);
 const under = words => text({marginTop: 22, fontSize: 33, fontWeight: 500, color: SOFT, lineHeight: 1.35}, words);
 
 function eventPicture(e) {
@@ -54,14 +54,15 @@ function eventPicture(e) {
 }
 /* The way someone got through, as stops on a line. */
 const stops = route => box({marginTop: 40, flexDirection: "column"}, route.map((stop, i) => box({alignItems: "center", height: 46}, box({width: 22, height: 22, borderRadius: 11, background: i === route.length - 1 ? BUTTON : "#fff", border: `4px solid ${BUTTON}`}), text({marginLeft: 18, fontSize: 29, fontWeight: i === route.length - 1 ? 800 : 500}, stop))));
-const storyPicture = p => frame([title(isTeam(p) ? shortName(p) : p.name), text({marginTop: 16, fontSize: 33, fontWeight: 700, color: "#c93d05"}, p.event.name), stops(p.route)], tear(p.when, p.got));
+/* Smaller than on the others, to leave room for the stops. */
+const storyPicture = p => frame([title(isTeam(p) ? shortName(p) : p.name, (isTeam(p) ? shortName(p) : p.name).length > 17 ? 56 : 72), text({marginTop: 16, fontSize: 33, fontWeight: 700, color: "#c93d05"}, p.event.name), stops(p.route)], tear(p.when, p.got));
 const companyPicture = (name, c) => frame([logo(name, 116), box({marginTop: 30}, title(name)), under(`${plural(c.events.length, "way")} in for students, without a campus drive`)], tear("Ways in", String(c.events.length)));
 
 /* Twelve small months, with a square for every event in the plan. */
 const year = plan => box({width: 446, flexWrap: "wrap", gap: 14, transform: "rotate(2deg)", padding: 22, background: "#fff", border: `2px solid ${EDGE}`, borderRadius: 16, boxShadow: shadow}, plan.months.map(m => box({width: 114, height: 78, flexDirection: "column", border: "2px solid #e8e2df", borderRadius: 8, padding: "8px 10px"},
   text({fontSize: 21, fontWeight: 700}, monthName(m.month).slice(0, 3)), box({marginTop: 8, gap: 6}, m.picks.map(e => box({width: 24, height: 24, borderRadius: 5, background: announced(e) ? BUTTON : MAYBE}))))));
 const planPicture = v => { const plan = planFor({...ANY, year: v}), name = YEARS.find(y => y[0] === v)[1];
-  return frame([title(v ? `${name} year, month by month` : "Your next twelve months, planned"), under(`${plan.all.length} hackathons, contests and programs worth entering${v ? "" : ", for your year"}, and what to learn first`)], box({marginTop: -8, marginRight: -30}, year(plan))); };
+  return frame([title(v ? `${name} year, month by month` : "Your next twelve months, planned"), under(`${plan.all.length} hackathons, contests and programs worth entering${v ? "" : ", for your year"}, and what to learn first`)], box({marginTop: -8, marginRight: -30}, year(plan)), 570); };
 
 export async function pictures(folder) {
   const jobs = {

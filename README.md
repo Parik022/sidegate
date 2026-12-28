@@ -10,38 +10,38 @@ Your college may not get a campus drive from Google, Amazon or Flipkart. Their h
 
 ## What you can do
 
-- **See what opens each month.** More than 70 events, from Flipkart GRiD to Google Summer of Code. Announced dates are highlighted, and the rest show last year's date or the usual month.
+- **Plan your year.** Pick your year of study and get the few events most worth entering each month, with what to learn before them. Print it, share it or save it all at once.
+- **See what opens each month.** 80 events, from Flipkart GRiD to Google Summer of Code. Announced dates are highlighted, and the rest show last time's date or the usual month.
 - **Know what it can lead to.** A job, an internship, an interview or experience, written on every event.
-- **Filter by your year.** First years and final years can enter very different things.
-- **Read how others did it.** More than 50 short stories of people who were hired, won or got in, with links to the full posts.
+- **Read how others did it.** 54 short stories of people who were hired, won or got in, stop by stop, with links to the full posts.
 - **Prepare.** Every event has its own list of free resources, with past questions and winners' code where we found them.
-- **Get an email in time.** Save an event and we'll write when it opens, gets a date or is about to close.
+- **Keep track.** Mark what you applied to, which round you reached and what came of it.
 
-![A story, with the rounds one by one and the advice](docs/story.png)
+![A plan for second year, month by month](docs/plan.png)
 
-## How to use it
+## Never miss a date
 
-1. Pick your year of study.
-2. Press an event to see the basics, or open its page for the rounds, prizes and tips.
-3. Press **Save** on the ones you like. You don't need an account for this.
-4. Create a free account if you want your saved events on every device and an email before they close. We send a six-digit code to check your address. If it lands in spam, press "Not spam", so the reminders reach your inbox too.
-5. Check the event's own page before you apply. Dates and rules can change.
+Save the events you like. Then pick how you want to hear before they close:
 
-You can stop the emails with one press, or delete your account, at any time.
+- **A notification** on your phone or computer. No account needed.
+- **An email**, at most one a day, with a free account. Add Monday's email if you want everything that closes or opens that week.
+- **Your own calendar.** Google, Apple or Outlook, and dates that move are corrected there too.
 
-![The list of events by month, with one opened](docs/events.png)
+You can stop any of them with one press, or delete your account, at any time. If our first email lands in spam, press "Not spam" and the reminders will reach your inbox too.
 
 ## Can I trust the dates?
 
-Each event page says where its facts came from and what they were checked against. If we couldn't confirm something with the company, the page says so.
+Each event page says where its facts came from and what they were checked against. If we couldn't confirm something with the company, the page says so. Always check the event's own page before you apply, because dates and rules can change.
 
-An interview or offer is always a chance, never a promise. Sidegate isn't run by or connected to any of the companies listed.
+An interview or offer is a chance, never a promise. Sidegate isn't run by or connected to any of the companies listed.
+
+![A story, with the rounds one by one](docs/story.png)
 
 ## Help other students
 
 You don't need to write code.
 
-- **Found a mistake?** [Send a correction](https://github.com/Parik022/sidegate/issues/new?template=correction.yml).
-- **Won, placed or got in?** [Add your story](https://github.com/Parik022/sidegate/issues/new?template=story.yml). Your post could help the next person.
+- **Found a mistake, or an event we don't have?** [Tell us](https://sidegate-six.vercel.app/suggest).
+- **Won, placed or got in?** [Send your story](https://sidegate-six.vercel.app/suggest?about=story). It could help the next person.
 
 If you do write code, [CONTRIBUTING.md](CONTRIBUTING.md) explains how the site is built, how to run it and how to add an event.
