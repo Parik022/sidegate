@@ -86,3 +86,22 @@ test("the day changes at midnight in India", () => {
   assert.equal(todayInIndia(new Date("2026-12-25T18:29:00Z")), "2026-12-25");
   assert.equal(todayInIndia(new Date("2026-12-25T18:31:00Z")), "2026-12-26");
 });
+
+test("how far someone got decides what they hear about", () => {
+  const e = {...ey, dates: [...ey.dates, ["Prototype", "2027-01-20"], ["Finale", "2027-03-15"]]}, on = "2026-12-20";
+  const said = (step, today) => dueFor(e, today, [step, on]).filter(d => d.kind !== "known").map(d => d.text);
+  assert.deepEqual(said("saved", "2027-01-16"), ["closes tomorrow, on 17 Jan 2027", "starts in 4 days, on 20 Jan 2027"]);
+  assert.deepEqual(said("applied", "2027-01-16"), ["has its next date in 4 days, on 20 Jan 2027: Prototype"]);
+  assert.deepEqual(said("next", "2027-03-14"), ["has its next date tomorrow, on 15 Mar 2027: Finale"]);
+  for (const step of ["in", "out"]) assert.deepEqual(dueFor(e, "2027-01-16", [step, on]), []);
+  assert.deepEqual(dueFor({...e, picked: true}, "2027-01-16", ["applied", on]), [], "only people who were picked go on");
+  assert.equal(standing(e, "2027-01-16", ["applied", on]), 'is marked "Applied", and has its next date on 20 Jan 2027: Prototype');
+});
+
+test("when an event opens again, everyone but those who got in starts over", () => {
+  const next = {...ey, dates: [["opens", "2027-12-08"], ["closes", "2028-01-17"]]}, on = "2026-12-20";
+  for (const step of ["applied", "next", "out"]) assert.deepEqual(dueFor(next, "2027-12-08", [step, on]).map(d => d.kind), ["known", "known", "open"], step);
+  assert.deepEqual(dueFor(next, "2027-12-08", ["in", on]), []);
+  assert.deepEqual(dueFor(infy, "2027-02-01", ["out", "2026-02-20"]).map(d => d.kind), ["month"], "no date yet, but a year has gone by");
+  assert.deepEqual(dueFor(infy, "2027-02-01", ["out", "2027-01-20"]), []);
+});

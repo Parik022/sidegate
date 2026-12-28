@@ -72,4 +72,6 @@ export const light = {
     people: e.people.map(({id, name, short, when, got, kind, result, route, hook}) => ({id, name, short, when, got, kind, result, route, hook}))})),
 };
 /* For the server: only what the reminders and the calendar need. */
-export const forServer = events.map(e => Object.fromEntries(["id", "name", "type", "kind", "lead", "years", "women", "colleges", "months", "dates", "last", "picked", "unofficial", "unsure"].filter(k => filled(e[k])).map(k => [k, e[k]])));
+/* For the reminders and the calendar. `story` is the one a weekly email points to: [address, who, what came of it]. */
+const story = e => e.people[0] && [e.people[0].id, e.people[0].team || e.people[0].name, e.people[0].result];
+export const forServer = events.map(e => ({...e, story: story(e)})).map(e => Object.fromEntries(["id", "name", "type", "kind", "lead", "years", "women", "colleges", "months", "dates", "last", "picked", "unofficial", "unsure", "story"].filter(k => filled(e[k])).map(k => [k, e[k]])));

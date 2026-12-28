@@ -2,6 +2,7 @@ import {randomUUID} from "node:crypto";
 import events from "../lib/events.js";
 import {db} from "../lib/db.js";
 import {fromHere, json, whoIs} from "../lib/account.js";
+import {followedBy} from "../lib/follow.js";
 import {standing, todayInIndia} from "../lib/due.js";
 import {listMail, mailer} from "../lib/mail.js";
 
@@ -13,7 +14,7 @@ export async function POST(request) {
   const pool = await db();
   const {rows: [had]} = await pool.query("select count(*)::int as today from sent where person = $1 and event = '' and at > now() - interval '1 day'", [me.id]);
   if (had.today >= 3) return json({error: "You've had this three times today. Try again tomorrow."}, 429);
-  const lines = events.filter(e => me.events.includes(e.id)).map(e => ({id: e.id, name: e.name, text: standing(e, todayInIndia())}));
+  const mine = followedBy(me), lines = events.filter(e => mine[e.id]).map(e => ({id: e.id, name: e.name, text: standing(e, todayInIndia(), mine[e.id])}));
   try {
     await mailer().sendMail(listMail(me.email, me.stop_token, lines));
   } catch (err) {

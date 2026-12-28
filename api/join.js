@@ -1,5 +1,6 @@
 import {db, together} from "../lib/db.js";
-import {addEvents, fromHere, hash, json, known, newToken, seal, startSession} from "../lib/account.js";
+import {fromHere, hash, json, newToken, seal, startSession, weeklyIn} from "../lib/account.js";
+import {followedBy, joined, known, setFollowed} from "../lib/follow.js";
 
 /* The second half: the ticket and the code from the email. Makes the account, or sets the new password, and signs in. */
 export async function POST(request) {
@@ -15,10 +16,12 @@ export async function POST(request) {
   const cookie = await together(async client => {
     await client.query("delete from codes where email = $1", [asked.email]);
     const {rows: [person]} = await client.query(
-      `insert into people (email, password, stop_token) values ($1, $2, $3) on conflict (email) do update set password = excluded.password returning id, events`, [asked.email, asked.password, newToken()]);
+      `insert into people (email, password, stop_token) values ($1, $2, $3) on conflict (email) do update set password = excluded.password returning id, events, progress, weekly`, [asked.email, asked.password, newToken()]);
     /* Anyone signed in with the old password is signed out. */
     await client.query("delete from sessions where person = $1", [person.id]);
-    await addEvents(client, person.id, person.events, known(body.events));
+    const before = followedBy(person);
+    await setFollowed(client, person.id, before, joined(before, known(body.events)));
+    await client.query("update people set weekly = $2 where id = $1", [person.id, weeklyIn(body, person.weekly)]);
     return startSession(client, person.id);
   });
   return json({ok: true}, 200, {"set-cookie": cookie});

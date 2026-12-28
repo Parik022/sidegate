@@ -110,8 +110,10 @@ for (const [path, [page, id, title, description, {quiet, picture, more, trail} =
 
 const listed = Object.entries(pages).filter(([, p]) => !p[4]?.quiet).map(([path]) => path);
 out("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map(p => `<url><loc>${SITE}/${p === "index" ? "" : p}</loc></url>\n`).join("")}</urlset>\n`);
-out("robots.txt", `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\n`);
+/* Google Calendar asks here first whether it may read /api/calendar. */
+out("robots.txt", `User-agent: *\nAllow: /\nAllow: /api/calendar\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\n`);
 cpSync(at("site/sw.js"), at("public/sw.js"));
+cpSync(at(`public${fileFor("site/css/style.css")}`), at("public/style.css"));     // for lib/page.js
 const {icons, pictures} = await import("./pictures.mjs");
 icons(at("public/"));
 out("manifest.webmanifest", JSON.stringify({name: "Sidegate", short_name: "Sidegate", id: "/", start_url: "/my-events", scope: "/", display: "standalone", background_color: "#ffffff", theme_color: "#ffffff", lang: "en", categories: ["education"],

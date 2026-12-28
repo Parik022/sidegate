@@ -1,5 +1,6 @@
 import {db, together} from "../lib/db.js";
-import {addEvents, emailIn, from, fromHere, json, known, startSession} from "../lib/account.js";
+import {emailIn, from, fromHere, json, startSession} from "../lib/account.js";
+import {followedBy, joined, known, setFollowed} from "../lib/follow.js";
 import {isReady, missing} from "../lib/mail.js";
 import {matches} from "../lib/password.js";
 
@@ -18,14 +19,15 @@ export async function POST(request) {
     "select count(*) filter (where email = $1)::int as here, count(*) filter (where ip = $2)::int as from_you from misses where at > now() - interval '15 minutes' and (email = $1 or ip = $2)", [email, ip]);
   if (missed.here >= 10 || missed.from_you >= 50) return json({error: "Too many tries. Wait 15 minutes, or set a new password."}, 429);
 
-  const {rows: [person]} = await pool.query("select id, password, events from people where email = $1", [email]);
+  const {rows: [person]} = await pool.query("select id, password, events, progress from people where email = $1", [email]);
   if (!await matches(password, person?.password)) {
     await pool.query("insert into misses (email, ip) values ($1, $2)", [email, ip]);
     return json({error: "That email and password don't match.", field: "password"}, 401);
   }
   const cookie = await together(async client => {
     await client.query("delete from misses where email = $1", [email]);
-    await addEvents(client, person.id, person.events, known(body.events));
+    const before = followedBy(person);
+    await setFollowed(client, person.id, before, joined(before, known(body.events)));
     return startSession(client, person.id);
   });
   return json({ok: true}, 200, {"set-cookie": cookie});
