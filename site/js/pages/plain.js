@@ -4,8 +4,6 @@ import {day} from "../dates.js";
 import {COMPANIES, DATA, EVENTS, STORIES} from "../events.js";
 import {group, head, tear} from "../parts.js";
 
-const REPO = "https://github.com/Parik022/sidegate";
-const out = (url, text) => `<a href="${url}" target="_blank" rel="noopener">${text}</a>`;
 const texts = list => `<div class="content wrap groups reading">${list.map(([title, body]) => group("", title, "", body)).join("")}</div>`;
 
 const privacy = () => head([], "What we keep and why", "Sidegate works without an account. This is what is stored if you make one, and what isn't.") + texts([
@@ -16,7 +14,7 @@ const privacy = () => head([], "What we keep and why", "Sidegate works without a
   ["If you do none of that", items(["Your saved events and your year of study stay in your own browser. We never see them.", "We count visits to each page. That uses no cookies and doesn't tell us who you are."])],
   ["Who else handles it", items(["Vercel runs the site and Neon keeps the database, in the United States. Gmail sends the emails. Notifications pass through the maker of your browser, locked so that only your browser can read them.", "We don't sell or share your details, and there are no ads. The companies whose events are listed here never see them."])],
   ["Getting rid of it", `<p>You can <a href="/account">delete your account</a> at any time. Your address, password, events and notifications go with it. Every reminder also has a link that stops them all.</p>`],
-  ["Questions", `<p><a href="/suggest">Write to us</a>, or reply to any email from us. The code is ${out(REPO, "public on GitHub")}, so you can check all of this yourself.</p>`],
+  ["Questions", `<p><a href="/suggest">Write to us</a>, or reply to any email from us.</p>`],
 ]);
 
 /* Newest first. Only things a visitor would notice. */
@@ -27,12 +25,12 @@ const NEWS = [
 ];
 const about = () => head([], "A side gate into <em>big companies</em>", "Most companies hire from a few campuses. Many also run hackathons, contests and programs that anyone can enter, but they are announced in a hundred different places and close within days.") + texts([
   ["What this is", `<p>One place for all of them: ${EVENTS.length} events from ${Object.keys(COMPANIES).length} companies, when each one usually opens, how it works, what it can lead to and what to learn first. Beside them are ${STORIES.length} stories from people who won or got in, because knowing how someone did it beats knowing that it exists.</p>`],
-  ["Who makes it", `<p>Parikshit, an engineering student in India. Sidegate is free, has no ads, and is not connected to any of the companies it lists. The code and every date are ${out(REPO, "public on GitHub")}.</p>`],
+  ["What it costs", `<p>Nothing. Sidegate is free, has no ads, and is not connected to any of the companies it lists.</p>`],
   ["How dates are checked", `${items(["A highlighted date has been announced. Where an official page exists we read it ourselves, link it, and write down the day we checked. The newest check was on " + day(DATA.checked) + ".", "\"Expected\" means nothing is announced yet. The month comes from earlier years, and the page shows what happened last time.", "When a date comes from an unofficial page, the event says so."])}`],
   ["What gets listed", items(["Run or paid for by a company that hires, or a direct route into one.", "Open to students from many colleges, without a campus drive.", "Free to enter."])],
   ["How stories are written", `<p>Each story is a short summary, in our words, of something the person published themselves, with a link to the original. We only link profiles they shared. If one is about you and you want it changed or removed, <a href="/suggest?about=fix">tell us</a> and it will be.</p>`],
   ["What's new", NEWS.map(([when, list]) => `<section class="news"><h3>${when}</h3>${items(list)}</section>`).join("")],
-  ["Say something", `<p><a href="/suggest">Suggest an event, correct a date or send your story</a>. For the code, open ${out(`${REPO}/issues/new/choose`, "an issue on GitHub")}.</p>`],
+  ["Say something", `<p><a href="/suggest">Suggest an event, correct a date or send your story</a>.</p>`],
 ]);
 
 const offline = () => `${head([], "You're offline", "This page isn't kept on your device yet. Pages you have opened before still work, and so do your saved events.", `<div class="buttons"><a class="btn big" href="/my-events">My events</a><a class="btn big line" href="/">Front page</a></div>`)}<div class="content"></div>`;

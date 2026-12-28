@@ -10,7 +10,7 @@ import esbuild from "esbuild";
 
 process.env.TZ = "Asia/Kolkata";     // a page says "in 5 days", and that is counted from today in India
 const quick = process.argv.includes("--quick"), began = Date.now();
-export const SITE = process.env.SITE_URL?.replace(/\/$/, "") || "https://sidegate-six.vercel.app", REPO = "https://github.com/Parik022/sidegate";
+export const SITE = process.env.SITE_URL?.replace(/\/$/, "") || "https://sidegate-six.vercel.app";
 const root = new URL("../", import.meta.url), at = path => new URL(path, root), out = (path, text) => writeFileSync(at(`public/${path}`), text);
 const named = (name, text, end) => { const path = `assets/${name}.${createHash("sha256").update(text).digest("hex").slice(0, 8)}.${end}`; out(path, text); return `/${path}`; };
 
@@ -62,7 +62,7 @@ const pages = {
   companies: ["companies", "", "Companies you can reach", `${companies.length} companies whose hackathons, contests and programs are open to students off campus.`],
   ...Object.fromEntries(companies.filter(([, c]) => c.events.length > 1).map(([name, c]) => [`companies/${c.id}`, ["companies", name, `${name}: hackathons, contests and programs for students`, `Every way into ${name} that students in India can enter without a campus drive, with dates and stories.`, {picture: `company-${c.id}`, trail: [["Companies", "companies"], [name, `companies/${c.id}`]]}]])),
   suggest: ["suggest", "", "Suggest an event or send a correction", "Tell us about an event that is missing, a date that is wrong, or how you got in."],
-  about: ["about", "", "About Sidegate", "What Sidegate is, who makes it, how dates are checked and what is new."],
+  about: ["about", "", "About Sidegate", "What Sidegate is, what gets listed, how dates are checked and what is new."],
   privacy: ["privacy", "", "What we keep and why", "What Sidegate stores about you, who can see it and how to delete it."],
   signup: ["signup", "", "Create your account", "Keep your events on every device, and get an email before they close.", {quiet: true}],
   login: ["login", "", "Sign in", "Sign in to see your events and reminders.", {quiet: true}],
@@ -97,7 +97,7 @@ for (const [path, [page, id, title, description, {quiet, picture, more, trail} =
   /* For search engines: where a page sits, and what the site is called. */
   const facts = path === "index" ? {"@type": "WebSite", name: "Sidegate", url: `${SITE}/`} : trail && {"@type": "BreadcrumbList", itemListElement: trail.map(([name, to], i) => ({"@type": "ListItem", position: i + 1, name, item: `${SITE}/${to}`}))};
   const values = {
-    title: esc(full), description: esc(description), address, picture: `${SITE}/pictures/${picture || "sidegate"}.png`, font, css, js, data, repo: REPO, page, id: esc(id), built: today, checked: day(everything.checked),
+    title: esc(full), description: esc(description), address, picture: `${SITE}/pictures/${picture || "sidegate"}.png`, font, css, js, data, page, id: esc(id), built: today, checked: day(everything.checked),
     robots: quiet ? '<meta name="robots" content="noindex">\n' : `<link rel="canonical" href="${address}">\n`,
     first: `<script>${FIRST}</script>\n${load.map(f => `<link rel="modulepreload" href="${f}">\n`).join("")}`, facts: facts ? `<script type="application/ld+json">${inScript(JSON.stringify({"@context": "https://schema.org", ...facts}))}</script>\n` : "",
     html: `${code.html({name: page, id})}${more ? `<script type="application/json" id="here">${inScript(more)}</script>` : ""}`,

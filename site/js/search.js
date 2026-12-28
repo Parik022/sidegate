@@ -12,7 +12,7 @@ const THINGS = [
   ...STORIES.map(p => ({kind: "Stories", to: `/${p.id}`, name: shortName(p), mark: draw("story"), under: () => p.result, text: storyWords(p)})),
   ...Object.entries(SETS).map(([k, s]) => ({kind: "Resources", to: `/resources#${k}`, name: s.title, mark: draw("book"), under: () => "Free places to learn it", text: ready(`${s.title} ${s.short} ${s.words}`, ["learn prepare"])})),
   ...YEARS.slice(1).map(([v, t]) => ({kind: "Pages", to: `/${YEAR_PAGES[v]}`, name: `${t} year plan`, mark: draw("plan"), under: () => "Your next twelve months", also: `${{1: "1st", 2: "2nd", 3: "3rd", 4: "4th fourth last"}[v]} year`})),
-  ...[["Women only", "/events?who=women", "girls female"], ["Open now", "/events?open=1", "closing apply today this week"], ["Quant contests", "/events?type=Quant", "trading finance"], ["My events", "/my-events", "saved applied tracker reminders notifications"], ["Suggest an event or a correction", "/suggest", "contact wrong missing help"], ["About Sidegate", "/about", "who made contact new"], ["What we keep and why", "/privacy", "privacy data delete"]]
+  ...[["Women only", "/events?who=women", "girls female"], ["Open now", "/events?open=1", "closing apply today this week"], ["Quant contests", "/events?type=Quant", "trading finance"], ["My events", "/my-events", "saved applied tracker reminders notifications"], ["Suggest an event or a correction", "/suggest", "contact wrong missing help"], ["About Sidegate", "/about", "contact new"], ["What we keep and why", "/privacy", "privacy data delete"]]
     .map(([name, to, also]) => ({kind: "Pages", to, name, mark: draw("list"), under: () => "", also})),
 ].map(x => ({at: "", ...x, text: x.text || ready(x.name, [x.also])}));
 

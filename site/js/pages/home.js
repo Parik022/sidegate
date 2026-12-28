@@ -19,7 +19,7 @@ const QUESTIONS = [
   ["How sure are the dates?", `A highlighted date has been announced, and we checked it against the event's own page where there is one. Anything marked "expected" is a guess from earlier years.`],
   ["Why isn't my college's hackathon here?", "Sidegate only lists events run or paid for by companies that hire, open to students from many colleges. That keeps the list short enough to follow."],
   ["Does winning get me a job?", "Sometimes. Each event says what it can lead to, and the stories show how it went for real people. An interview or offer is a chance, never a promise."],
-  ["Who makes this?", `Parikshit, an engineering student in India. The code and every date are <a href="https://github.com/Parik022/sidegate" target="_blank" rel="noopener">public on GitHub</a>, and you can <a href="/suggest">send a correction</a>. None of these companies is involved.`],
+  ["What if something is wrong?", `<a href="/suggest?about=fix">Send a correction</a>. You don't need an account. None of these companies is involved in Sidegate, so always check the event's own page before you apply.`],
 ];
 
 const myPlan = year => sheet(planFor({...ANY, year}, 2), planTitle(year), {learn: false});
