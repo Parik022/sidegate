@@ -52,7 +52,7 @@ button.flip{min-height:2.75rem;padding:0;border:0;background:none;cursor:pointer
 /* A page torn off a wall calendar. A lighter band means the date is a guess. */
 .tear{flex:none;display:grid;align-content:start;width:4.5rem;text-align:center;line-height:1}
 .tear span{background:var(--button);color:#fff;font-weight:600;font-size:.85rem;padding-block:.4rem;border-radius:6px 6px 0 0;white-space:nowrap}
-.tear b{display:grid;place-items:center;height:3.1rem;border:1px solid var(--edge-warm);border-top:0;border-radius:0 0 6px 6px;background:var(--page);color:var(--ink);font-weight:800;font-size:1.75rem;letter-spacing:-.04em}
+.tear b{display:grid;place-items:center;height:3.1rem;border:1px solid var(--edge-warm);border-top:0;border-radius:0 0 6px 6px;background:var(--page);color:var(--ink);font-weight:800;font-size:1.75rem;letter-spacing:-.02em}
 .tear.long b{font-size:1.05rem;letter-spacing:-.03em}
 .tear.guess span{background:var(--maybe);color:var(--on-maybe)}
 /* The big one has two more pages under it. */
@@ -61,7 +61,7 @@ button.flip{min-height:2.75rem;padding:0;border:0;background:none;cursor:pointer
 .big-tear::before{transform:rotate(5deg) translate(.35rem,.2rem)}
 .big-tear::after{transform:rotate(-5deg) translate(-.2rem,.25rem)}
 .big-tear span{font-size:1.1rem;padding-block:.75rem;border-radius:8px 8px 0 0}
-.big-tear b{height:7.5rem;font-size:4.25rem;border-radius:0 0 8px 8px}
+.big-tear b{height:7.5rem;font-size:4.25rem;letter-spacing:0;border-radius:0 0 8px 8px}
 .big-tear.long b{font-size:2.35rem}
 
 /* A company's logo, or its initials, on a small card */
