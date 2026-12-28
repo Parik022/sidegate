@@ -94,11 +94,12 @@ const pageOf = {};
 for (const [path, [page, id, title, description, {quiet, picture, more, trail} = {}]] of Object.entries(pages)) {
   const code = await PAGES[page](), address = `${SITE}/${path === "index" ? "" : path}`, full = path === "index" ? title : `${title} | Sidegate`;
   const load = [...new Set([...needs(js), ...needs(fileFor(FILES[page]))])].filter(f => f !== js);
-  const crumbs = trail && `<script type="application/ld+json">${inScript(JSON.stringify({"@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: trail.map(([name, to], i) => ({"@type": "ListItem", position: i + 1, name, item: `${SITE}/${to}`}))}))}</script>\n`;
+  /* For search engines: where a page sits, and what the site is called. */
+  const facts = path === "index" ? {"@type": "WebSite", name: "Sidegate", url: `${SITE}/`} : trail && {"@type": "BreadcrumbList", itemListElement: trail.map(([name, to], i) => ({"@type": "ListItem", position: i + 1, name, item: `${SITE}/${to}`}))};
   const values = {
     title: esc(full), description: esc(description), address, picture: `${SITE}/pictures/${picture || "sidegate"}.png`, font, css, js, data, repo: REPO, page, id: esc(id), built: today, checked: day(everything.checked),
     robots: quiet ? '<meta name="robots" content="noindex">\n' : `<link rel="canonical" href="${address}">\n`,
-    first: `<script>${FIRST}</script>\n${load.map(f => `<link rel="modulepreload" href="${f}">\n`).join("")}`, facts: crumbs || "",
+    first: `<script>${FIRST}</script>\n${load.map(f => `<link rel="modulepreload" href="${f}">\n`).join("")}`, facts: facts ? `<script type="application/ld+json">${inScript(JSON.stringify({"@context": "https://schema.org", ...facts}))}</script>\n` : "",
     html: `${code.html({name: page, id})}${more ? `<script type="application/json" id="here">${inScript(more)}</script>` : ""}`,
   };
   const section = NAV[page] || page;

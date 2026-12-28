@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import events from "../lib/events.js";
-import {A, B, C, PASSWORD, START, account, api, clock, inbox, join, later, me, options, own, post, run, sent, signIn, trouble, world} from "./world.js";
+import {A, B, C, PASSWORD, START, account, api, clock, inbox, join, later, me, options, own, post, run, sent, signIn, sql, trouble, world} from "./world.js";
 
 world("reminders");
 /* Days until the next Monday. */
@@ -169,4 +169,17 @@ test("the site's own mailbox gets a count once a week, without anyone's name", o
   assert.equal(own.length, 1);
   assert.match(own[0].text, /Accounts: 1, 1 new this week/);
   assert.ok(!own[0].text.includes("a@example.com"));
+});
+
+test("the hourly run forgets what the privacy page says it forgets", options, async () => {
+  await join("a@example.com", [A]);
+  await sql("truncate codes, sessions");
+  for (const age of ["2 hours", "25 hours"]) {
+    await sql(`insert into codes (ticket, code, email, password, ip, asked_at) values ('${age}', 'x', 'b@example.com', 'x', 'x', now() - interval '${age}')`);
+    await sql(`insert into misses (email, ip, at) values ('b@example.com', 'x', now() - interval '${age}')`);
+    await sql(`insert into asks (what, ip, at) values ('tip', 'x', now() - interval '${age}')`);
+  }
+  await sql("insert into sessions (token, person, ends_at) select t, id, now() + x::interval from people, (values ('over', '-1 minute'), ('still on', '1 minute')) v (t, x)");
+  await run();
+  for (const table of ["codes", "misses", "asks", "sessions"]) assert.equal((await sql(`select 1 from ${table}`)).rowCount, 1, table);
 });

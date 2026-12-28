@@ -16,10 +16,9 @@ export async function POST(request) {
   if (weak) return json({error: weak, field: "password"}, 400);
 
   const pool = await db(), ip = from(request);
-  await pool.query("delete from codes where asked_at < now() - interval '1 day'");
   /* A whole hostel can share one address, so the limit for an address is high and the one for an inbox is low. */
   const {rows: [count]} = await pool.query(
-    `select count(*) filter (where email = $1 and asked_at > now() - interval '10 minutes')::int as again, count(*) filter (where email = $1)::int as to_them,
+    `select count(*) filter (where email = $1 and asked_at > now() - interval '10 minutes')::int as again, count(*) filter (where email = $1 and asked_at > now() - interval '1 day')::int as to_them,
             count(*) filter (where ip = $2 and asked_at > now() - interval '1 hour')::int as from_you from codes where email = $1 or ip = $2`, [email, ip]);
   if (count.from_you >= 40) return json({error: "Too many tries from your network. Wait an hour and try again."}, 429);
   if (count.again >= 3 || count.to_them >= 10) return json({error: "We already sent you a code. Check your inbox and spam folder, or try again in 10 minutes."}, 429);

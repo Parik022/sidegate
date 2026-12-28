@@ -41,7 +41,7 @@ kbd{display:grid;place-items:center;min-width:1.5rem;height:1.5rem;margin-left:.
 .hero::before,.hero::after,.head::before,.auth::before,.auth::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--days);--at:58% 95% at 100% 0;-webkit-mask-image:radial-gradient(var(--at),var(--fade));mask-image:radial-gradient(var(--at),var(--fade))}
 .hero::before,.head::before,.auth::before{background-position:right top}
 .hero::after,.auth::after{background-position:left bottom;--at:46% 62% at 0 100%}
-.hero::after{opacity:.7}
+.hero::after{--at:46% 10rem at 0 100%}
 .head::before{--at:52% 150% at 100% 0}
 .head .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2rem 4rem;padding-block:2.75rem 3.25rem}
 .head h1{font-weight:600;font-size:clamp(2.3rem,4.9vw,3.8rem);line-height:1.06;letter-spacing:-.04em;max-width:18em}

@@ -11,11 +11,11 @@ const texts = list => `<div class="content wrap groups reading">${list.map(([tit
 const privacy = () => head([], "What we keep and why", "Sidegate works without an account. This is what is stored if you make one, and what isn't.") + texts([
   ["If you have an account", items(["Your email address, to sign you in and to send what you asked for.", "Your password, scrambled so that nobody can read it, including us.", "The events you saved, how far you got with each, and which reminders we already sent, so you never get one twice.", "A note that this browser is signed in. It lasts 90 days, or until you sign out."])],
   ["If you turn on notifications", items(["An address that your browser made for this site only, and the events you saved, so we know what to send. It says nothing about who you are.", "Turning notifications off deletes both."])],
-  ["If you write to us", items(["What you wrote, and your email address if you gave one, until your correction or story is on the site."])],
-  ["For a day at most", items(["The code we emailed you. It stops working after 15 minutes.", "A scrambled form of your network address when you ask for a code, type a wrong password or send us something, to stop people guessing or flooding us."])],
+  ["If you write to us", items(["What you wrote, and your email address if you gave one, so that we can answer you. It also reaches our mailbox as an email. Ask us and we delete both."])],
+  ["For about a day", items(["The code we emailed you. It stops working after 15 minutes.", "A scrambled form of your network address when you ask for a code, type a wrong password or send us something, to stop people guessing or flooding us."])],
   ["If you do none of that", items(["Your saved events and your year of study stay in your own browser. We never see them.", "We count visits to each page. That uses no cookies and doesn't tell us who you are."])],
   ["Who else handles it", items(["Vercel runs the site and Neon keeps the database, in the United States. Gmail sends the emails. Notifications pass through the maker of your browser, locked so that only your browser can read them.", "We don't sell or share your details, and there are no ads. The companies whose events are listed here never see them."])],
-  ["Getting rid of it", `<p>You can <a href="/account">delete your account</a> at any time, and everything above goes with it. Every reminder also has a link that stops them all.</p>`],
+  ["Getting rid of it", `<p>You can <a href="/account">delete your account</a> at any time. Your address, password, events and notifications go with it. Every reminder also has a link that stops them all.</p>`],
   ["Questions", `<p><a href="/suggest">Write to us</a>, or reply to any email from us. The code is ${out(REPO, "public on GitHub")}, so you can check all of this yourself.</p>`],
 ]);
 

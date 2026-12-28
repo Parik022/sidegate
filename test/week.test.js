@@ -1,7 +1,7 @@
 /* What goes in Monday's email, and in a calendar. */
 import test from "node:test";
 import assert from "node:assert/strict";
-import {weekFor} from "../lib/week.js";
+import {toCheck, weekFor} from "../lib/week.js";
 import {calendar} from "../lib/calendar.js";
 
 const event = (id, more) => ({id, name: id.toUpperCase(), kind: "offer", lead: "A job", years: [1, 2, 3, 4], ...more});
@@ -25,6 +25,12 @@ test("the first Monday of a month also says what usually opens in it", () => {
   const all = [event("fun", {kind: "experience", months: [2]}), event("job", {months: [2]}), event("ran", {months: [2], dates: [["closes", "2027-01-10"]]}), event("other", {months: [3]}), event("unsure", {months: [2], unsure: true})];
   assert.deepEqual(weekFor("1", today, all).usual.map(u => u.id), ["job", "fun"]);
   assert.equal(weekFor("1", "2027-02-08", all), null);
+});
+
+test("the report names the events to look at again, the one left longest first", () => {
+  const all = [event("coming", {dates: [["closes", "2027-03-01"]], checked: "2027-01-05"}), event("just looked", {dates: [["closes", "2027-03-01"]], checked: "2027-01-20"}),
+    event("usual", {months: [3], checked: "2027-01-10"}), event("not yet", {months: [4], checked: "2026-12-01"}), event("over", {months: [2], dates: [["closes", "2027-01-31"]], checked: "2027-01-30"})];
+  assert.deepEqual(toCheck(today, all).map(e => [e.name, e.days]), [["COMING", 27], ["USUAL", 22]]);
 });
 
 const lines = text => text.replace(/\r\n /g, "").split("\r\n");

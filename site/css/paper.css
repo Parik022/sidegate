@@ -46,6 +46,7 @@ button.flip{min-height:2.75rem;padding:0;border:0;background:none;cursor:pointer
 .back-face .all{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:auto;font-weight:600}
 .quiet{margin-top:1.5rem;font-size:1.1rem;line-height:1.5;color:var(--soft)}
 .turns{display:flex;align-items:center;justify-content:space-between;margin-top:1.75rem;color:var(--soft);font-weight:500}
+.turns p{padding:.35rem .9rem;border-radius:4px;background:var(--page)}
 .turns button{display:grid;place-items:center;width:4.5rem;height:3.5rem;border:1px solid var(--ink);border-radius:4px;background:var(--page);color:var(--ink);cursor:pointer}
 .turns button:hover{background:var(--wash);color:var(--deep);border-color:var(--deep)}
 /* A page torn off a wall calendar. A lighter band means the date is a guess. */

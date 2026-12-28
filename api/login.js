@@ -14,7 +14,6 @@ export async function POST(request) {
   const body = await request.json().catch(() => null), email = emailIn(body);
   if (!email) return json({error: "That email address doesn't look right.", field: "email"}, 400);
   const password = typeof body.password === "string" ? body.password.slice(0, 200) : "", pool = await db(), ip = from(request);
-  await pool.query("delete from misses where at < now() - interval '1 day'");
   const {rows: [missed]} = await pool.query(
     "select count(*) filter (where email = $1)::int as here, count(*) filter (where ip = $2)::int as from_you from misses where at > now() - interval '15 minutes' and (email = $1 or ip = $2)", [email, ip]);
   if (missed.here >= 10 || missed.from_you >= 50) return json({error: "Too many tries. Wait 15 minutes, or set a new password."}, 429);

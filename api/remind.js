@@ -5,13 +5,20 @@ import {hash} from "../lib/account.js";
 import {followedBy} from "../lib/follow.js";
 import {isReady, mailer, reminderMail, reportMail, weekMail} from "../lib/mail.js";
 import {notify, vapidKeys} from "../lib/push.js";
-import {weekFor} from "../lib/week.js";
+import {toCheck, weekFor} from "../lib/week.js";
 
 /* Vercel sends the secret as a header, and headers lose the spaces around them. */
 const allowed = request => isReady() && hash((request.headers.get("authorization") || "").trim()) === hash(`Bearer ${process.env.CRON_SECRET.trim()}`);
 const names = new Map(events.map(e => [e.id, e.name])), YEARS = {1: "first-year", 2: "second-year", 3: "third-year", 4: "final-year"};
 /* Gmail sends about 500 emails a day. Reminders and codes come first, so Monday's email stops well before that and goes on the next day. */
 const MOST_A_DAY = 400;
+/* What the privacy page promises to forget, and what nobody needs any more. */
+const OLD = `
+  delete from codes where asked_at < now() - interval '1 day';
+  delete from misses where at < now() - interval '1 day';
+  delete from asks where at < now() - interval '1 day';
+  delete from sessions where ends_at < now();
+  delete from runs where at < now() - interval '60 days';`;
 
 /* Works through a list, a few at a time, until it is empty or the time is up. */
 async function each(queue, stopAt, work) {
@@ -88,16 +95,16 @@ export async function GET(request) {
       const {rows: readers} = await pool.query(`select id, email, stop_token, weekly from people where weekly = any($1) and (last_weekly is null or last_weekly < $2) and last_sent is distinct from $3 order by id limit $4`,
         [[...week.keys()], monday, today, Math.max(0, MOST_A_DAY - n - done.sent)]);
       done.left += await each(readers, stopAt, sendWeek);
-      await report(pool, monday).catch(err => console.error("weekly report failed", err.code || err.message));
+      await report(monday, today).catch(err => console.error("weekly report failed", err.code || err.message));
     }
   }
-  await pool.query("delete from runs where at < now() - interval '60 days'");
+  await pool.query(OLD);
   await pool.query("insert into runs (sent, pushed, weekly, failed, unsent, problem) values ($1, $2, $3, $4, $5, $6)", [done.sent, done.pushed, done.weekly, done.failed, done.left, problem && String(problem)]);
   return Response.json(done, {status: done.failed ? 500 : 200});
 }
 
 /* Once a week, how the site is doing, to the site's own mailbox. Only counts, nobody's name. */
-async function report(pool, monday) {
+async function report(monday, today) {
   await together(async client => {
     const {rowCount: free} = await client.query("insert into settings (name, value) values ('report', $1) on conflict (name) do update set value = excluded.value where settings.value <> excluded.value", [JSON.stringify(monday)]);
     if (!free) return;
@@ -106,8 +113,10 @@ async function report(pool, monday) {
     const d = await one(`select count(*)::int as n, count(*) filter (where joined_at ${week})::int as new from devices`);
     const r = await one(`select coalesce(sum(sent), 0)::int as sent, coalesce(sum(pushed), 0)::int as pushed, coalesce(sum(weekly), 0)::int as weekly, coalesce(sum(failed), 0)::int as failed from runs where at ${week}`);
     const t = await one(`select count(*)::int as n from tips where at ${week}`);
+    const old = toCheck(today);
     const {rows: top} = await client.query("select e as id, count(*)::int as n from (select unnest(events) as e from people union all select unnest(events) from devices where person is null) x group by e order by n desc, e limit 10");
     await mailer().sendMail(reportMail([["Accounts", `${a.n}, ${a.new} new this week`], ["Events saved in accounts", a.follows], ["Phones and computers with notifications", `${d.n}, ${d.new} new this week`], ["Weekly email readers", a.weekly],
-      ["Sent this week", `${r.sent} reminders, ${r.pushed} notifications, ${r.weekly} weekly emails, ${r.failed} failed`], ["Messages from the form", t.n], ["Most saved", top.length ? `\n${top.map(x => `${x.n}  ${names.get(x.id) || x.id}`).join("\n")}` : "nothing yet"]]));
+      ["Sent this week", `${r.sent} reminders, ${r.pushed} notifications, ${r.weekly} weekly emails, ${r.failed} failed`], ["Messages from the form", t.n], ["Most saved", top.length ? `\n${top.map(x => `${x.n}  ${names.get(x.id) || x.id}`).join("\n")}\n` : "nothing yet"],
+      ["Events to check again", old.length ? `\n${old.slice(0, 20).map(e => `${e.name}, last checked ${e.days} days ago ${e.official}`.trim()).join("\n")}${old.length > 20 ? `\nand ${old.length - 20} more` : ""}` : "none this week"]]));
   });
 }

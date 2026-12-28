@@ -31,8 +31,8 @@
   /* The site is steered from the bottom, where a thumb is. */
   :root{--under:calc(3.9rem + env(safe-area-inset-bottom))}
   body{padding-bottom:var(--under)}
-  .tabbar{position:fixed;z-index:10;inset:auto 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:var(--under);padding:0 .35rem env(safe-area-inset-bottom);border-top:1px solid var(--line);background:var(--page)}
-  .tabbar a{position:relative;display:grid;justify-items:center;align-content:center;gap:.15rem;color:var(--soft);font-weight:500;font-size:.8rem;line-height:1.2;text-decoration:none}
+  .tabbar{position:fixed;z-index:10;inset:auto 0 0;display:grid;grid-template-columns:repeat(5,auto);height:var(--under);padding:0 .35rem env(safe-area-inset-bottom);border-top:1px solid var(--line);background:var(--page)}
+  .tabbar a{position:relative;display:grid;justify-items:center;align-content:center;gap:.15rem;color:var(--soft);font-weight:500;font-size:.8rem;line-height:1.2;white-space:nowrap;text-decoration:none}
   .tabbar .icon{width:1.5rem;height:1.5rem;stroke-width:1.8}
   .tabbar [aria-current]{color:var(--deep);font-weight:700}
   .tabbar [aria-current] .icon{fill:var(--maybe)}
@@ -51,7 +51,9 @@
 
   .hero .wrap{padding-block:2.25rem 3rem}
   .hero::before,.hero::after,.head::before{background-size:308px 176px}
-  .hero::before{--at:62% 70% at 100% 34%}
+  /* On a phone the text is as wide as the page, so the squares stay above it, and around the month cards. */
+  .hero::before,.head::before{--at:92% 3.3rem at 100% 0}
+  .hero::after{background-position:right bottom;--at:110% 15rem at 100% 100%}
   .pick-year ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}
   .pick-year a{width:auto}
   .stack{height:28.5rem}
@@ -72,7 +74,6 @@
   .way-do{grid-column:2;max-width:none;flex-wrap:wrap}
 
   .head .wrap{grid-template-columns:minmax(0,1fr);gap:1.75rem;padding-block:2.25rem 2.5rem}
-  .head::before{--at:78% 62% at 100% 0;opacity:.75}
   .plan-head .wrap{padding-block:1.75rem}
   .big-tear{width:6rem;grid-row:1;justify-self:start;margin-bottom:-.35rem;transform:none}
   .big-tear span{font-size:.95rem;padding-block:.45rem}

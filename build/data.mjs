@@ -71,7 +71,7 @@ export const light = {
     first: [e.rounds[0]?.join(". ") || "", e.tips[0] || ""], more: e.more.length,
     people: e.people.map(({id, name, short, when, got, kind, result, route, hook}) => ({id, name, short, when, got, kind, result, route, hook}))})),
 };
-/* For the server: only what the reminders and the calendar need. */
-/* For the reminders and the calendar. `story` is the one a weekly email points to: [address, who, what came of it]. */
+/* For the server: only what the emails and the calendar need. `story` is the one a weekly email points to: [address, who, what came of it],
+   and `checked` is the day somebody last looked at the official page. */
 const story = e => e.people[0] && [e.people[0].id, e.people[0].team || e.people[0].name, e.people[0].result];
-export const forServer = events.map(e => ({...e, story: story(e)})).map(e => Object.fromEntries(["id", "name", "type", "kind", "lead", "years", "women", "colleges", "months", "dates", "last", "picked", "unofficial", "unsure", "story"].filter(k => filled(e[k])).map(k => [k, e[k]])));
+export const forServer = events.map(e => ({...e, story: story(e), checked: e.check?.on})).map(e => Object.fromEntries(["id", "name", "type", "kind", "lead", "years", "women", "colleges", "months", "dates", "last", "picked", "unofficial", "unsure", "story", "checked", "official"].filter(k => filled(e[k])).map(k => [k, e[k]])));
