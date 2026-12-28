@@ -10,7 +10,7 @@ export function openMenu(button, title, items) {
   menu.innerHTML = `<p>${esc(title)}</p><ul>${items.map((x, i) => `<li>${x.to ? `<a href="${esc(x.to)}"${/^https?:/.test(x.to) ? ' target="_blank" rel="noopener"' : ""}${x.file ? ` download="${esc(x.file)}"` : ""}>` : `<button data-item="${i}">`}${draw(x.icon)}<span>${esc(x.text)}${x.under ? `<small>${esc(x.under)}</small>` : ""}</span>${x.to ? "</a>" : "</button>"}</li>`).join("")}</ul>`;
   /* Inside an open dialog the menu has to live there too, or it would be out of reach. */
   (button.closest("dialog") || document.body).append(menu);
-  menu.showPopover();
+  const close = show(menu);
   if (innerWidth > 640) {
     const at = button.getBoundingClientRect(), box = menu.getBoundingClientRect();
     menu.style.left = `${Math.max(12, Math.min(at.left, innerWidth - box.width - 12))}px`;
@@ -21,7 +21,7 @@ export function openMenu(button, title, items) {
   menu.addEventListener("click", ev => {
     const b = ev.target.closest("[data-item]");
     if (b) items[b.dataset.item].do();
-    if (b || ev.target.closest("a")) menu.hidePopover();
+    if (b || ev.target.closest("a")) close();
   });
   menu.addEventListener("keydown", ev => {
     const step = {ArrowDown: 1, ArrowUp: -1}[ev.key]; if (!step) return;
@@ -29,4 +29,13 @@ export function openMenu(button, title, items) {
     all[(all.indexOf(document.activeElement) + step + all.length) % all.length].focus();
   });
   menu.addEventListener("toggle", ev => { if (ev.newState === "closed") { menu.remove(); if (document.activeElement === document.body) button.focus({preventScroll: true}); } });
+}
+
+/* Shows it above everything, and gives back what closes it. Safari 16 can't do that by itself, so there a press outside or Escape closes it. */
+function show(menu) {
+  if (menu.showPopover) { menu.showPopover(); return () => menu.hidePopover(); }
+  const close = () => { menu.remove(); removeEventListener("pointerdown", away, true); removeEventListener("keydown", away, true); };
+  const away = ev => { if (ev.key === "Escape" || (ev.type === "pointerdown" && !menu.contains(ev.target))) close(); };
+  addEventListener("pointerdown", away, true); addEventListener("keydown", away, true);
+  return close;
 }
