@@ -1,5 +1,6 @@
 {
   "name": "NXP Cup India",
+  "by": ["NXP"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "₹1 lakh for the winner, with the robot kit on loan",
@@ -38,6 +39,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won a regional final in 2026, from MIT Bengaluru",
+      "route": ["Simulator", "Regional final", "Won", "Real robot kit"],
       "hook": "Taught a robot to find patients and take each one to the right hospital.",
       "did": [
         "Taught a robot to find patients and take each one to the right hospital.",

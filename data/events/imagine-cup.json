@@ -1,5 +1,6 @@
 {
   "name": "Microsoft Imagine Cup",
+  "by": ["Microsoft"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "$25,000 and Azure credits for the best student startup",

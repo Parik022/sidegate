@@ -1,5 +1,6 @@
 {
   "name": "LFX Mentorship",
+  "by": ["Linux Foundation"],
   "type": "Open source",
   "kind": "offer",
   "lead": "A mentorship, with a stipend on some projects",
@@ -57,6 +58,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "Selected in 2022, after three rejections",
+      "route": ["Joined the Slack", "Small issues", "Three rejections", "Got in"],
       "hook": "Turned down three times first. Used what was said about each proposal in the next one.",
       "did": [
         "Joined the project's Slack early and said hello to the mentors.",

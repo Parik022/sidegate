@@ -1,5 +1,6 @@
 {
   "name": "WorldQuant IQC",
+  "by": ["WorldQuant"],
   "type": "Quant",
   "kind": "offer",
   "lead": "Internships, jobs or paid research roles",
@@ -44,6 +45,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won the championship in 2023, in third year at IIT Delhi",
+      "route": ["An intuition", "Checked in papers", "Varied data", "Won"],
       "did": [
         "Started from their own intuition, then checked it against published papers.",
         "Used varied data and unusual ideas to build better signals.",

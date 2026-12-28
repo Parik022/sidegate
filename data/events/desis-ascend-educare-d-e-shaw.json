@@ -1,5 +1,6 @@
 {
   "name": "DESIS Ascend Educare (D. E. Shaw)",
+  "by": ["D. E. Shaw"],
   "type": "Student program",
   "kind": "experience",
   "lead": "Mentoring and ₹50,000 at D. E. Shaw",
@@ -37,6 +38,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "Selected in 2021, in second year",
+      "route": ["Letter in drafts", "Timed test", "Got in"],
       "did": [
         "Wrote the letter of intent in several drafts.",
         "Told it as a personal story: interests, challenges and the path so far.",
@@ -59,6 +61,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "Selected for the 2024 to 2025 program",
+      "route": ["Form", "Test", "Coding interview", "15-minute talk", "Got in"],
       "did": [
         "Practised dynamic programming, graphs, binary search and arrays.",
         "Prepared a short introduction.",

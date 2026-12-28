@@ -1,5 +1,6 @@
 {
   "name": "Jane Street chip design contest",
+  "by": ["Jane Street"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "Your own chip, made and paid for by Jane Street",

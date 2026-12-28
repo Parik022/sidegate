@@ -1,5 +1,6 @@
 {
   "name": "Google Girl Hackathon",
+  "by": ["Google"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "A Google interview chance",
@@ -37,6 +38,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won in 2023, one of 45 finalists from over 26,000 applicants",
+      "route": ["Two coding tests", "Five-day build", "Final of 45", "Won"],
       "hook": "Built the slides around the judges' scoring points.",
       "did": [
         "Practised coding problems regularly and joined contests.",

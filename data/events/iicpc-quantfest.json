@@ -1,5 +1,6 @@
 {
   "name": "IICPC Global QuantFest",
+  "backed": ["Jane Street", "Optiver"],
   "type": "Quant",
   "kind": "interview",
   "lead": "Interviews with Jane Street, Optiver and others",

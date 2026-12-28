@@ -1,5 +1,6 @@
 {
   "name": "Amazon ML Summer School",
+  "by": ["Amazon"],
   "type": "Student program",
   "kind": "experience",
   "lead": "Classes by Amazon scientists",
@@ -39,6 +40,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "Selected in 2023",
+      "route": ["Maths first", "75-minute test", "Got in"],
       "hook": "Put probability, statistics and linear algebra first. School maths was enough for the test.",
       "did": [
         "Put probability, statistics and linear algebra first.",

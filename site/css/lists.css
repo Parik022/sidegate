@@ -1,0 +1,81 @@
+/* Events, stories and resources, wherever they are listed. */
+
+/* An event on one line: its calendar page, what it is, whose it is, and Save */
+.event-lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,31rem),1fr));column-gap:4rem}
+.event-line{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;align-items:center;gap:0 1.1rem;padding-block:1.35rem;border-bottom:1px solid var(--line)}
+.tint .event-line{border-color:#e2dad6}
+.event-line h3{font-weight:700;font-size:1.2rem;line-height:1.3;letter-spacing:-.02em}
+.event-line h3 a{color:inherit;text-decoration:none}
+.event-line h3 a::after,.story-card h3 a::after{content:"";position:absolute;inset:0;border-radius:6px}
+.event-line h3 a:focus-visible,.story-card h3 a:focus-visible{outline:0}
+.event-line h3 a:focus-visible::after,.story-card h3 a:focus-visible::after{outline:3px solid var(--deep);outline-offset:-1px}
+.event-line:hover h3 a{color:var(--deep)}
+.event-line div>p{color:var(--soft);line-height:1.45;margin-top:.15rem}
+.event-line .when{font-weight:600}
+.event-line .sure{color:var(--deep)}
+.event-line .save{position:relative;z-index:1;width:2.9rem;height:2.9rem;padding:0}
+.event-line .save .word{display:none}
+
+/* A story: who, how far they got, and the way there as stops on a line */
+.story-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20.5rem),1fr));gap:var(--gap)}
+.story-card{position:relative;display:flex;flex-direction:column;padding:1.5rem;border:1px solid var(--line);border-radius:8px;background:var(--page);transition:border-color .15s,box-shadow .2s}
+.story-card:hover{border-color:var(--edge-warm);box-shadow:var(--lift)}
+.story-top{display:flex;gap:1.1rem;align-items:center}
+.story-card h3{font-weight:700;font-size:1.3rem;line-height:1.25;letter-spacing:-.02em}
+.story-card h3 a{color:inherit;text-decoration:none}
+.story-card:hover h3 a{color:var(--deep)}
+.story-card .from{margin-top:.15rem;color:var(--soft);line-height:1.4}
+.story-card .hook{margin-top:auto;padding-top:1rem;border-top:1px solid var(--line);text-wrap:pretty}
+.route{position:relative;margin:1.35rem 0 1.25rem}
+.route li{position:relative;padding:0 0 .7rem 1.75rem;line-height:1.35;font-weight:500}
+.route li:last-child{padding-bottom:0}
+.route li::before{content:"";position:absolute;left:0;top:.2rem;width:.95rem;height:.95rem;border:.17rem solid var(--button);border-radius:50%;background:var(--page)}
+.route li:not(:last-child)::after{content:"";position:absolute;left:.4rem;top:1.15rem;bottom:-.2rem;width:.16rem;background:var(--maybe)}
+.route .goal{font-weight:700}
+.route .goal::before{background:var(--button)}
+.route.wide{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);margin:0 0 3.5rem;padding:1.75rem 1.75rem 1.6rem;border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);box-shadow:var(--rest)}
+.route.wide li{padding:1.9rem 1.25rem 0 0;font-size:1.05rem}
+.route.wide li::before{top:0;width:1.15rem;height:1.15rem}
+.route.wide li:not(:last-child)::after{left:1.45rem;right:.3rem;top:.48rem;bottom:auto;width:auto;height:.18rem}
+
+/* Somewhere to learn */
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr));gap:0 2.75rem}
+.lessons li{position:relative;display:flex;gap:1.1rem;padding-block:1.25rem;border-bottom:1px solid var(--line)}
+.lessons .icon{width:2.75rem;height:2.75rem;padding:.65rem;border-radius:6px;background:var(--wash);color:var(--deep);stroke-width:1.8}
+.lessons li>div{min-width:0}
+.lessons h3{font-weight:700;font-size:1.1rem;line-height:1.35;letter-spacing:-.015em}
+.lessons h3 a{color:inherit;text-decoration:none}
+.lessons h3 a::after{content:"";position:absolute;inset:0}
+.lessons li:hover h3 a{color:var(--deep);text-decoration:underline}
+.lessons p{margin-top:.2rem;color:var(--soft);line-height:1.5}
+.lessons .at{font-size:.95rem;overflow-wrap:anywhere}
+
+/* A heading that stays beside its list while you scroll */
+.group{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:0 2.5rem;padding-top:3.25rem}
+.group:last-child{padding-bottom:4.5rem}
+.group h2{position:sticky;top:5rem;align-self:start;font-weight:800;font-size:1.9rem;line-height:1.1;letter-spacing:-.03em}
+.group h2 span{display:block;margin-top:.25rem;font-weight:500;font-size:1.05rem;letter-spacing:0;color:var(--soft)}
+.groups .group{grid-template-columns:16rem minmax(0,1fr);gap:0 3.5rem}
+.groups .group h2{top:6.5rem;font-size:1.65rem;text-wrap:balance}
+.groups .group h2 span{margin-top:.8rem;font-weight:400;font-size:1rem;line-height:1.55;text-wrap:pretty}
+.groups h2 em{display:block;margin-top:.6rem;color:var(--deep);font-weight:600}
+.reading{max-width:66rem}
+.reading p{max-width:42rem;font-size:1.05rem}
+.news+.news{margin-top:1.75rem}
+.news h3{margin-bottom:.6rem;font-weight:700;font-size:1.05rem}
+
+/* Three ways to hear about a date */
+.ways{display:grid;gap:0}
+.ways li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:.5rem 1.1rem;padding-block:1.35rem;border-bottom:1px solid #e2dad6}
+.ways li:last-child{border:0}
+.ways li>.icon{width:2.75rem;height:2.75rem;padding:.65rem;border-radius:6px;background:var(--wash);color:var(--deep);stroke-width:1.8}
+.ways h3{font-weight:700;font-size:1.15rem;line-height:1.3;letter-spacing:-.015em}
+.ways p{color:var(--soft);line-height:1.5;text-wrap:pretty}
+.way-do{display:flex;align-items:center;gap:1rem;max-width:18rem}
+.way-do p{font-size:.95rem}
+.is-on{color:var(--deep)}
+.coming.ahead li{grid-template-columns:6.5rem minmax(0,1fr) minmax(0,14rem)}
+.coming{border-top:1px solid var(--line)}
+.coming li{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:1rem;padding-block:.85rem;border-bottom:1px solid var(--line)}
+.coming b{font-weight:700}
+.coming a{font-weight:600}

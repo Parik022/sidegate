@@ -1,0 +1,162 @@
+/* Smaller windows, then phones */
+@media (max-width:74rem){
+  .bar nav{gap:1.2rem}
+  .bar .wrap{gap:0 1.5rem}
+  .find span,.find kbd{display:none}
+  .find{padding:0;width:2.75rem;justify-content:center}
+}
+@media (max-width:62rem){
+  .bar nav,.to-mine{display:none}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}
+  .deck{justify-self:center}
+  .group{grid-template-columns:minmax(0,1fr)}
+  .group h2{position:static;margin-bottom:1.5rem}
+  [data-page=events] .group h2 span{display:inline}
+  .account,.two,.suggest,.nothing,.mine-top,.groups .group,[data-page=companies] .groups .group{grid-template-columns:minmax(0,1fr)}
+  .two>*,.two>aside{grid-row:auto;grid-column:1}
+  .groups .group h2{margin-bottom:1.35rem}
+  [data-page=companies] .groups .group h2{margin-bottom:0}
+  .year{display:none}
+  .auth .wrap{grid-template-columns:minmax(0,28rem);justify-content:center}
+  .end .wrap{grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr))}
+  .planner>ol{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .planner>ol>li:nth-child(n){border-right-width:1px;border-bottom-width:1px}
+  .planner>ol>li:nth-child(3n){border-right-width:0}
+  .board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .column{min-height:0}
+  .hear .wrap{grid-template-columns:minmax(0,1fr)}
+  .phone{display:none}
+  .row{grid-template-columns:auto minmax(0,1fr) auto 7rem}
+  .row .date{grid-column:2/-1;grid-row:2}
+  /* The site is steered from the bottom, where a thumb is. */
+  :root{--under:calc(3.9rem + env(safe-area-inset-bottom))}
+  body{padding-bottom:var(--under)}
+  .tabbar{position:fixed;z-index:10;inset:auto 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:var(--under);padding:0 .35rem env(safe-area-inset-bottom);border-top:1px solid var(--line);background:var(--page)}
+  .tabbar a{position:relative;display:grid;justify-items:center;align-content:center;gap:.15rem;color:var(--soft);font-weight:500;font-size:.8rem;line-height:1.2;text-decoration:none}
+  .tabbar .icon{width:1.5rem;height:1.5rem;stroke-width:1.8}
+  .tabbar [aria-current]{color:var(--deep);font-weight:700}
+  .tabbar [aria-current] .icon{fill:var(--maybe)}
+  .tabbar .mine-count{position:absolute;top:.3rem;left:calc(50% + .3rem);margin:0;min-width:1.2rem;height:1.2rem;font-size:.72rem;box-shadow:0 0 0 2px var(--page)}
+}
+@media (max-width:46rem){
+  .wrap{padding-inline:1.15rem}
+  .bar .wrap{padding-block:.55rem}
+  .mine{gap:.7rem}
+  .bar{border-bottom:1px solid var(--line)}
+  [data-page=home] .bar{border:0}
+  .part{padding-block:3.25rem}
+  .part.first{padding-top:2.25rem}
+  .part h2+.lead{margin-top:-.8rem}
+  .buttons{gap:.65rem}
+
+  .hero .wrap{padding-block:2.25rem 3rem}
+  .hero::before,.hero::after,.head::before{background-size:308px 176px}
+  .hero::before{--at:62% 70% at 100% 34%}
+  .pick-year ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}
+  .pick-year a{width:auto}
+  .stack{height:28.5rem}
+  .stack.short{height:18.5rem}
+  .face{padding-inline:1.2rem}
+  .note{padding-inline:1.25rem}
+  .says{font-size:1.2rem}
+  .wall{padding-block:1.5rem}
+  .wall ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .75rem}
+  .wall li:nth-child(n+10):not(:last-child){display:none}
+  .wall a{font-size:.95rem;gap:.65rem}
+  .figures{grid-template-columns:minmax(0,1fr)}
+  .figures li{padding:1.25rem 0}
+  .figures li:first-child{padding-top:0}
+  .figures li+li{border:0;border-top:1px solid var(--line)}
+  .questions summary{font-size:1.05rem}
+  .ways li{grid-template-columns:auto minmax(0,1fr)}
+  .way-do{grid-column:2;max-width:none;flex-wrap:wrap}
+
+  .head .wrap{grid-template-columns:minmax(0,1fr);gap:1.75rem;padding-block:2.25rem 2.5rem}
+  .head::before{--at:78% 62% at 100% 0;opacity:.75}
+  .plan-head .wrap{padding-block:1.75rem}
+  .big-tear{width:6rem;grid-row:1;justify-self:start;margin-bottom:-.35rem;transform:none}
+  .big-tear span{font-size:.95rem;padding-block:.45rem}
+  .big-tear b{height:3.9rem;font-size:2.25rem}
+  .big-tear.long b{font-size:1.4rem}
+  .big-tear::before,.big-tear::after{box-shadow:none}
+  .logo.huge{width:5.5rem;height:5.5rem;grid-row:1;transform:none}
+  .logo.huge b{font-size:2.1rem}
+  .logo.huge .tiny{font-size:1.7rem}
+  .shelf{padding-inline:.4rem 1.3rem}
+  .shelf a{font-size:.85rem}
+
+  .event-line{grid-template-columns:auto minmax(0,1fr) auto;gap:0 1rem;padding-block:1.15rem}
+  .event-line .logos{display:none}
+  .story-card{padding:1.25rem}
+  .route.wide{grid-auto-flow:row;padding:1.35rem;margin-bottom:2.5rem}
+  .route.wide li{padding:0 0 1rem 2rem}
+  .route.wide li:last-child{padding-bottom:0}
+  .route.wide li::before{top:.2rem}
+  .route.wide li:not(:last-child)::after{left:.49rem;right:auto;top:1.35rem;bottom:-.2rem;width:.18rem;height:auto}
+
+  .filters{padding-top:1.5rem}
+  .filters>label{flex-basis:9rem}
+  .filters fieldset,.filters label[for=f-text],.wishes fieldset{flex-basis:100%}
+  .chips{gap:.4rem}
+  .filters .chips label,.plan-year .chips label,.wishes fieldset:first-child .chips label{flex:1 0 auto}
+  .chips label>span{padding-inline:.7rem;font-size:.95rem}
+  .count{gap:.5rem}
+  .count span[role]{flex-basis:100%}
+  /* Eased fade, so the row of months reads as something you can swipe. */
+  .months .wrap{-webkit-mask-image:var(--swipe);mask-image:var(--swipe);--swipe:linear-gradient(to left,transparent 0,rgb(0 0 0/.04) .4rem,rgb(0 0 0/.16) .8rem,rgb(0 0 0/.36) 1.2rem,rgb(0 0 0/.64) 1.6rem,rgb(0 0 0/.88) 2rem,#000 2.5rem)}
+  .row{grid-template-columns:auto minmax(0,1fr) auto;gap:.5rem 1rem;padding-inline:.6rem;margin-inline:-.6rem}
+  .row .logos{display:none}
+  .row .save{width:2.9rem;height:2.9rem;padding:0}
+  .row .save .word{display:none}
+  .look{grid-column:1/-1}
+  .rows li,.learning li{grid-template-columns:minmax(0,1fr)}
+  .two{gap:2.75rem}
+  .two section+section{margin-top:2.5rem}
+  .advice{padding:1.5rem 1.35rem 1.6rem;margin-inline:-.35rem}
+  .steps li{padding-left:3.25rem}
+  .quote{text-indent:0}
+  .coming li,.coming.ahead li{grid-template-columns:4.75rem minmax(0,1fr);gap:.1rem 1rem}
+  .coming.ahead span{grid-column:2;color:var(--soft)}
+  .end li a{line-height:1.35;padding-block:.3rem}
+
+  /* The sheet becomes a list of months. */
+  .planner>ol{grid-template-columns:minmax(0,1fr)}
+  .planner>ol>li:nth-child(n){min-height:0;border-width:0 0 1px}
+  .planner>ol>li:last-child{border:0}
+  .planner header{padding-inline:1.1rem}
+  .learn{margin-top:.6rem}
+  .learn b{display:inline}
+  .plan-do p{flex-basis:100%}
+  .plan-do .btn{flex:1 0 auto}
+  .board{grid-template-columns:minmax(0,1fr)}
+  .score{justify-content:stretch}
+  .score p{flex:1;width:auto}
+
+  .letters{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+  .letters a{width:auto}
+  .auth-form{padding:1.6rem 1.35rem 1.5rem}
+  .auth .wrap{padding-block:1.5rem 3rem}
+  .auth::before{background-size:308px 176px;--at:95% 38% at 100% 0}
+  .auth::after{display:none}
+  .letter{transform:none}
+  .end .wrap{grid-template-columns:1fr 1fr;gap:2rem 1.5rem;padding-block:2.75rem 2rem}
+  .end section:first-child{grid-column:1/-1}
+
+  /* On an event's own page the bar holds what you came to do. */
+  [data-page=event] .tabbar{display:none}
+  [data-page=event] .head .buttons{display:none}
+  .action-bar{position:fixed;z-index:10;inset:auto 0 0;display:flex;gap:.6rem;align-items:center;height:calc(4.4rem + env(safe-area-inset-bottom));padding:0 1.15rem env(safe-area-inset-bottom);border-top:1px solid var(--line);background:var(--page)}
+  .action-bar .btn{min-height:3rem;padding-inline:1rem}
+  .action-bar>:first-child{flex:1}
+  .btn.big{padding-inline:1.15rem}
+  .menu{inset:auto 0 0;width:auto;max-width:none;padding:1.1rem .6rem calc(1rem + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:14px 14px 0 0}
+  .menu::backdrop{background:rgb(60 25 10/.32)}
+  .notice{width:calc(100vw - 2rem);justify-content:space-between}
+  .search{width:100vw;height:100dvh;max-height:none;margin:0;border:0;border-radius:0}
+  .search form{padding-left:1.15rem}
+}
+/* The month cards wipe in from behind a mask, on the first page of a visit only. */
+@media (prefers-reduced-motion:no-preference){
+  .first-look .deck{animation:wipe-up .7s .12s cubic-bezier(.65,0,.2,1) backwards}
+}
+@keyframes wipe-up{from{clip-path:inset(100% -10% -10% -10%)}to{clip-path:inset(-10% -10% -10% -10%)}}

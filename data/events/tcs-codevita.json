@@ -1,5 +1,6 @@
 {
   "name": "TCS CodeVita",
+  "by": ["TCS"],
   "type": "Coding contest",
   "kind": "interview",
   "lead": "A possible TCS internship for the top three",
@@ -46,6 +47,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "Got a TCS Prime offer after rank 143 worldwide in round 1, season 12",
+      "route": ["Practice every day", "143rd in the world", "A poor round", "Job"],
       "did": ["Practised data structures and algorithms every day instead of looking for quick fixes.", "Kept going after a poor round."],
       "story": "https://leetcode.com/discuss/post/6662317/",
       "links": [["LeetCode", "https://leetcode.com/u/nunerammohan/"]]

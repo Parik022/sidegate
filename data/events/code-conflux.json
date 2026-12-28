@@ -1,5 +1,6 @@
 {
   "name": "Quantitative Code Conflux",
+  "backed": ["Jane Street"],
   "type": "Quant",
   "kind": "experience",
   "lead": "A contest with Jane Street at IIT Bombay",

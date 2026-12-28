@@ -1,5 +1,6 @@
 {
   "name": "Goldman Sachs India Hackathon",
+  "by": ["Goldman Sachs"],
   "type": "Coding contest",
   "kind": "interview",
   "lead": "A fast track to Goldman Sachs interviews",
@@ -54,6 +55,7 @@
       "got": "Finalist",
       "kind": "placed",
       "result": "Finalist in 2026, top 0.3 percent of more than 16,000 people",
+      "route": ["16,000 people", "Three problems", "Bengaluru office", "Finalist"],
       "did": [
         "Solved the three computer science problems with nothing but standard Python.",
         "Presented the design to senior engineers at the Bengaluru office.",

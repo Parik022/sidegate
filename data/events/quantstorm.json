@@ -1,5 +1,6 @@
 {
   "name": "QuantStorm",
+  "backed": ["Jane Street", "Optiver"],
   "type": "Quant",
   "kind": "experience",
   "lead": "₹1 lakh for the winner, sponsored by Jane Street and Optiver",

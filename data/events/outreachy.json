@@ -1,5 +1,6 @@
 {
   "name": "Outreachy",
+  "by": ["Outreachy"],
   "type": "Open source",
   "kind": "offer",
   "lead": "$7,000 for three months of open source work",
@@ -44,6 +45,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Intern at Mozilla in 2022, on Firefox",
+      "route": ["Small fixes", "Player buttons", "Subtitles", "Mozilla intern"],
       "quote": "I couldn't believe time flew away this fast",
       "did": [
         "Added a full screen button and seek buttons to Firefox's floating video player.",

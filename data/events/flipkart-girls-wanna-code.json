@@ -1,5 +1,6 @@
 {
   "name": "Flipkart Girls Wanna Code",
+  "by": ["Flipkart"],
   "type": "Student program",
   "kind": "offer",
   "lead": "SDE internship chance",
@@ -34,6 +35,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "Got an internship and a full-time job through the 5.0 program",
+      "route": ["200 of 13,000", "Live sessions", "Final test", "Three interviews", "Job"],
       "hook": "Explained a slower answer first in interviews, then a faster one.",
       "did": [
         "Joined the live sessions and talked to their mentor often.",

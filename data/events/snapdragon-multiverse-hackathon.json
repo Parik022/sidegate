@@ -1,5 +1,6 @@
 {
   "name": "Snapdragon Multiverse Hackathon",
+  "by": ["Qualcomm"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "A Snapdragon laptop for everyone in the winning team",
@@ -47,6 +48,7 @@
       "got": "Won",
       "kind": "won",
       "result": "The crowd's favourite of 50 teams in 2025, from BITS Pilani's Goa campus",
+      "route": ["50 teams", "A posture coach", "AI on the laptop", "Crowd's favourite"],
       "hook": "Ran every model on the laptop itself, so nothing waits for the internet.",
       "did": [
         "Ran every model on the laptop itself, so nothing waits for the internet.",

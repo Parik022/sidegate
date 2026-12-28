@@ -1,5 +1,6 @@
 {
   "name": "TVS Credit E.P.I.C, IT Challenge",
+  "by": ["TVS Credit"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Interviews for TVS Credit's summer internship",
@@ -47,6 +48,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won the IT Challenge, season 6, from Dayananda Sagar University in Bengaluru",
+      "route": ["Treasure hunt", "Quiz and code", "The case", "Won"],
       "hook": "Built a complete product in several Indian languages, easy enough for rural users.",
       "did": [
         "Leaned on their interview practice to get through the quiz and coding rounds.",
@@ -90,6 +92,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won the IT Challenge in 2025, from Thapar Institute in Patiala",
+      "route": ["App for villages", "Three weeks of work", "Demo practised", "Won"],
       "hook": "Practised until the demo at the finale ran almost without a mistake.",
       "did": [
         "Built a phone app to help people in villages get loans.",

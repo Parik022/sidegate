@@ -1,5 +1,6 @@
 {
   "name": "Tata Crucible Campus Quiz",
+  "by": ["Tata"],
   "type": "Case or quiz",
   "kind": "offer",
   "lead": "Tata internships for the top four",
@@ -49,6 +50,7 @@
       "got": "Won",
       "kind": "won",
       "result": "National champion, 2025 to 2026, from over 10 lakh entries",
+      "route": ["College quizzes", "Online round", "Four stages", "National champion"],
       "hook": "Learned business news from classmates and class discussions.",
       "did": [
         "Joined quiz events at college.",

@@ -1,5 +1,6 @@
 {
   "name": "Amazon Future Engineer scholarship",
+  "by": ["Amazon"],
   "type": "Student program",
   "kind": "offer",
   "lead": "₹2 lakh scholarship and a paid internship chance",
@@ -43,6 +44,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Got the scholarship, then an Amazon internship, 2024",
+      "route": ["Essays", "Scholarship", "Weekend classes", "Amazon intern"],
       "did": [
         "Wrote honest essays about family, goals and helping others.",
         "Went to weekend classes from May 2023 to January 2024.",

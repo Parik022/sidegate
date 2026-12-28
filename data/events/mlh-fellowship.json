@@ -1,5 +1,6 @@
 {
   "name": "MLH Fellowship",
+  "by": ["Major League Hacking"],
   "type": "Open source",
   "kind": "experience",
   "lead": "Twelve weeks on real software with a mentor",
@@ -35,6 +36,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "Got in for 2024 on the third try, on the track Meta sponsors",
+      "route": ["Turned down twice", "Learned TypeScript", "Built an extension", "Got in"],
       "did": [
         "Was turned down twice, first for vague answers and then for weak code samples.",
         "Learned TypeScript at a Google AI hackathon by building a Chrome extension.",
@@ -77,6 +79,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "In the first batch, 2020, out of nearly 20,000 who applied",
+      "route": ["Applied on day one", "Walked through code", "Got in", "50 pull requests"],
       "hook": "Shared a screen and walked through open source code from an earlier project.",
       "did": [
         "Applied as soon as it opened.",

@@ -1,5 +1,6 @@
 {
   "name": "Amazon ML Challenge",
+  "by": ["Amazon"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Internship interviews for the top 50 teams",
@@ -56,6 +57,7 @@
       "got": "6th",
       "kind": "placed",
       "result": "6th in the 2024 finale",
+      "route": ["Vision models", "They vote", "Clean-up rules", "6th in the finale"],
       "did": [
         "Combined several vision-language models and let them vote.",
         "Collected the model's common mistakes and used them as examples in the prompt.",

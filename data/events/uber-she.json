@@ -1,5 +1,6 @@
 {
   "name": "Uber She++",
+  "by": ["Uber"],
   "type": "Student program",
   "kind": "interview",
   "lead": "UberSTAR internship interviews",
@@ -33,6 +34,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Got the UberSTAR internship through She++ in 2022",
+      "route": ["Four questions", "Two days of talks", "50-minute call", "Intern"],
       "hook": "Tied each interview answer to something they had really done.",
       "did": [
         "Practised on LeetCode and revised operating systems, databases and OOP.",
@@ -69,6 +71,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "From She++ to a full-time job at Uber",
+      "route": ["She++ online", "Intern in 2021", "Intern in 2022", "Job at Uber"],
       "did": [
         "Went to the She++ event online, then got an invitation to apply.",
         "Cleared the coding rounds for a 2021 internship, then came back in 2022.",

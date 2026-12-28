@@ -1,5 +1,6 @@
 {
   "name": "Walmart CodeHers",
+  "by": ["Walmart"],
   "type": "Coding contest",
   "kind": "offer",
   "lead": "Internships at ₹1 lakh a month at Walmart",
@@ -36,6 +37,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Intern at Walmart in Chennai through CodeHers 2025, from Chitkara University",
+      "route": ["Quiz", "Coding", "Document check", "Intern"],
       "quote": "this isn't a race. It's my journey",
       "did": [
         "Applied in the third year, without an internship before it.",
@@ -57,6 +59,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Intern at Walmart through CodeHers 2025, from Aditya College of Engineering & Technology",
+      "route": ["Quiz", "Two problems", "Document check", "Intern"],
       "quote": "Steady preparation beats short bursts of study",
       "did": [
         "Went back over operating systems, databases, networks and object-oriented design.",

@@ -1,5 +1,6 @@
 {
   "name": "Bharat AI-SoC Challenge by Arm",
+  "by": ["Arm"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "Five months with Arm and IIT Delhi, and a chance of a trip to the UK",
@@ -49,6 +50,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won their problem in second year, from NITK Surathkal",
+      "route": ["340 entries", "Five weeks online", "Last six", "Won"],
       "hook": "Controlled a video player with hand gestures, on a small NVIDIA board.",
       "did": [
         "Controlled a video player with hand gestures, on a small NVIDIA board.",

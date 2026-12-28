@@ -1,5 +1,6 @@
 {
   "name": "MathWorks Minidrone Competition, India",
+  "by": ["MathWorks"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "Fly your own code on a real drone at MathWorks",
@@ -46,6 +47,7 @@
       "got": "2nd",
       "kind": "placed",
       "result": "Second at the 2019 world event with team Beeclust from SRM, then an intern at MathWorks",
+      "route": ["Find the line", "Plan the path", "A second method", "2nd in the world", "Intern"],
       "hook": "Had a second method ready for the tracks where the first one failed.",
       "did": [
         "Worked through the camera, the path and the flight control one at a time.",

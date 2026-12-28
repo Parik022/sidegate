@@ -1,5 +1,6 @@
 {
   "name": "AWS Bharat Builds Tour",
+  "by": ["Amazon"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "An Amazon interview for the top 10 students each time",

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{title}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="{description}">
+{robots}<link rel="preload" href="{font}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{css}">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sidegate">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{address}">
+<meta property="og:image" content="{picture}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{title}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="manifest" href="/manifest.webmanifest">
+{first}{facts}<script defer src="{data}"></script>
+<script type="module" src="{js}"></script>
+</head>
+<body data-page="{page}" data-id="{id}" data-built="{built}">
+<a class="skip" href="#page">Skip to the page</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V5.5L14 3v18z"/><path d="M17 11h4v10h-4z"/></svg>Sidegate</a>
+  <nav aria-label="Site">
+    <a data-nav="events" href="/events">Events</a>
+    <a data-nav="plan" href="/plan">Plan my year</a>
+    <a data-nav="stories" href="/stories">Stories</a>
+    <a data-nav="resources" href="/resources">Resources</a>
+    <a data-nav="companies" href="/companies">Companies</a>
+  </nav>
+  <div class="mine">
+    <button class="find" data-search aria-label="Search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14m5 12 4.5 4.5"/></svg><span>Search</span><kbd>/</kbd></button>
+    <a class="to-mine" data-nav="mine" href="/my-events">My events<span class="mine-count" hidden></span></a>
+    <a class="btn when-out" data-nav="login" href="/login">Sign in</a><a class="btn line when-in" data-nav="account" href="/account">Account</a></div>
+</div></header>
+<div id="page">{html}</div>
+<noscript><p class="wrap">Saving, searching and reminders need JavaScript.</p></noscript>
+<footer class="end"><div class="wrap">
+  <section><a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V5.5L14 3v18z"/><path d="M17 11h4v10h-4z"/></svg>Sidegate</a>
+    <p>A side gate into big companies: hackathons, contests and programs you can enter without a campus drive.</p>
+    <p>Dates last checked {checked}.</p></section>
+  <section><h2>Find</h2><ul>
+    <li><a href="/events">All events</a></li><li><a href="/companies">Companies</a></li><li><a href="/stories">Stories</a></li><li><a href="/resources">Resources</a></li><li><a href="/my-events">My events</a></li></ul></section>
+  <section><h2>Plan by year</h2><ul>
+    <li><a href="/first-year">First year</a></li><li><a href="/second-year">Second year</a></li><li><a href="/third-year">Third year</a></li><li><a href="/final-year">Final year</a></li></ul></section>
+  <section><h2>Sidegate</h2><ul>
+    <li><a href="/about">About</a></li><li><a href="/suggest">Suggest or correct something</a></li><li><a href="/privacy">What we keep and why</a></li><li><a href="{repo}" target="_blank" rel="noopener">Code on GitHub</a></li></ul></section>
+  <p class="small-print">A highlighted date has been announced. An expected month is a guess from earlier years, so check the event's own page before you plan around it. An interview or offer is a chance, never a promise. We are not connected to any of these companies, and their names and logos belong to them.</p>
+</div></footer>
+<nav class="tabbar" aria-label="Main">
+  <a data-nav="events" href="/events"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zm0 5h16M8 3v4m8-4v4"/></svg>Events</a>
+  <a data-nav="plan" href="/plan"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zm0 5h16M9.5 10v9m5-9v9"/></svg>My year</a>
+  <a data-nav="stories" href="/stories"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-4 4v-4H4z"/></svg>Stories</a>
+  <a data-nav="resources" href="/resources"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zm0 13a3 3 0 0 1 3-3h11"/></svg>Learn</a>
+  <a data-nav="mine" href="/my-events"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.5L6 20z"/></svg>Mine<span class="mine-count" hidden></span></a>
+</nav>
+</body>
+</html>

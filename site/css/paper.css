@@ -1,0 +1,111 @@
+/* Everything that looks like paper: the month cards, pages torn off a calendar, the year in twelve squares, the shelf. */
+/* Month cards: one sheet of a wall calendar at a time, with the next two showing under it */
+.deck{width:100%;max-width:24rem;justify-self:end}
+.stack{position:relative;height:29.5rem;perspective:1400px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.stack::before,.stack::after{content:"";position:absolute;inset:0;background:var(--page);border:1px solid var(--line);border-radius:8px;transform-origin:50% 100%;box-shadow:var(--rest)}
+.stack::before{transform:rotate(3.2deg) translate(.5rem,.3rem)}
+.stack::after{transform:rotate(-2deg) translate(-.3rem,.35rem)}
+.sheet{position:absolute;inset:0;z-index:1;transform-style:preserve-3d;transition:transform var(--flip,.55s) cubic-bezier(.3,.7,.2,1)}
+.sheet.open{transform:rotateY(180deg)}
+.leaving{z-index:2;pointer-events:none}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;width:100%;padding:1.35rem 1.5rem 1.2rem;border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);color:var(--ink);font:400 1rem/1.4 var(--font);text-align:left;box-shadow:var(--lift);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{cursor:pointer}
+.back-face{transform:rotateY(180deg)}
+.face .top{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin:0}
+.face .top>b{font-weight:800;font-size:1.9rem;letter-spacing:-.035em;line-height:1.2}
+.face .top>span{color:var(--soft);font-weight:500;font-size:1.1rem}
+.days{display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:1fr;gap:.25rem;flex:1;margin-top:.8rem;text-align:center;font-size:.95rem}
+.days>*{position:relative;display:grid;place-items:center;min-width:0;padding:0;border:0;border-radius:4px;font:inherit;font-style:normal;color:inherit}
+.days>i{color:var(--soft);font-size:.85rem;font-weight:500}
+.days .d{background:var(--tint)}
+.days button{cursor:pointer;font-weight:700}
+.days .on{background:var(--button);color:#fff}
+.days .maybe{background:var(--maybe);color:#7a2503}
+.days .now{box-shadow:inset 0 0 0 2px var(--ink);font-weight:700}
+.days .on.now{box-shadow:inset 0 0 0 2px var(--button),inset 0 0 0 4px #fff}
+.days button:hover,.days button[aria-pressed=true]{box-shadow:0 0 0 2px var(--page),0 0 0 4px var(--deep)}
+/* One dot for each event, on days that have several. */
+.dots{position:absolute;inset:auto 0 .22rem;display:flex;justify-content:center;gap:.18rem}
+.dots i{width:.24rem;height:.24rem;border-radius:50%;background:currentColor}
+.on-day{display:flex;flex-wrap:wrap;align-content:center;gap:.1rem 1.1rem;height:3.4rem;margin:.5rem 0 0;color:var(--soft);font-size:.95rem;line-height:1.45;overflow:hidden;cursor:auto}
+.on-day a{font-weight:600}
+.on-day .flip{min-height:0;font-size:.95rem}
+.key{display:inline-block;width:.85rem;height:.85rem;margin-right:.45rem;border-radius:3px;vertical-align:-.08em}
+.key.on{background:var(--button)}
+.key.maybe{background:var(--maybe)}
+.foot{display:flex;align-items:center;justify-content:space-between;font-size:1.05rem;border-top:1px solid var(--line);padding-top:.35rem;margin:0 0 -.45rem}
+.flip{color:var(--deep);font:600 1rem/1 var(--font);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+button.flip{min-height:2.75rem;padding:0;border:0;background:none;cursor:pointer;white-space:nowrap}
+.back-face ul{list-style:none;margin:.35rem 0 0;padding:0}
+.back-face li+li{border-top:1px solid var(--line)}
+.back-face li a{display:grid;align-content:center;min-height:3.35rem;padding-block:.3rem;color:inherit;text-decoration:none;line-height:1.3}
+.back-face li b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.back-face li span{color:var(--soft);font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.back-face li .sure{color:var(--deep);font-weight:600}
+.back-face li a:hover b{color:var(--deep);text-decoration:underline}
+.back-face .all{display:inline-flex;align-items:center;min-height:2.75rem;margin-top:auto;font-weight:600}
+.quiet{margin-top:1.5rem;font-size:1.1rem;line-height:1.5;color:var(--soft)}
+.turns{display:flex;align-items:center;justify-content:space-between;margin-top:1.75rem;color:var(--soft);font-weight:500}
+.turns button{display:grid;place-items:center;width:4.5rem;height:3.5rem;border:1px solid var(--ink);border-radius:4px;background:var(--page);color:var(--ink);cursor:pointer}
+.turns button:hover{background:var(--wash);color:var(--deep);border-color:var(--deep)}
+/* A page torn off a wall calendar. A lighter band means the date is a guess. */
+.tear{flex:none;display:grid;align-content:start;width:4.5rem;text-align:center;line-height:1}
+.tear span{background:var(--button);color:#fff;font-weight:600;font-size:.85rem;padding-block:.4rem;border-radius:6px 6px 0 0;white-space:nowrap}
+.tear b{display:grid;place-items:center;height:3.1rem;border:1px solid var(--edge-warm);border-top:0;border-radius:0 0 6px 6px;background:var(--page);color:var(--ink);font-weight:800;font-size:1.75rem;letter-spacing:-.04em}
+.tear.long b{font-size:1.05rem;letter-spacing:-.03em}
+.tear.guess span{background:var(--maybe);color:var(--on-maybe)}
+/* The big one has two more pages under it. */
+.big-tear{position:relative;width:11rem;transform:rotate(2deg)}
+.big-tear::before,.big-tear::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--page);border:1px solid var(--edge-warm);border-radius:8px;box-shadow:var(--lift);transform-origin:50% 100%}
+.big-tear::before{transform:rotate(5deg) translate(.35rem,.2rem)}
+.big-tear::after{transform:rotate(-5deg) translate(-.2rem,.25rem)}
+.big-tear span{font-size:1.1rem;padding-block:.75rem;border-radius:8px 8px 0 0}
+.big-tear b{height:7.5rem;font-size:4.25rem;border-radius:0 0 8px 8px}
+.big-tear.long b{font-size:2.35rem}
+
+/* A company's logo, or its initials, on a small card */
+.logo{flex:none;display:inline-grid;place-items:center;width:2.6rem;height:2.6rem;border:1px solid var(--edge-warm);border-radius:6px;background:var(--page);color:var(--ink)}
+.logo svg{width:56%;height:56%;fill:currentColor}
+.logo.wide svg{width:76%;height:76%}
+.logo b{font-weight:800;font-size:1rem;letter-spacing:-.03em;line-height:1}
+.logo .tiny{font-size:.78rem}
+.logo.huge{width:8.5rem;height:8.5rem;border-radius:10px;box-shadow:var(--lift);transform:rotate(2deg)}
+.logo.huge b{font-size:3.4rem}
+.logo.huge .tiny{font-size:2.6rem}
+.logos{display:flex}
+.logos .logo+.logo{margin-left:-.6rem}
+
+/* A white card with a warm edge, beside the text of a page */
+.paper{border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);box-shadow:var(--lift)}
+
+/* Beside the title: the year in twelve squares, a shelf of subjects, a card from a story */
+.year{display:grid;grid-template-columns:repeat(4,6.1rem);gap:.4rem}
+.year a{display:grid;align-content:center;height:4.1rem;padding-inline:.85rem;border:1px solid var(--edge-warm);border-radius:4px;background:var(--page);color:var(--ink);line-height:1.3;text-decoration:none;box-shadow:var(--rest)}
+.year b{font-weight:700;font-size:1.1rem;letter-spacing:-.02em}
+.year span{font-size:.85rem;white-space:nowrap}
+.year .on{background:var(--button);border-color:var(--button);color:#fff}
+.year a:hover{box-shadow:0 0 0 2px var(--page),0 0 0 4px var(--deep)}
+.shelf{display:flex;align-items:end;gap:.2rem;width:30rem;max-width:100%;padding-inline:1rem 2.2rem;border-bottom:.55rem solid var(--ink);border-radius:0 0 4px 4px}
+.shelf a{flex:1 1 0;min-width:0;display:flex;align-items:center;height:12rem;padding:1.4rem 0;border-radius:3px 3px 0 0;writing-mode:vertical-rl;color:#fff;font-weight:600;font-size:.95rem;line-height:1;text-decoration:none;white-space:nowrap;transition:translate .22s var(--ease);
+  --band:color-mix(in srgb,currentColor 55%,transparent);background:linear-gradient(var(--band),var(--band)) 0 .7rem/100% 2px no-repeat,linear-gradient(var(--band),var(--band)) 0 calc(100% - .7rem)/100% 2px no-repeat var(--spine)}
+.shelf a:nth-child(5n+1){--spine:var(--button)}
+.shelf a:nth-child(5n+2){--spine:var(--ink);height:13.75rem}
+.shelf a:nth-child(5n+3){--spine:var(--maybe);height:11.25rem;color:var(--on-maybe)}
+.shelf a:nth-child(5n+4){--spine:var(--orange);height:13rem;color:var(--ink)}
+.shelf a:nth-child(5n){--spine:var(--deep);height:12.5rem}
+.shelf a:last-child{height:12.5rem;rotate:8deg;transform-origin:0 100%;margin-left:.55rem}
+.shelf a:hover,.shelf a:focus-visible{translate:0 -.7rem}
+.stack.short{width:25rem;max-width:100%;height:17.5rem;cursor:auto}
+.note{padding:1.5rem 1.6rem .9rem}
+.who{display:flex;align-items:center;gap:1rem}
+.who>p:last-child{min-width:0}
+.who>p:last-child b{display:block;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;line-height:1.3}
+.who>p:last-child span{display:block;color:var(--soft);font-size:.95rem}
+.says{flex:1;display:grid;align-content:center;font-weight:600;font-size:1.3rem;line-height:1.35;letter-spacing:-.02em;text-wrap:pretty}
+.note .foot{margin:0}
+.note .foot a{display:grid;place-items:center;min-height:2.75rem;font-weight:600;font-size:1rem}
+/* The months an event falls in, as twelve small squares */
+.strip{display:grid;grid-template-columns:repeat(12,1fr);gap:.2rem;margin:1rem 0 0}
+.strip i{display:grid;place-items:center;aspect-ratio:1;border-radius:3px;background:var(--tint);color:var(--soft);font:500 .85rem/1 var(--font)}
+.strip .maybe{background:var(--maybe);color:var(--on-maybe);font-weight:700}
+.strip .on{background:var(--button);color:#fff;font-weight:700}

@@ -1,5 +1,6 @@
 {
   "name": "Nomura KakushIN",
+  "by": ["Nomura"],
   "type": "Hackathon",
   "kind": "offer",
   "lead": "31 job and internship offers in 2025",
@@ -40,6 +41,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "Got a job offer in 2024 without placing in the top three",
+      "route": ["Two-page plan", "Top 18", "Three-day finale", "Didn't place", "Job"],
       "hook": "Didn't win, but both teammates were offered jobs.",
       "did": [
         "Wrote a two-page plan with a flowchart that beat more than 80 other teams.",

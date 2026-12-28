@@ -1,5 +1,5 @@
 node_modules/
-__pycache__/
+public/
 .env*
 .vercel/
 .DS_Store

@@ -1,5 +1,6 @@
 {
   "name": "Jane Street FTTP (Hong Kong)",
+  "by": ["Jane Street"],
   "type": "Quant",
   "kind": "experience",
   "lead": "A fully paid trip to learn trading",
@@ -33,6 +34,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "One of 60 first years picked in 2021",
+      "route": ["Picked, one of 60", "Trading bot", "Near the bottom", "Finished 8th"],
       "did": [
         "Wrote a trading bot in Python with two teammates.",
         "Fixed early bugs that had put them near the bottom.",

@@ -1,5 +1,6 @@
 {
   "name": "Apple Swift Student Challenge",
+  "by": ["Apple"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "A trip to Cupertino for the best, and an Apple developer account",
@@ -42,6 +43,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won in 2025, after a rejection in 2024",
+      "route": ["Turned down in 2024", "Two ideas dropped", "A month of building", "Won"],
       "hook": "Turned down in 2024. Came back with an iPad app that teaches how to write a screenplay.",
       "quote": "Don't discard an idea just because it's been done before",
       "did": [

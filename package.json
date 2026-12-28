@@ -6,11 +6,18 @@
     "node": "22.x"
   },
   "scripts": {
-    "build": "python3 data/make_data.py",
+    "build": "node build/index.mjs",
+    "dev": "node build/serve.mjs",
     "test": "node --test"
   },
   "dependencies": {
     "nodemailer": "^11.2.0",
-    "pg": "^8.23.1"
+    "pg": "^8.23.1",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "esbuild": "^0.28.2",
+    "satori": "^0.67.1"
   }
 }

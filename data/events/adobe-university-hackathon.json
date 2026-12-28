@@ -1,5 +1,6 @@
 {
   "name": "Adobe University Hackathon",
+  "by": ["Adobe"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Internship interviews for the top 50",
@@ -48,6 +49,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won Adobe GenSolve in 2024",
+      "route": ["Coding screen", "Build round", "Surprise interview", "Final in Noida", "Won"],
       "did": [
         "Asked their college for GPUs instead of relying on free Colab.",
         "Went to professors when a research-heavy problem got stuck.",

@@ -1,5 +1,6 @@
 {
   "name": "HackWithInfy",
+  "by": ["Infosys"],
   "type": "Coding contest",
   "kind": "interview",
   "lead": "Specialist Programmer interviews",
@@ -45,6 +46,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "Top 100 finalist in 2025, then picked for the Specialist Programmer job",
+      "route": ["Three problems, three hours", "Top 100", "Interview", "Job"],
       "did": [
         "Wrote down the approach while solving, which helped explain it in the interview.",
         "Kept code neat and commented, since reviewers look for clarity.",

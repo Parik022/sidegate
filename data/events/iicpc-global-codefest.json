@@ -1,5 +1,6 @@
 {
   "name": "IICPC Global CodeFest",
+  "backed": ["Jane Street", "Optiver"],
   "type": "Coding contest",
   "kind": "interview",
   "lead": "Interviews with Jane Street, Optiver and others",

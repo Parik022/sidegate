@@ -1,5 +1,6 @@
 {
   "name": "BNY Code Divas",
+  "by": ["BNY"],
   "type": "Coding contest",
   "kind": "interview",
   "lead": "Interviews for internships and jobs at BNY",
@@ -38,6 +39,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Got a 2025 internship offer after entering in December 2023",
+      "route": ["Two online tests", "Two interviews", "Offer six months later"],
       "hook": "Prepared for coding in every interview, even the one called HR.",
       "did": [
         "Cleared two online tests, along with about 200 of 23,000 people.",

@@ -1,5 +1,6 @@
 {
   "name": "Google Solution Challenge, India",
+  "by": ["Google"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "₹10 lakh in prizes and a mentor from Google",
@@ -39,6 +40,7 @@
       "got": "Top 100",
       "kind": "placed",
       "result": "Top 100 in the world in 2024",
+      "route": ["Two weeks of design", "Code by March", "40 changes with a mentor", "Top 100"],
       "hook": "Made more than 40 changes with a Google mentor before the second round.",
       "quote": "Results are just a by-product of the journey",
       "did": [

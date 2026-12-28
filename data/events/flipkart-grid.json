@@ -1,5 +1,6 @@
 {
   "name": "Flipkart GRiD",
+  "by": ["Flipkart"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Internship and job interviews",
@@ -45,6 +46,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won Flipkart GRiD 5.0 in 2023",
+      "route": ["Two quizzes", "Two-week prototype", "Final of nine teams", "Won"],
       "did": [
         "Wrote down every requirement in the problem PDF so nothing was missed.",
         "Split the problem into small parts and read recent papers on each.",
@@ -83,6 +85,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Top 10 team in GRiD 3.0, then a six-month Flipkart internship",
+      "route": ["30-minute quiz", "Proof of concept", "National final", "Six-month intern"],
       "did": [
         "Teamed up with a classmate who knew security and learned the track from them.",
         "Kept the solution simple and easy to present.",

@@ -1,5 +1,6 @@
 {
   "name": "Tata Imagination Challenge",
+  "by": ["Tata"],
   "type": "Case or quiz",
   "kind": "experience",
   "lead": "Mentoring by Tata leaders and a final in Mumbai",
@@ -29,6 +30,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Two of the winners in 2021",
+      "route": ["Asked past winners", "Tested on friends", "Video pitch", "Won"],
       "did": ["Asked earlier winners what a good pitch includes.", "Tested the idea on friends and changed it.", "Recorded the video pitch many times."],
       "story": "https://unstop.com/blog/tata-imagination-challenge-winners/amp",
       "told": "on Unstop",

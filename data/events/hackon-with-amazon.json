@@ -1,5 +1,6 @@
 {
   "name": "HackOn with Amazon",
+  "by": ["Amazon"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Amazon interview chances",
@@ -45,6 +46,7 @@
       "got": "Top 10",
       "kind": "placed",
       "result": "Top 10 of more than 700 teams in 2021",
+      "route": ["Several ideas sent", "Shortlisted", "Prototype", "Top 10"],
       "did": [
         "Sent in idea presentations during the long idea window, which allowed more than one.",
         "Built a prototype only after being shortlisted, with a demo video and a repo."

@@ -1,5 +1,6 @@
 {
   "name": "Quantile",
+  "backed": ["Jane Street", "Optiver"],
   "type": "Quant",
   "kind": "experience",
   "lead": "₹2.5 lakh prize pool, sponsored by Jane Street and Optiver",

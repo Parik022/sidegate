@@ -1,0 +1,56 @@
+/* Accounts */
+.auth{min-height:min(44rem,calc(100svh - 9rem));display:grid;align-items:center}
+.auth .wrap{display:grid;grid-template-columns:minmax(0,28rem) minmax(0,26rem);justify-content:center;align-items:center;gap:3rem 6rem;padding-block:3rem 3.5rem}
+.auth-form{padding:2.5rem 2.5rem 2.25rem;background:var(--page);border:1px solid var(--line);border-radius:8px;box-shadow:var(--lift)}
+.auth-form h1{font-weight:800;font-size:2rem;line-height:1.15;letter-spacing:-.035em}
+.auth-form h1:focus{outline:0}
+.auth-form .lead{margin-top:.6rem;font-size:1.05rem}
+.auth-form form{margin-top:1.75rem}
+.auth-form label{font-weight:600}
+.label-row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-top:1.25rem}
+.label-row a{display:inline-block;padding-block:.35rem}
+.with-button{position:relative}
+.with-button input{padding-right:4.75rem!important}
+#peek{position:absolute;inset:.4rem 0 0 auto;width:4.5rem;border:0;background:none;color:var(--deep);font:600 .95rem var(--font);cursor:pointer;border-radius:0 4px 4px 0}
+#peek:hover{text-decoration:underline;text-underline-offset:.2em}
+.rule{margin-top:.5rem;color:var(--soft);font-size:.95rem}
+.auth-form .btn.big{width:100%;margin-top:.35rem}
+.auth-form .buttons .btn.big{margin-top:0}
+.code{font-weight:700!important;font-size:1.75rem!important;letter-spacing:.35em;text-align:center;height:4rem!important;font-variant-numeric:tabular-nums slashed-zero}
+.other{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.other a{font-weight:600}
+.small{margin-top:.75rem;color:var(--soft);font-size:.95rem}
+.hint{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--soft)}
+.hint b{color:var(--ink)}
+.hint .linkish+.linkish{margin-left:1.5rem}
+/* The reminder they will get, as it looks in an inbox. */
+.letter{padding:1.4rem 1.6rem 1.6rem;background:var(--page);border:1px solid var(--edge-warm);border-radius:8px;box-shadow:var(--lift);font:400 .95rem/1.55 Arial,Helvetica,sans-serif;transform:rotate(1.2deg)}
+.letter p+p{margin-top:.8rem}
+.letter .letter-top{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.75rem;color:var(--soft);line-height:1.35}
+.letter-top svg{width:2.5rem;height:2.5rem;padding:.5rem;border-radius:50%;background:var(--wash);fill:var(--orange)}
+.letter-top path+path{fill:var(--ink)}
+.letter-top b{display:block;color:var(--ink)}
+.letter .letter-subject{margin:1rem 0;padding-bottom:1rem;border-bottom:1px solid var(--line);font-weight:700;font-size:1.1rem;line-height:1.4}
+.as-link{color:var(--deep);text-decoration:underline}
+.plain{margin-top:2.25rem;color:var(--soft)}
+.plain li+li{margin-top:.6rem}
+.plain b{color:var(--ink);font-weight:600}
+.account{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:3rem 5rem;align-items:start}
+.welcome{margin-bottom:2.5rem;padding:1.1rem 1.4rem;background:var(--wash);border-radius:8px;font-size:1.05rem}
+.coming+.meta{margin-top:1rem}
+.account .buttons{margin-top:1.75rem}
+.account-email{overflow-wrap:anywhere}
+.settings{margin-top:1.75rem;border-top:1px solid var(--line)}
+.settings li{border-bottom:1px solid var(--line)}
+.settings a,.settings button{display:flex;align-items:center;width:100%;min-height:3.25rem;color:var(--ink);text-decoration:none;font-size:1rem}
+.settings a:hover,.settings button:hover{color:var(--deep);text-decoration:underline;text-underline-offset:.2em}
+#bye:focus{outline:0}
+.sure-delete{margin-top:1.5rem;padding:1.5rem;background:var(--wash);border-radius:8px;max-width:34rem}
+
+.tick{display:flex;gap:.75rem;align-items:start;margin-top:1.1rem;font-weight:500!important;line-height:1.4;cursor:pointer}
+.tick input{flex:none;width:1.2rem;height:1.2rem;margin:.05rem 0 0;accent-color:var(--button)}
+.tick span{color:var(--ink)!important}
+.auth-form .said{margin-block:.6rem}
+.weekly-year{display:flex;align-items:center;gap:.8rem;margin:.8rem 0 0 4.1rem;font-weight:500}
+.weekly-year select{width:auto;min-width:10rem;margin:0}
+.more-ways{margin-top:4rem;padding-top:3rem;border-top:1px solid var(--line)}

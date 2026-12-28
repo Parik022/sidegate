@@ -1,5 +1,6 @@
 {
   "name": "ISTC trading conclave",
+  "backed": ["Jane Street", "Optiver", "Jump Trading"],
   "type": "Quant",
   "kind": "interview",
   "lead": "Three days in Mumbai with Jane Street, Optiver and Jump",

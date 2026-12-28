@@ -1,5 +1,6 @@
 {
   "name": "American Express CodeStreet",
+  "by": ["American Express"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Interviews with American Express for the top two teams",
@@ -41,6 +42,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "Second of 3,961 teams in Amex's hackathon for women, then an internship and a job offer",
+      "route": ["Slides", "Top 8 of 3,961", "A month with mentors", "2nd", "Job"],
       "hook": "Told the idea as a story, and could say why each piece of technology was there.",
       "quote": "Hackathons are not just about coding",
       "did": [

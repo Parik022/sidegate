@@ -1,5 +1,6 @@
 {
   "name": "LinkedIn CoachIn",
+  "by": ["LinkedIn"],
   "type": "Student program",
   "kind": "interview",
   "lead": "Mentoring, and a LinkedIn internship interview",
@@ -44,6 +45,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "One of 70 picked from over 10,000 in 2024",
+      "route": ["Form", "Coding and essay", "A short call", "70 of 10,000"],
       "did": [
         "Practised strings, arrays, maps and dynamic programming.",
         "Planned the essay before the test, to leave time for coding.",

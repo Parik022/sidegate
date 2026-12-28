@@ -1,5 +1,6 @@
 {
   "name": "Google's Big Code",
+  "by": ["Google"],
   "type": "Coding contest",
   "kind": "experience",
   "lead": "Finale at Google's Bengaluru office",
@@ -34,6 +35,7 @@
       "got": "6th",
       "kind": "placed",
       "result": "Rank 6 in India in 2026",
+      "route": ["Five weeks of rounds", "Idea changed often", "Google's office", "6th"],
       "did": [
         "Built Glide, a tool that makes busy websites easier to take in.",
         "Got help from a special educator to understand who the tool was for.",

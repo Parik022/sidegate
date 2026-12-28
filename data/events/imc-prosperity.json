@@ -1,5 +1,6 @@
 {
   "name": "IMC Prosperity",
+  "by": ["IMC Trading"],
   "type": "Quant",
   "kind": "experience",
   "lead": "Real trading practice and cash prizes",
@@ -38,6 +39,7 @@
       "got": "2nd",
       "kind": "placed",
       "result": "2nd in the world in 2025",
+      "route": ["Last year's data", "Own dashboard", "Backtester", "2nd in the world"],
       "hook": "Practised on the public data from the year before, and built their own dashboard.",
       "quote": "Having the right tools prepared before the competition is critical for maximum efficiency",
       "did": [
@@ -80,6 +82,7 @@
       "got": "2nd",
       "kind": "placed",
       "result": "2nd in the world in 2024",
+      "route": ["Backtester early", "Search for settings", "Read the logs", "2nd in the world"],
       "did": ["Built a backtester very early, then used it to search for the best settings.", "Read their logs to find good trades the bot had missed."],
       "story": "https://github.com/ericcccsliu/imc-prosperity-2",
       "links": [
@@ -113,6 +116,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Won the 2025 edition from ISI Kolkata, then interned at IMC",
+      "route": ["Tried twice", "Won in 2025", "IMC interview", "Intern"],
       "hook": "Entered twice before the year it went right.",
       "quote": "Have fun during this event. Take it seriously a bit",
       "did": [

@@ -1,5 +1,6 @@
 {
   "name": "Cisco Ideathon",
+  "by": ["Cisco"],
   "type": "Case or quiz",
   "kind": "offer",
   "lead": "A job at Cisco, or an internship with a job offer",
@@ -47,6 +48,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Got into Cisco as a consulting engineer intern, from Manipal University Jaipur",
+      "route": ["Online test", "A week on slides", "Three interviews", "Intern"],
       "hook": "Passed the online test without fully solving the coding question.",
       "did": [
         "Passed the online test without fully solving the coding question.",

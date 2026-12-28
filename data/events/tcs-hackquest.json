@@ -1,5 +1,6 @@
 {
   "name": "TCS HackQuest",
+  "by": ["TCS"],
   "type": "Coding contest",
   "kind": "offer",
   "lead": "TCS security interviews and job offers",
@@ -31,6 +32,7 @@
       "got": "Job",
       "kind": "hired",
       "result": "Got a TCS Prime offer through season 10, 2026",
+      "route": ["8 of 10 challenges", "4 of 5 on camera", "Interview", "Job"],
       "did": [
         "Solved 8 of 10 challenges in round 1, and 4 of 5 in round 2.",
         "Moved on from an answer they ran out of time to submit.",

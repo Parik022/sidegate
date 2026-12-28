@@ -1,5 +1,6 @@
 {
   "name": "L'Oréal Brandstorm",
+  "by": ["L'Oréal"],
   "type": "Case or quiz",
   "kind": "interview",
   "lead": "Interviews with L'Oréal India for the top six teams",
@@ -58,6 +59,7 @@
       "got": "Finalist",
       "kind": "placed",
       "result": "National finalist in 2018 from IMT Ghaziabad, later hired by L'Oréal",
+      "route": ["Visited salons", "Six months with a mentor", "National final", "Hired later"],
       "hook": "Went to salons to watch the problem before writing anything down.",
       "quote": "Focus on consumer desirability, business viability and technological feasibility",
       "did": [

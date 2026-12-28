@@ -1,5 +1,6 @@
 {
   "name": "Deloitte Hacksplosion",
+  "by": ["Deloitte"],
   "type": "Hackathon",
   "kind": "offer",
   "lead": "Summer internships at Deloitte for the best teams",
@@ -38,6 +39,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Top 60 teams in 2026, then an internship at Deloitte",
+      "route": ["Workshops", "Coding test", "Idea with a team", "Semi-final", "Intern"],
       "hook": "Missed the final, then got a call that the whole team had been picked for internships.",
       "quote": "Sometimes life doesn't give you the ending you imagined",
       "did": [

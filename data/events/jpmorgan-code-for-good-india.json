@@ -1,5 +1,6 @@
 {
   "name": "JPMorgan Code for Good (India)",
+  "by": ["JPMorgan"],
   "type": "Hackathon",
   "kind": "offer",
   "lead": "Internship and job offers",
@@ -40,6 +41,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won their track in 2021",
+      "route": ["Two coding questions", "A long wait", "Hackathon", "Won the track"],
       "hook": "Spoke up and listened to teammates, because mentors watch how each person contributes.",
       "did": [
         "Finished two easy to medium coding questions in the online round.",
@@ -54,6 +56,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won in 2022",
+      "route": ["Learn the team", "Push often", "Demo on time", "Won"],
       "did": [
         "Learned what each teammate was good at, then picked the tools and roles.",
         "Pushed to GitHub often, so work was safe and mentors could follow it.",

@@ -1,5 +1,6 @@
 {
   "name": "Samsung Solve for Tomorrow",
+  "by": ["Samsung"],
   "type": "Hackathon",
   "kind": "experience",
   "lead": "Grants worth ₹2 crore for the top four teams",
@@ -66,6 +67,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won the AI theme in 2026, at 21 and 20, from Raebareli",
+      "route": ["Top 100", "Top 40", "Top 20", "Won"],
       "hook": "Built for a threat still to come: data stolen now and unlocked later.",
       "did": [
         "Built for a threat still to come: data stolen now and unlocked later.",

@@ -1,5 +1,6 @@
 {
   "name": "Juspay Hiring Challenge",
+  "by": ["Juspay"],
   "type": "Coding contest",
   "kind": "offer",
   "lead": "A paid internship, then ₹21 to 27 lakh a year",
@@ -42,6 +43,7 @@
       "got": "Offer",
       "kind": "hired",
       "result": "Got an offer through the 2021 challenge, and wrote about it without a name",
+      "route": ["Graph questions", "Tree with threads", "Systems interview", "Meet the founder", "Offer"],
       "hook": "Made a tree safe for many threads at once, in a session that ran about seven hours.",
       "did": [
         "Solved three graph problems built on plain searches.",

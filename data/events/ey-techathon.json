@@ -1,5 +1,6 @@
 {
   "name": "EY Techathon",
+  "by": ["EY"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Interview chances for finalists",
@@ -43,6 +44,7 @@
       "got": "Won",
       "kind": "won",
       "result": "Won EY Techathon 5.0, from IIT Kharagpur",
+      "route": ["Near misses", "A simple solution", "Built for its users", "Won"],
       "quote": "Solve for people, not for judges",
       "did": ["Built for the people who would use it, not for the judges.", "Kept the solution simple and clear.", "Kept entering after near misses."],
       "story": "https://unstop.com/blog/ey-techathon-5-winners/amp",

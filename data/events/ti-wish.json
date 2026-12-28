@@ -1,5 +1,6 @@
 {
   "name": "WiSH by Texas Instruments",
+  "by": ["Texas Instruments"],
   "type": "Student program",
   "kind": "interview",
   "lead": "A month with TI's chip engineers, and a route to its internships",
@@ -48,6 +49,7 @@
       "got": "Intern",
       "kind": "hired",
       "result": "Spent summer 2023 at Texas Instruments through WiSH, from IIT Tirupati",
+      "route": ["Aptitude test", "Interview", "Two months at TI"],
       "hook": "Took the test at the end of second year, with only what college had taught so far.",
       "did": [
         "Took the test at the end of second year, with only what college had taught so far.",

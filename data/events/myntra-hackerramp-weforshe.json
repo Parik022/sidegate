@@ -1,5 +1,6 @@
 {
   "name": "Myntra HackerRamp WeForShe",
+  "by": ["Myntra"],
   "type": "Hackathon",
   "kind": "interview",
   "lead": "Internship interviews for the top teams",
@@ -60,6 +61,7 @@
       "got": "Top 7",
       "kind": "placed",
       "result": "National finalists in 2021, in the top 7 of over 1,000 teams",
+      "route": ["Idea round", "Prototype at night", "Presentation", "Top 7"],
       "did": [
         "Built the prototype at night, after full days of classes.",
         "Heard out every teammate when views differed.",

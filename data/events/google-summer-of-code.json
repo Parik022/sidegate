@@ -1,5 +1,6 @@
 {
   "name": "Google Summer of Code",
+  "by": ["Google"],
   "type": "Open source",
   "kind": "offer",
   "lead": "Paid open source work",
@@ -44,6 +45,7 @@
       "got": "Got in",
       "kind": "in",
       "result": "Selected in 2026 on the third try, from an MCA at a college in Delhi",
+      "route": ["Documentation", "Rejected in 2024", "Rejected in 2025", "Got in"],
       "hook": "Turned down in 2024 and 2025, but kept working on the same project.",
       "did": [
         "Kept working on the same project after two rejections.",
