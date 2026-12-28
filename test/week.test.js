@@ -29,8 +29,8 @@ test("the first Monday of a month also says what usually opens in it", () => {
 
 test("the report names the events to look at again, the one left longest first", () => {
   const all = [event("coming", {dates: [["closes", "2027-03-01"]], checked: "2027-01-05"}), event("just looked", {dates: [["closes", "2027-03-01"]], checked: "2027-01-20"}),
-    event("usual", {months: [3], checked: "2027-01-10"}), event("not yet", {months: [4], checked: "2026-12-01"}), event("over", {months: [2], dates: [["closes", "2027-01-31"]], checked: "2027-01-30"})];
-  assert.deepEqual(toCheck(today, all).map(e => [e.name, e.days]), [["COMING", 27], ["USUAL", 22]]);
+    event("usual", {months: [3], checked: "2027-01-10"}), event("never", {months: [2]}), event("not yet", {months: [4], checked: "2026-12-01"}), event("over", {months: [2], dates: [["closes", "2027-01-31"]], checked: "2027-01-30"})];
+  assert.deepEqual(toCheck(today, all).map(e => [e.name, e.days]), [["NEVER", null], ["COMING", 27], ["USUAL", 22]]);
 });
 
 const lines = text => text.replace(/\r\n /g, "").split("\r\n");

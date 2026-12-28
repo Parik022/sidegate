@@ -55,6 +55,7 @@ A story needs `name`, `when`, `got` (one or two words for the torn-off calendar 
 - **Accounts.** A new account needs a password and the code we emailed, both typed in the browser that asked, so nobody can open one on someone else's address. Passwords are kept as scrypt hashes, and sessions and codes as hashes too. The answer is the same whether or not an address has an account.
 - **Reminders.** Each one is claimed in the database in the same transaction as the email or notification. Two runs at once can't send it twice, and one that fails is tried again an hour later. They go out between 8 in the morning and 9 at night in India, at most one email and one notification a day.
 - **How far you got.** Once you mark an event as applied, its closing date is no longer news and its later rounds are. When it opens again the next year, you start over.
+- **Keeping dates right.** On Mondays the site's own mailbox gets a short report, with counts and a list of the events to check again. An event leaves that list when its `check` gets a new day.
 - **Notifications.** The browser gives us an address at its maker's service, and we only send to the services browsers use. The keys are made once and kept in the database.
 - **Calendars.** Every entry keeps its id when its date moves, so it moves in your calendar too. The address of your own calendar can't be guessed and shows nothing but your events.
 - **Limits.** Codes, sign-ins, notifications and the form are limited for each inbox and each network.

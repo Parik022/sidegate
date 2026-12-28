@@ -117,6 +117,6 @@ async function report(monday, today) {
     const {rows: top} = await client.query("select e as id, count(*)::int as n from (select unnest(events) as e from people union all select unnest(events) from devices where person is null) x group by e order by n desc, e limit 10");
     await mailer().sendMail(reportMail([["Accounts", `${a.n}, ${a.new} new this week`], ["Events saved in accounts", a.follows], ["Phones and computers with notifications", `${d.n}, ${d.new} new this week`], ["Weekly email readers", a.weekly],
       ["Sent this week", `${r.sent} reminders, ${r.pushed} notifications, ${r.weekly} weekly emails, ${r.failed} failed`], ["Messages from the form", t.n], ["Most saved", top.length ? `\n${top.map(x => `${x.n}  ${names.get(x.id) || x.id}`).join("\n")}\n` : "nothing yet"],
-      ["Events to check again", old.length ? `\n${old.slice(0, 20).map(e => `${e.name}, last checked ${e.days} days ago ${e.official}`.trim()).join("\n")}${old.length > 20 ? `\nand ${old.length - 20} more` : ""}` : "none this week"]]));
+      ["Events to check again", old.length ? `\n${old.slice(0, 20).map(e => `${e.name}, ${e.days === null ? "never checked" : `last checked ${e.days} days ago`} ${e.official}`.trim()).join("\n")}${old.length > 20 ? `\nand ${old.length - 20} more` : ""}` : "none this week"]]));
   });
 }
