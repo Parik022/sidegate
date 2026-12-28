@@ -38,7 +38,7 @@ An event needs `name`, `type`, `kind` (`offer`, `interview` or `experience`), `l
 
 | Field | What it means |
 | --- | --- |
-| `by`, `backed` | The companies that run it, and the ones that pay for it. Each one needs a line in `companies.json`, with a logo from [Simple Icons](https://simpleicons.org) or two letters |
+| `by`, `backed` | The companies that run it, and the ones that pay for it. Each one needs a line in `companies.json` that names its logo, a square SVG or a 192 pixel PNG in `site/logos/` |
 | `dates` | Dates the organisers have announced, in order: `["opens", "2027-01-05"]` or `["Finale", "2027-03-12", "2027-03-14"]`. They are highlighted, and reminders use them |
 | `before` | Last year's dates in the same shape. They are shown in pale and marked as last time's |
 | `last` | Last year's dates in words |

@@ -28,7 +28,7 @@ const listed = (type, outcome, text) => {
     || `<div class="empty"><p>No stories match. Try another type or name.</p></div>`;
 };
 const all = () => `${head([], "How people <em>got through</em>", `${STORIES.length} short versions of real posts and articles. Each one links to the full thing, and to the profiles people shared.`)}
-  <div class="content wrap"><div class="filters"><input id="s-text" type="search" aria-label="Search the stories" placeholder="Name, event or company" autocomplete="off">
+  <div class="content wrap"><div class="filters"><input id="s-text" type="search" aria-label="Search the stories" placeholder="Search stories" autocomplete="off">
     <div class="pick-row">${chips("outcome", '<span class="sr">What came of it</span>', [["", "All"], ...OUTCOMES].map(([v, t]) => [v, `${t} <small>${STORIES.filter(s => !v || s.kind === v).length}</small>`]), "")}<select id="s-type" aria-label="Type of event">${options(typesOf(STORIES.map(s => s.event)), "")}</select></div></div><div id="stories-list" class="groups">${listed("", "", "")}</div></div>
   ${part("Got in somewhere?", `<p class="lead">Two minutes from you can save someone a year of guessing. Send us a link to your post, or a few lines.</p><p class="buttons"><a class="btn big" href="/suggest?about=story">Share your story</a></p>`, "tint")}`;
 

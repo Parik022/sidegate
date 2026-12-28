@@ -48,7 +48,7 @@
 .lessons h3 a::after{content:"";position:absolute;inset:0}
 .lessons li:hover h3 a{color:var(--deep);text-decoration:underline}
 .lessons p{color:var(--soft);font-size:var(--sm);line-height:1.45}
-.lessons .at{font-size:var(--xs);color:#857a74;overflow-wrap:anywhere}
+.lessons .at{font-size:var(--xs);color:var(--faint);overflow-wrap:anywhere}
 
 /* A heading that stays beside its list while you scroll */
 .group{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:0 1.5rem;padding-top:1.1rem}
@@ -59,7 +59,7 @@
 .groups .group h2{text-wrap:balance}
 .groups .group h2 span{margin-top:.3rem;line-height:1.5;text-wrap:pretty}
 .groups h2 em{display:block;margin-top:.25rem;color:var(--deep);font-weight:500}
-.reading{max-width:60rem}
+.reading .group{max-width:57rem}
 .reading p{max-width:42rem}
 .news+.news{margin-top:1rem}
 .news h3{margin-bottom:.3rem;font-weight:600;font-size:var(--md)}

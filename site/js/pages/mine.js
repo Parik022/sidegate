@@ -5,7 +5,7 @@ import {EVENTS, announced, comesAt, dateParts, eventOf, forYear, soonest} from "
 import {signedIn} from "../account.js";
 import {addToCalendar} from "../share.js";
 import {say} from "../notice.js";
-import {draw, eventLines, head, options, part, tearOff} from "../parts.js";
+import {draw, eventLines, head, logos, options, part, tearOff} from "../parts.js";
 import {calendarName, calendarQuery, drawWays, ways} from "../reminders.js";
 import {STEPS, followed, my, setStep, stepName, stepOf} from "../store.js";
 
@@ -27,7 +27,7 @@ const comingUp = list => `<ol class="coming ahead">${list.slice(0, 8).map(x => `
 const card = (e, column) => { const step = stepOf(e.id), [, , next, move] = COLUMNS.find(c => c[0] === column), a = announced(e);
   return `<li class="track" data-id="${e.id}" draggable="true">${tearOff(e)}<div><h3><a href="/${e.id}">${esc(e.name)}</a></h3>
     <p>${step === "in" ? "You got in." : step === "out" ? "Not this time." : step === "saved" ? esc(a ? a.text : dateParts(e)[0]) : `${stepName(step)} on ${esc(noYear(day(my.events[e.id].on)))}`}</p>
-    </div><div class="track-do">${next ? `<button class="btn line" data-move="${next}">${move}</button>` : step === "in" ? `<a class="btn line" href="/suggest?about=story&event=${e.id}">Share how you did it</a>` : ""}
+    </div>${logos(e)}<div class="track-do">${next ? `<button class="btn line" data-move="${next}">${move}</button>` : step === "in" ? `<a class="btn line" href="/suggest?about=story&event=${e.id}">Share how you did it</a>` : ""}
       <label class="move" title="Move or remove"><span class="sr">Move ${esc(e.name)}</span>${draw("more")}<select data-select>${options([...STEPS.map(s => [s[0], s[1]]), ["", "Remove"]], step)}</select></label></div></li>`; };
 
 function body() {

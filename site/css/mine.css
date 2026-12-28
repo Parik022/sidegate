@@ -11,13 +11,14 @@
 .column h3{display:flex;justify-content:space-between;padding:.05rem .25rem .45rem;font-weight:600;font-size:var(--sm)}
 .column h3 span{color:var(--soft);font-weight:500}
 .column ul{display:grid;gap:.45rem}
-.track{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem .6rem;padding:.6rem;border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);box-shadow:var(--rest);line-height:1.4}
+.track{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.5rem .6rem;padding:.6rem;border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);box-shadow:var(--rest);line-height:1.4}
 .track[draggable=true]{cursor:grab}
 .track h3{padding:0;display:block;font-weight:600;font-size:var(--sm);line-height:1.35;letter-spacing:-.01em}
 .track h3 a{color:inherit;text-decoration:none}
 .track h3 a:hover{color:var(--deep);text-decoration:underline}
 .track p{color:var(--soft);font-size:var(--xs)}
 .track .tear{color:inherit}
+.track .logo:nth-child(n+2){display:none}
 .track-do{grid-column:1/-1;display:flex;gap:.35rem}
 .track .btn{flex:1;min-height:2rem;padding-inline:.4rem;font-size:var(--xs)}
 /* The three dots are a list of every step, for moving a card anywhere or taking it off. */

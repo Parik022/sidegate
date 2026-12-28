@@ -6,7 +6,7 @@ import {companiesOf} from "../events.js";
 import {group, head, jump, lessons, logo} from "../parts.js";
 
 /* Beside the title: a shelf with one book for each subject. */
-const shelf = sets => `<nav class="shelf" aria-label="Subjects">${sets.map(([k, s]) => `<a href="#${k}">${esc(s.short)}</a>`).join("")}</nav>`;
+const shelf = sets => `<nav class="shelf" aria-label="Shelf of subjects">${sets.map(([k, s]) => `<a href="#${k}">${esc(s.short)}</a>`).join("")}</nav>`;
 export function html() {
   const sets = Object.entries(SETS), usedBy = k => EVENTS.filter(e => e.learn.includes(k)).length;
   const own = EVENTS.filter(e => e.own.length).sort((a, b) => a.name.localeCompare(b.name));

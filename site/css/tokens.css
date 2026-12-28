@@ -1,7 +1,7 @@
 @font-face{font-family:Inter;src:url("../fonts/inter.woff2") format("woff2");font-weight:400 800;font-display:swap}
 :root{
   color-scheme:light;
-  --page:#fff; --tint:#fbf8f6; --ink:#17110e; --soft:#675c56; --line:#eee8e4; --edge:#b3a79f;
+  --page:#fff; --tint:#fbf8f6; --ink:#17110e; --soft:#675c56; --faint:#776c66; --line:#eee8e4; --edge:#b3a79f;
   --orange:#ff5a1f; --deep:#c93d05; --button:#d44206; --wash:#fff4ee; --maybe:#ffe1d4; --on-maybe:#7a2503;
   --font:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
   /* Text comes in five sizes. Only titles are larger. */

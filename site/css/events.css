@@ -1,14 +1,16 @@
 /* The list of every event, and the filters above it */
 .filters{display:flex;align-items:center;gap:.4rem;padding-block:.7rem}
-.filters input[type=search]{flex:0 1 14rem;width:auto;min-width:0;height:2.125rem;margin:0;padding-left:2rem;font-size:var(--sm);background:var(--page) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23675c56' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14m5 12 4.5 4.5'/%3E%3C/svg%3E") .6rem center/1rem no-repeat}
-.pick-row{display:flex;align-items:center;gap:.35rem;min-width:0}
+.filters input[type=search]{flex:0 1 11.5rem;width:auto;min-width:0;height:2.125rem;margin:0;padding-left:2rem;font-size:var(--sm);background:var(--page) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23675c56' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14m5 12 4.5 4.5'/%3E%3C/svg%3E") .6rem center/1rem no-repeat}
+.pick-row{flex:none;display:flex;align-items:center;gap:.35rem;min-width:0}
 .pick-row select{width:auto;max-width:9rem;height:2.125rem;margin:0;padding-left:.65rem;font-size:var(--sm);font-weight:500}
 /* A filter in use is filled in, so it can be seen in the row. */
-.pick-row select:has(option:checked:not([value=""])),.toggle:has(:checked){border-color:var(--button);background-color:var(--wash);color:var(--deep)}
-.toggle{position:relative;flex:none;display:flex;align-items:center;height:2.125rem;padding-inline:.65rem;border:1px solid #d9cfc9;border-radius:var(--r);background:var(--page);white-space:nowrap;cursor:pointer}
-.toggle:hover{border-color:var(--ink)}
+.pick-row select:has(option:checked:not([value=""])){border-color:var(--button);background-color:var(--wash);color:var(--deep)}
+.toggle{position:relative;flex:none}
+.toggle span{display:flex;align-items:center;color:var(--ink);font-weight:500;font-size:var(--sm);height:2.125rem;padding-inline:.65rem;border:1px solid #d9cfc9;border-radius:var(--r);background:var(--page);white-space:nowrap}
 .toggle input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.toggle:has(:focus-visible){outline:2px solid var(--deep);outline-offset:2px}
+.toggle input:hover+span{border-color:var(--ink)}
+.toggle input:checked+span{border-color:var(--button);background:var(--wash);color:var(--deep)}
+.toggle input:focus-visible+span{outline:2px solid var(--deep);outline-offset:2px}
 .count{display:flex;align-items:center;gap:.5rem;margin-left:auto;font-size:var(--sm)}
 .count span[role]{color:var(--soft);white-space:nowrap}
 .count .btn{min-height:2.125rem;padding-inline:.65rem}
@@ -64,10 +66,10 @@
 .companies li:target{background:var(--wash);box-shadow:0 0 0 .4rem var(--wash);border-radius:2px}
 .companies .logo{width:2.25rem;height:2.25rem}
 .companies h3{font-weight:600;font-size:var(--md);line-height:1.35;letter-spacing:-.01em}
-.companies h3 a{color:inherit;text-decoration:none}
+.companies h3 a{color:inherit;text-decoration:none;padding-block:.4rem .1rem}
 .companies h3 a:hover{color:var(--deep);text-decoration:underline}
 .companies p{display:flex;flex-wrap:wrap;gap:0 .75rem;font-size:var(--sm);line-height:1.4}
-.companies p a{padding-block:.12rem}
+.companies p a{padding-block:.24rem}
 /* On its own page a company needs no logo beside every line. */
 [data-page=companies] :is(.event-line .logos,.story-card .logo){display:none}
 [data-page=companies] .groups .group{grid-template-columns:2.5rem minmax(0,1fr);padding-top:.5rem}

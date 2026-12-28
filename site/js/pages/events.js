@@ -47,12 +47,12 @@ const monthLinks = all => all.map(g => [monthId(g.month), g.month ? monthName(g.
 const listHtml = (list, all) => list.length
   ? all.filter(g => g.main.length || g.also.length).map(g => group(monthId(g.month), monthName(g.month), g.year, g.main.map(e => eventRow(e, g.month)).join("") + alsoRows(g.also, g.month))).join("")
   : `<div class="empty"><p>No events match these filters.</p><p class="buttons"><button class="btn line" data-clear>Clear them</button><a class="btn line" href="/suggest">Suggest an event</a></p></div>`;
-const countText = list => list.length === EVENTS.length ? `${list.length} events` : `${list.length} of ${EVENTS.length} events`;
+const countText = list => plural(list.length, "event");
 
 const pick = (name, label, list) => `<select id="f-${name}" name="${name}" aria-label="${label}">${options(list, filters[name])}</select>`;
-const toggle = (name, text) => `<label class="toggle"><input id="f-${name}" name="${name}" type="checkbox"${filters[name] ? " checked" : ""}>${text}</label>`;
+const toggle = (name, text) => `<label class="toggle"><input id="f-${name}" name="${name}" type="checkbox"${filters[name] ? " checked" : ""}><span>${text}</span></label>`;
 const filterForm = (list = found()) => `<div class="filters" id="filters">
-    <input id="f-text" name="text" type="search" aria-label="Search the events" placeholder="Event, company or person" autocomplete="off" value="${esc(filters.text)}">
+    <input id="f-text" name="text" type="search" aria-label="Search the events" placeholder="Search events" autocomplete="off" value="${esc(filters.text)}">
     <div class="pick-row">${pick("year", "Your year of study", YEARS.map(([v, t]) => [v, `${t} year`]))}${pick("kind", "Leads to", [["", "Any outcome"], ...Object.entries(leadsTo)])}${pick("type", "Type of event", typesOf(EVENTS))}${pick("who", "Who can apply", [["", "Anyone"], ["open", "Open to all"], ["women", "Women only"]])}${toggle("open", "Open now")}${toggle("story", "Has a story")}</div>
     <p class="count"><span id="count" role="status">${countText(list)}</span><button class="btn line" id="clear" data-clear${list.length === EVENTS.length ? " hidden" : ""}>Clear</button><button class="btn line" data-calendar="" data-name="Add these dates" id="list-calendar" aria-label="Add these dates to your calendar" title="Add these dates to your calendar">${draw("calendar")}</button></p></div>`;
 

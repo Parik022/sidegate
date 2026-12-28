@@ -28,6 +28,7 @@ em{font-style:normal;color:var(--orange)}
 .save:not(.btn){border-color:transparent;background:none;color:var(--soft)}
 .line:not(:disabled):hover,.save:hover{background:var(--wash);color:var(--deep);border-color:var(--deep)}
 .save[aria-pressed=true]{background:var(--wash);color:var(--deep);border-color:var(--deep)}
+.save:not(.btn):is(:hover,[aria-pressed=true]){background:none;border-color:transparent;color:var(--deep)}
 .mark{position:relative;width:1.05rem;height:1.05rem;flex:none}
 .mark svg{position:absolute;inset:0;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;transition:opacity .22s,filter .22s,transform .22s}
 .mark svg+svg{fill:var(--button);stroke:var(--button);opacity:0;filter:blur(5px);transform:scale(.6)}

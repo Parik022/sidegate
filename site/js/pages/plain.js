@@ -19,7 +19,7 @@ const privacy = () => head([], "What we keep and why", "Sidegate works without a
 
 /* Newest first. Only things a visitor would notice. */
 const NEWS = [
-  ["29 December 2026", ["Plan your year: pick your year of study and get the events most worth entering, month by month, with what to learn before each.", "My events: mark what you applied to and how far you got.", "Notifications on your phone without an account, a calendar that keeps itself up to date, and a weekly email.", "Search, a page for each company, and a form to send corrections and stories."]],
+  ["29 December 2026", ["Plan your year: pick your year of study and get the events most worth entering, month by month, with what to learn before each.", "My events: mark what you applied to and how far you got.", "Notifications on your phone without an account, a calendar that keeps itself up to date, and a weekly email.", "Search, a page for each company, and a form to send corrections and stories.", "Smaller, lighter pages that fit a phone, with every company's own logo."]],
   ["28 December 2026", ["47 more events and 23 more stories, including Quantile, QuantStorm and the ISTC trading conclave.", "Accounts with a password, and a page that shows your next reminders."]],
   ["25 December 2026", ["Sidegate opened with 33 events and 31 stories."]],
 ];
