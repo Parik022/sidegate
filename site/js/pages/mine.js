@@ -45,7 +45,7 @@ function body() {
     ${part("How should we tell you?", ways())}`;
 }
 
-export const html = () => `${head([], "My events", "What you saved, what you applied to, and what comes next.", `<p class="kept" id="kept"></p>`)}<div class="content" id="mine">${part("", `<p class="lead">Getting your events…</p>`, "first")}</div>`;
+export const html = () => `${head([], "My events", "What you saved, what you applied to, and what comes next.", {more: `<p class="kept" id="kept"></p>`})}<div class="content" id="mine">${part("", `<p class="lead">Getting your events…</p>`, "first")}</div>`;
 
 const csv = rows => rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(",")).join("\r\n");
 function download() {

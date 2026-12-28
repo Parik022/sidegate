@@ -33,7 +33,7 @@ async function pageFor(request, ev) {
 async function assetFor(request, ev) {
   const kept = await caches.open(ASSETS), have = await kept.match(request); if (have) return have;
   const res = await fetch(request);
-  if (res.ok) ev.waitUntil(kept.put(request, res.clone()).then(() => trim(ASSETS, 80)));
+  if (res.ok) ev.waitUntil(kept.put(request, res.clone()).then(() => trim(ASSETS, 160)));
   return res;
 }
 self.addEventListener("fetch", ev => {

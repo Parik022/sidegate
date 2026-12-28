@@ -1,7 +1,7 @@
 /* Pieces used on several pages. Each one is a function that gives HTML. */
 import {MONTHS, cap, esc, host, items, link, slug} from "./util.js";
 import {inCalendar, monthId, monthName, monthNo, verb} from "./dates.js";
-import {COMPANIES, DATA, MARKS, announced, companiesOf, dateParts, mainMonth, monthsOf, shortName, soonText, storyCount, tags} from "./events.js";
+import {COMPANIES, MARKS, announced, companiesOf, dateParts, mainMonth, monthsOf, shortName, soonText, storyCount, tags} from "./events.js";
 import {stepName, stepOf} from "./store.js";
 
 /* ---------- small drawings ---------- */
@@ -9,7 +9,7 @@ import {stepName, stepOf} from "./store.js";
 const stroke = (d, cls = "") => `<svg class="icon ${cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 export const arrow = (cls = "") => stroke("M19 12H5m7-7-7 7 7 7", `arrow ${cls}`);
 const DRAW = {
-  more: "M5 12h.01M12 12h.01M19 12h.01",
+  more: "M5 12h.01M12 12h.01M19 12h.01", pause: "M8 5v14M16 5v14", play: "M8 5v14l11-7z",
   search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14m5 12 4.5 4.5", calendar: "M4 6h16v14H4zm0 5h16M8 3v4m8-4v4", share: "M12 15V4m-4 4 4-4 4 4M5 12v8h14v-8", bell: "M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zm4 5h4",
   mail: "M3.5 6h17v12.5h-17zm.5.5 8 6.5 8-6.5", plus: "M12 5v14M5 12h14", check: "m5 12.5 4.5 4.5L19 7.5", close: "m6 6 12 12M18 6 6 18", print: "M7 9V4h10v5M7 17H4V9h16v8h-3M7 14h10v6H7z", copy: "M9 9h11v11H9zM5 15H4V4h11v1", phone: "M7 3h10v18H7zm4 15h2",
   list: "M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01", book: "M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zm0 13a3 3 0 0 1 3-3h11", story: "M4 5h16v11H11l-4 4v-4H4z", mine: "M6 4h12v16l-6-4.5L6 20z", plan: "M4 5h16v14H4zm0 5h16M9.5 10v9m5-9v9", flag: "M6 21V4h11l-2 4 2 4H6", job: "M4 8h16v11H4zm5 0V5h6v3M4 13h16", talk: "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M3 20c0-3.6 2.4-6 6-6s6 2.4 6 6M16 5h5v5h-2l-2 2v-2h-1z",
@@ -26,9 +26,8 @@ const ICONS = {
 ICONS.Video = ICONS.Course; ICONS.PDF = ICONS["Write-up"];
 const kindOf = url => /discord/.test(url) ? "Chat" : /^https:\/\/(www\.)?github\.com/.test(url) ? "Code" : /youtu/.test(url) ? "Video" : /\.pdf$/i.test(url) ? "PDF" : /medium\.com|dev\.to|\/blog|geeksforgeeks|linkedin\.com/.test(url) ? "Write-up" : "Page";
 
-/* A company's logo where a free one exists (simple-icons), or its initials. */
-export const logo = (name, cls = "") => { const c = COMPANIES[name];
-  return `<span class="logo${c.wide ? " wide" : ""}${cls && ` ${cls}`}" aria-hidden="true">${c.logo ? `<svg viewBox="0 0 24 24"><use href="${DATA.logos}#${c.id}"/></svg>` : `<b${c.short.length > 2 ? ' class="tiny"' : ""}>${esc(c.short)}</b>`}</span>`; };
+/* A company's own logo. Its name is always written nearby, so the picture needs no words. */
+export const logo = (name, cls = "") => `<img class="logo${cls && ` ${cls}`}" src="${COMPANIES[name].logo}" alt="" width="32" height="32" loading="lazy" decoding="async">`;
 export const logos = e => `<span class="logos">${companiesOf(e).slice(0, 3).map(c => logo(c)).join("")}</span>`;
 /* A company with one event leads straight to that event. */
 export const companyLink = name => { const c = COMPANIES[name]; return `/${c.events.length > 1 ? `companies/${c.id}` : c.events[0]}`; };
@@ -42,13 +41,15 @@ export const saveButton = (e, cls = "") => { const step = stepOf(e.id);
 
 /* ---------- page furniture ---------- */
 
-/* trail: the pages above this one, [[address, text], …]. */
-export const backBar = trail => `<div class="backbar"><div class="wrap">
-    <a class="back" href="${trail.length ? trail.at(-1)[0] : "/"}">${arrow()}Back</a>
-    ${trail.length ? `<nav class="trail" aria-label="You are here"><ol>${trail.map(([to, text]) => `<li><a href="${to}">${esc(text)}</a></li>`).join("")}</ol></nav>` : ""}</div></div>`;
-/* title may hold one <em>. side goes to the right of the title. */
-export const head = (trail, title, under, extra = "", side = "", cls = "") => `${backBar(trail)}
-  <header class="head ${cls}"><div class="wrap"><div><h1>${title}</h1>${under ? `<p class="lead">${esc(under)}</p>` : ""}${extra}</div>${side}</div></header>`;
+/* The way back. trail: the pages above this one, [[address, text], …]. */
+export const way = trail => `<div class="way"><a class="back" href="${trail.length ? trail.at(-1)[0] : "/"}">${arrow()}<span>Back</span></a>${
+  trail.length ? `<nav class="trail" aria-label="You are here"><ol>${trail.map(([to, text]) => `<li><a href="${to}">${esc(text)}</a></li>`).join("")}</ol></nav>` : ""}</div>`;
+/* The top of a page. title may hold one <em>. mark stands before it (a logo), by right under it, side at the right edge, and more below everything. */
+export const head = (trail, title, under = "", {mark = "", by = "", side = "", more = ""} = {}) => `<header class="head${trail.length ? "" : " top"}"><div class="wrap">${way(trail)}
+    <div class="name">${mark}<div><h1>${title}</h1>${by}</div>${side}</div>${under ? `<p class="lead">${esc(under)}</p>` : ""}${more}</div></header>`;
+/* Places on a long page, in a row that stays at the top. list: [[id, name, how many], …] */
+export const jumpLinks = list => list.map(([id, name, n]) => `<a href="#${id}"${n === 0 ? ' class="none"' : ""}>${name}${n ? ` <small>${n}</small>` : ""}</a>`).join("");
+export const jump = (label, list) => `<nav class="jump" aria-label="${label}"><div class="wrap" id="jump">${jumpLinks(list)}</div></nav>`;
 export const part = (title, body, cls = "", id = "") => `<section class="part ${cls}"${id ? ` id="${id}"` : ""}><div class="wrap">${title ? `<h2>${title}</h2>` : ""}${body}</div></section>`;
 /* A heading that stays beside its list while you scroll. */
 export const group = (id, title, under, body) => `<section class="group"${id ? ` id="${id}"` : ""}><h2>${title}${under ? ` <span>${under}</span>` : ""}</h2><div>${body}</div></section>`;
@@ -70,7 +71,7 @@ export function tearOff(e, cls = "") {
     const what = !cls ? "" : a.what === "opens" || a.what === "closes" ? `${verb(a.what)} ` : a.on && !a.noEnd ? "Until " : "Starts ";     // only the big one has room for it
     return tear(what + MONTHS[a.iso.slice(5, 7) - 1].slice(0, 3), +a.iso.slice(8), cls);
   }
-  return month ? tear(e.unsure ? "Last ran" : "Expected", MONTHS[month - 1].slice(0, 3), `${cls} guess`) : tear("Open", 365, cls);
+  return month ? tear(e.unsure ? cls ? "Last ran" : "Last" : cls ? "Expected" : "Likely", MONTHS[month - 1].slice(0, 3), `${cls} guess`) : tear("Open", 365, cls);
 }
 /* The twelve months, with the ones an event falls in filled in. */
 export function monthStrip(e) {
@@ -85,7 +86,7 @@ export function monthStrip(e) {
 function eventLine(e, {under = e.lead, button = true} = {}) {
   const a = announced(e), [text] = dateParts(e);
   return `<li class="event-line">${tearOff(e)}<div><h3><a href="/${e.id}">${esc(e.name)}</a></h3><p>${esc(under)}</p>
-    <p class="when${a ? " sure" : ""}">${esc(a ? soonText(a) : text)}</p></div>${logos(e)}${button ? saveButton(e) : ""}</li>`;
+    <p${a ? ' class="sure"' : ""}>${esc(a ? soonText(a) : text)}</p></div>${logos(e)}${button ? saveButton(e) : ""}</li>`;
 }
 export const eventLines = (list, more) => `<ul class="event-lines">${list.map(e => eventLine(e, more)).join("")}</ul>`;
 
@@ -97,7 +98,7 @@ export const eventTabs = (e, here) => `<nav class="tabs" aria-label="${esc(e.nam
 /* The way someone got through, as stops on a line. */
 export const route = p => `<ol class="route">${p.route.map((stop, i) => `<li${i === p.route.length - 1 ? ' class="goal"' : ""}>${esc(stop)}</li>`).join("")}</ol>`;
 const storyCard = (p, showEvent = true) => `<article class="story-card"><div class="story-top">${storyTear(p)}<div><h3><a href="/${p.id}">${esc(shortName(p))}</a></h3>
-  ${showEvent ? `<p class="from">${esc(p.event.name)}</p>` : `<p class="from">${esc(p.result)}</p>`}</div></div>${route(p)}<p class="hook">${esc(p.hook)}</p></article>`;
+  ${showEvent ? `<p class="from">${esc(p.event.name)}</p>` : `<p class="from">${esc(p.result)}</p>`}</div>${showEvent && companiesOf(p.event)[0] ? logo(companiesOf(p.event)[0]) : ""}</div>${route(p)}<p class="hook">${esc(p.hook)}</p></article>`;
 export const storyCards = (list, showEvent) => `<div class="story-cards">${list.map(p => storyCard(p, showEvent)).join("")}</div>`;
 
 /* ---------- reading ---------- */

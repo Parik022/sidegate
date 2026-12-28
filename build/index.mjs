@@ -32,9 +32,7 @@ const font = files.find(([path]) => path.endsWith(".woff2"))[0];
 /* A script and everything it needs, so that the browser can ask for all of it at once. */
 const needs = path => { const all = new Set([path]); for (const p of all) for (const i of files.find(([f]) => f === p)[1].imports) if (i.kind === "import-statement") all.add(i.path.replace("public", "")); return [...all]; };
 
-/* All logos in one file. A page shows one with <use href="…#google">. */
-const logos = Object.values(everything.companies).filter(c => c.logo).map(c => readFileSync(at(`site/logos/${c.logo}.svg`), "utf8").replace(/<svg[^>]*viewBox="([^"]+)"[^>]*>/, `<symbol id="${c.id}" viewBox="$1">`).replace("</svg>", "</symbol>").trim());
-everything.logos = light.logos = named("logos", `<svg xmlns="http://www.w3.org/2000/svg">${logos.join("")}</svg>\n`, "svg");
+for (const c of Object.values(everything.companies)) { const [name, end] = c.logo.split("."); c.logo = named(`logo-${name}`, readFileSync(at(`site/logos/${c.logo}`)), end); }
 everything.site = light.site = new URL(SITE).host;
 const data = named("data", `globalThis.DATA=${JSON.stringify(light)};`, "js");
 writeFileSync(at("lib/events.js"), `/* Made by npm run build, from data/events */\nexport default [\n${forServer.map(e => JSON.stringify(e)).join(",\n")}\n];\n`);

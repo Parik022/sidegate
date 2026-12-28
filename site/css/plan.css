@@ -1,42 +1,39 @@
 /* The year on one sheet, like a wall planner */
 .on-paper{display:none}
-.planner{position:relative;border:1px solid var(--edge-warm);border-radius:8px;background:var(--page);box-shadow:var(--lift)}
-.planner header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 2rem;padding:1.6rem 1.6rem .85rem;border-radius:7px 7px 0 0;background:radial-gradient(circle at 50% .55rem,#fff 0,#fff .2rem,transparent .22rem) center top/2.4rem 1.1rem repeat-x var(--button);color:#fff}
-.planner header h2{margin:0;font-weight:800;font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.035em;line-height:1.15}
-.planner header p{font-weight:500}
+.planner{position:relative;border:1px solid var(--edge-warm);border-radius:10px;background:var(--page);box-shadow:var(--lift)}
+.planner header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 1.5rem;padding:1.05rem 1rem .5rem;border-radius:9px 9px 0 0;background:radial-gradient(circle at 50% .4rem,#fff 0,#fff .14rem,transparent .16rem) center top/1.7rem .8rem repeat-x var(--button);color:#fff}
+.planner header h2{margin:0;font-weight:600;font-size:1.125rem;letter-spacing:-.02em;line-height:1.3}
+.planner header p{font-size:var(--sm)}
 .planner>ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.planner>ol>li{display:flex;flex-direction:column;min-height:11rem;padding:1.1rem 1.1rem 1rem;border:solid var(--line);border-width:0 1px 1px 0}
+.planner>ol>li{display:flex;flex-direction:column;min-height:7rem;padding:.7rem .75rem .65rem;border:solid var(--line);border-width:0 1px 1px 0}
 .planner>ol>li:nth-child(4n){border-right:0}
 .planner>ol>li:nth-last-child(-n+4){border-bottom:0}
-.planner h3{font-weight:700;font-size:1.15rem;letter-spacing:-.02em;margin-bottom:.4rem}
-.planner h3 span{color:var(--soft);font-weight:500}
-.planner .now h3::after{content:"This month";margin-left:.6rem;padding:.12rem .5rem;border-radius:3px;background:var(--wash);color:var(--deep);font-weight:600;font-size:.85rem;letter-spacing:0;vertical-align:.08em;white-space:nowrap}
-.planner ul a{display:flex;gap:.75rem;align-items:start;padding-block:.42rem;color:var(--ink);line-height:1.3;text-decoration:none}
-.planner ul b{flex:none;display:grid;place-items:center;width:2rem;height:2rem;margin-top:.1rem;border-radius:4px;font-weight:700;font-size:.95rem}
+.planner h3{font-weight:600;font-size:var(--md);letter-spacing:-.01em;margin-bottom:.15rem}
+.planner h3 span{color:var(--soft);font-weight:400}
+.planner .now h3::after{content:"This month";margin-left:.45rem;padding:.1rem .35rem;border-radius:4px;background:var(--wash);color:var(--deep);font-weight:500;font-size:var(--xs);letter-spacing:0;white-space:nowrap}
+.planner ul a{display:flex;gap:.55rem;align-items:start;padding-block:.24rem;color:var(--ink);font-size:var(--sm);line-height:1.35;text-decoration:none}
+.planner ul b{flex:none;display:grid;place-items:center;width:1.6rem;height:1.6rem;margin-top:.1rem;border-radius:5px;font-weight:600;font-size:var(--xs)}
 .planner .on{background:var(--button);color:#fff}
 .planner .maybe{background:var(--maybe);color:var(--on-maybe)}
-.planner b.word{font-size:.72rem;letter-spacing:-.02em}
-.planner .name{font-weight:600}
+.planner b.word{font-size:.6875rem;font-weight:500;letter-spacing:-.03em}
+.planner .name{display:inline;margin:0;font-weight:500}
 .planner .name span{white-space:nowrap}
 .planner a:hover .name{color:var(--deep);text-decoration:underline;text-underline-offset:.2em}
-.planner small{display:block;color:var(--soft);font-size:.9rem}
-.planner ul .icon{width:1.05rem;height:1.05rem;margin-left:.4rem;color:var(--deep);vertical-align:-.16em}
-.planner .free{color:var(--soft)}
-.planner .rest a{display:inline-flex;align-items:center;min-height:2rem;margin-left:2.75rem;font-size:.95rem;font-weight:500}
-.learn{margin-top:auto;padding-top:.75rem;color:var(--soft);font-size:.95rem;line-height:1.45}
-.learn b{display:block;color:var(--ink);font-weight:600}
-.learn a{font-weight:500}
+.planner small{display:block;color:var(--soft);font-size:var(--xs)}
+.planner ul .icon{width:.85rem;height:.85rem;margin-left:.3rem;color:var(--deep);vertical-align:-.12em}
+.planner .free{color:var(--soft);font-size:var(--sm)}
+.planner .rest a{display:inline-flex;align-items:center;min-height:1.6rem;margin-left:2.15rem;font-size:var(--xs)}
+.learn{margin-top:auto;padding-top:.35rem;color:var(--soft);font-size:var(--xs);line-height:1.45}
+.learn b{color:var(--ink);font-weight:500}
 
-.plan-head .wrap{grid-template-columns:minmax(0,1fr);padding-block:1.75rem 2.25rem}
-.plan-head .lead{max-width:none}
-.wishes{display:flex;flex-wrap:wrap;gap:1.1rem 2.5rem;padding-block:1.6rem 1.35rem}
-.plan-do{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;padding-bottom:1.25rem}
-.plan-do p{margin-right:auto;font-size:1.05rem;color:var(--soft)}
-.plan-do p b{color:var(--ink);font-weight:700}
-.legend .icon{width:1.1rem;height:1.1rem;margin-right:.4rem;color:var(--deep);vertical-align:-.2em}
-.legend{display:flex;flex-wrap:wrap;gap:.3rem 1.5rem;margin-top:1.1rem;color:var(--soft);font-size:.95rem}
-.learning li{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:.2rem 1.5rem;padding-block:1.1rem;border-bottom:1px solid var(--line)}
-.learning li:first-child{padding-top:0}
-.learning b{font-weight:600;color:var(--deep)}
-.learning h3{font-weight:700;font-size:1.15rem;letter-spacing:-.015em}
-.learning p{color:var(--soft)}
+.wishes{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;padding-block:.9rem .8rem}
+.plan-do{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;padding-bottom:.8rem}
+.plan-do p{margin-right:auto;color:var(--soft)}
+.plan-do p b{color:var(--ink);font-weight:600}
+.legend .icon{width:.95rem;height:.95rem;margin-right:.3rem;color:var(--deep);vertical-align:-.2em}
+.legend{display:flex;flex-wrap:wrap;gap:.15rem 1rem;margin-top:.7rem;color:var(--soft);font-size:var(--xs)}
+.learning{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr));gap:0 2rem}
+.learning li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.1rem .9rem;padding-block:.55rem;border-bottom:1px solid var(--line)}
+.learning b{font-weight:500;font-size:var(--sm);color:var(--deep)}
+.learning h3{font-weight:500;font-size:var(--md)}
+.learning p{color:var(--soft);font-size:var(--sm);line-height:1.45}

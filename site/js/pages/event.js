@@ -6,7 +6,8 @@ import {advice, companyLink, draw, eventLines, eventTabs, eventTrail, facts, gro
 import {STEPS, my, setStep, stepOf} from "../store.js";
 import {pushIsOn} from "../push.js";
 
-const by = e => `<p class="by">${companiesOf(e).slice(0, 3).map((c, i) => `${!i && !e.by.length ? "<span>Backed by</span>" : ""}<a href="${COMPANIES[c].events.length > 1 ? companyLink(c) : `/companies#${COMPANIES[c].id}`}">${logo(c)}${esc(c)}</a>`).join("")}</p>`;
+const by = e => `<p class="by">${e.by.length ? "By" : "Backed by"} ${companiesOf(e).map(c => `<a href="${COMPANIES[c].events.length > 1 ? companyLink(c) : `/companies#${COMPANIES[c].id}`}">${esc(c)}</a>`).join(", ")}</p>`;
+const mark = e => `<span class="logos">${companiesOf(e).slice(0, 2).map(c => logo(c, "big")).join("")}</span>`;
 
 /* The dates as a line from top to bottom, with today on it. */
 function dateLine(e) {
@@ -28,9 +29,9 @@ const goButton = (e, cls, short) => e.official ? link(e.official, short ? "Offic
 function details(e) {
   const src = [...new Map(e.sources.filter(u => u !== e.check?.url).map(u => [host(u), u]))].map(([h, u]) => link(u, h)).join(", ");
   const who = [e.who, e.group && `For ${e.group}`, e.women && !/wom[ae]n/i.test(e.who) && "Women only", e.colleges && !/college/i.test(e.who) && "Selected colleges only"].filter(Boolean).join(". ");
-  return `${head(eventTrail(e), esc(e.name), e.about || tags(e),
+  return `${head(eventTrail(e), esc(e.name), e.about || tags(e), {mark: mark(e), by: by(e), side: tearOff(e, "big-tear"), more:
       `<div class="buttons">${goButton(e, "big")}${saveButton(e, "btn big line")}<button class="btn big line" data-calendar="" data-id="${e.id}">${draw("calendar")}Calendar</button><button class="btn big line" data-share="${e.id}">${draw("share")}Share</button></div>
-       <div id="where"></div>`, tearOff(e, "big-tear"), "event-head").replace("<h1>", `${by(e)}<h1>`)}
+       <div id="where"></div>`})}
     ${eventTabs(e, "")}
     <div class="content">
     <section class="part first"><div class="wrap two">
@@ -55,7 +56,7 @@ function drawWhere(id) {
     <p class="meta">${step === "in" ? `Well done. <a href="/suggest?about=story&event=${id}">Tell the next person how you did it</a>.` : step === "out" ? `It happens to nearly everyone. <a href="/${id}-resources">Get ready for next time</a>.` : told ? "We'll tell you when something happens." : `<a href="/my-events#ways">Get told before it closes</a>, on this phone or by email.`}</p>`;
 }
 
-const storiesPage = e => `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${esc(e.name)} <em>stories</em>`, "From people who won, placed high or got in.", "", tearOff(e, "big-tear"))}${eventTabs(e, "-stories")}
+const storiesPage = e => `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${esc(e.name)} <em>stories</em>`, "From people who won, placed high or got in.", {mark: mark(e)})}${eventTabs(e, "-stories")}
   <div class="content">${e.people.length ? part("How they did it", storyCards(e.people, false), "first") : ""}
   ${e.more.length ? part(e.people.length ? "More write-ups" : "Write-ups", lessons(e.more.map(([r, y, u]) => [cap(r) + (y ? `, ${y}` : ""), u, "", "Write-up"]))) : ""}
   ${part("Did you take part?", `<p class="lead">The next person would love to know how it went, win or not. A few lines are enough.</p><p class="buttons"><a class="btn line" href="/suggest?about=story&event=${e.id}">Share your story</a></p>`, "tint")}</div>`;
@@ -63,7 +64,7 @@ const storiesPage = e => `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${es
 function resourcesPage(e) {
   const written = e.people.map(p => [`${shortName(p)}'s story`, p.story, p.result, "Write-up"]);
   const own = [...e.own, ...written.filter(w => !e.own.some(o => o[1] === w[1]))];
-  return `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${esc(e.name)} <em>resources</em>`, "What to use to prepare, starting with things made for this event.", "", tearOff(e, "big-tear"))}${eventTabs(e, "-resources")}
+  return `${head([...eventTrail(e), [`/${e.id}`, e.name]], `${esc(e.name)} <em>resources</em>`, "What to use to prepare, starting with things made for this event.", {mark: mark(e)})}${eventTabs(e, "-resources")}
     <div class="content wrap groups">${own.length ? group("", "Made for this event", "Past questions, code and stories.", lessons(own)) : ""}
     ${e.learn.map(k => group(k, esc(SETS[k].title), esc(SETS[k].about), lessons(SETS[k].links.filter(r => !e.own.some(o => o[1] === r[1]))))).join("")}</div>`;
 }

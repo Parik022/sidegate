@@ -33,9 +33,9 @@ const tear = (top, big, sure = true) => box({position: "relative", width: 330, h
     text({height: 92, alignItems: "center", justifyContent: "center", background: sure ? BUTTON : MAYBE, color: sure ? "#fff" : "#7a2503", fontSize: 40, fontWeight: 700}, top),
     text({flexGrow: 1, alignItems: "center", justifyContent: "center", color: INK, fontWeight: 800, fontSize: big.length > 6 ? 72 : big.length > 3 ? 96 : big.length > 2 ? 132 : 190, letterSpacing: "-0.05em"}, big)));
 
-const logo = (name, size = 64) => { const c = COMPANIES[name];
-  return box({width: size, height: size, borderRadius: 12, border: `2px solid ${EDGE}`, background: "#fff", alignItems: "center", justifyContent: "center"},
-    c.logo ? svg("0 0 24 24", `<g fill="${INK}">${readFileSync(new URL(`../site/logos/${c.logo}.svg`, import.meta.url), "utf8").match(/<path.*\/>/)[0]}</g>`, size * (c.wide ? .78 : .56), size * (c.wide ? .78 : .56)) : text({fontWeight: 800, fontSize: size * (c.short.length > 2 ? .3 : .4), color: INK, letterSpacing: "-0.03em"}, c.short)); };
+const logo = (name, size = 64) => { const {logo: path} = COMPANIES[name], kind = path.endsWith(".svg") ? "svg+xml" : "png";
+  return box({width: size, height: size, borderRadius: size / 6, border: `2px solid ${EDGE}`, background: "#fff", overflow: "hidden"},
+    {type: "img", props: {width: size - 4, height: size - 4, src: `data:image/${kind};base64,${readFileSync(new URL(`../public${path}`, import.meta.url)).toString("base64")}`}}); };
 
 const sized = words => words.length > 46 ? 56 : words.length > 30 ? 66 : words.length > 18 ? 80 : 94;
 const frame = (left, right, room = right ? 660 : 1000) => box({width: 1200, height: 630, background: "#fff", fontFamily: "Inter", color: INK, position: "relative"},

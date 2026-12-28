@@ -33,7 +33,7 @@ const about = () => head([], "A side gate into <em>big companies</em>", "Most co
   ["Say something", `<p><a href="/suggest">Suggest an event, correct a date or send your story</a>.</p>`],
 ]);
 
-const offline = () => `${head([], "You're offline", "This page isn't kept on your device yet. Pages you have opened before still work, and so do your saved events.", `<div class="buttons"><a class="btn big" href="/my-events">My events</a><a class="btn big line" href="/">Front page</a></div>`)}<div class="content"></div>`;
-const lost = () => `${head([], "Page not found", "The address may be mistyped, or the page may have moved.", `<div class="buttons"><a class="btn big" href="/events">See all events</a><button class="btn big line" data-search>Search</button></div>`, tear("Page", 404, "big-tear"))}<div class="content"></div>`;
+const offline = () => `${head([], "You're offline", "This page isn't kept on your device yet. Pages you have opened before still work, and so do your saved events.", {more: `<div class="buttons"><a class="btn big" href="/my-events">My events</a><a class="btn big line" href="/">Front page</a></div>`})}<div class="content"></div>`;
+const lost = () => `${head([], "Page not found", "The address may be mistyped, or the page may have moved.", {more: `<div class="buttons"><a class="btn big" href="/events">See all events</a><button class="btn big line" data-search>Search</button></div>`, side: tear("Page", 404, "big-tear")})}<div class="content"></div>`;
 
 export const html = page => ({privacy, about, offline, lost})[page.name]();

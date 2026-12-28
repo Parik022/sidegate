@@ -3,7 +3,7 @@ import {$, clear, esc, read, write} from "../util.js";
 import {day, daysTo} from "../dates.js";
 import {EVENTS, soonest} from "../events.js";
 import {NO_ANSWER, ask, pack, setSignedIn} from "../account.js";
-import {GATE, backBar} from "../parts.js";
+import {GATE, way} from "../parts.js";
 import {my} from "../store.js";
 
 let PAGE = "";
@@ -99,7 +99,7 @@ const drawAuth = () => { $("auth").innerHTML = form(); };
 
 export function html(page) {
   PAGE = page.name;
-  return `${backBar([])}<div class="content auth"><div class="wrap"><section class="auth-form" id="auth" aria-live="polite">${form()}</section>${sampleLetter()}</div></div>`;
+  return `<div class="content auth"><div class="wrap"><section class="auth-form">${way([])}<div id="auth" aria-live="polite">${form()}</div></section>${sampleLetter()}</div></div>`;
 }
 /* The account has been loaded, or turned out not to exist any more. */
 export const changed = by => { if (by === "account") drawAuth(); };

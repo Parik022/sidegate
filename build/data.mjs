@@ -1,6 +1,6 @@
 /* Reads everything in data/ and checks it. Stops with a clear message if an event has a mistake.
    CONTRIBUTING.md explains what goes in an event file. */
-import {readFileSync, readdirSync} from "node:fs";
+import {existsSync, readFileSync, readdirSync} from "node:fs";
 import assert from "node:assert/strict";
 import {slug} from "../site/js/util.js";
 
@@ -53,8 +53,9 @@ const ids = events.flatMap(e => [e.id, ...e.people.map(p => p.id)]), twice = ids
 assert(!twice.length, `two pages share an address: ${twice}`);
 
 /* Each company gets the events it runs, then the ones it pays for. */
-for (const [name, c] of Object.entries(companies)) {
-  c.id = slug(name); c.short ||= "";
+for (const [name, logo] of Object.entries(companies)) {
+  const c = companies[name] = {id: slug(name), logo};
+  assert(existsSync(new URL(`../site/logos/${logo}`, import.meta.url)), `companies.json: no picture site/logos/${logo}`);
   c.events = [...events.filter(e => e.by.includes(name)), ...events.filter(e => e.backed.includes(name))].map(e => e.id);
   assert(c.events.length, `companies.json: nothing here is by ${name}`);
 }

@@ -40,7 +40,7 @@ export function html(page) {
   if (page.id) wish = {...ANY, year: yearOf(page.id)};
   const name = YEARS.find(y => y[0] === wish.year);
   return `${head([], wish.year ? `${name[1]} year, <em>month by month</em>` : "Plan your next <em>twelve months</em>",
-      "Pick your year and what you like. You get the few events most worth entering each month, and what to learn before them.", "", "", "plan-head")}
+      "Pick your year and what you like. You get the few events most worth entering each month, and what to learn before them.")}
     <div class="content wrap plan"><div id="plan-wishes">${choices()}</div><div id="plan" class="groups">${body()}</div></div>`;
 }
 

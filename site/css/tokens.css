@@ -1,15 +1,19 @@
 @font-face{font-family:Inter;src:url("../fonts/inter.woff2") format("woff2");font-weight:400 800;font-display:swap}
 :root{
   color-scheme:light;
-  --page:#fff; --tint:#f8f6f4; --ink:#120d0b; --soft:#5c524d; --line:#e8e2df; --edge:#a89d97;
-  --orange:#ff5a1f; --deep:#c93d05; --button:#d44206; --wash:#fff1eb; --maybe:#ffd9c9; --on-maybe:#7a2503;
+  --page:#fff; --tint:#fbf8f6; --ink:#17110e; --soft:#675c56; --line:#eee8e4; --edge:#b3a79f;
+  --orange:#ff5a1f; --deep:#c93d05; --button:#d44206; --wash:#fff4ee; --maybe:#ffe1d4; --on-maybe:#7a2503;
   --font:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --gap:1.25rem;
-  /* Paper: the month cards, torn-off pages, the year plan and side panels share this edge and shadow. */
-  --edge-warm:#f0cdbd; --lift:0 18px 45px rgb(150 60 20/.13); --rest:0 10px 30px rgb(150 60 20/.07);
+  /* Text comes in five sizes. Only titles are larger. */
+  --xs:.7813rem; --sm:.8438rem; --md:.9063rem; --lg:1rem; --h2:1.1875rem;
+  --gap:.875rem; --r:7px; --tall:2.25rem;
+  --edge-warm:#f3d8cb; --lift:0 12px 30px rgb(150 60 20/.12); --rest:0 1px 3px rgb(150 60 20/.07);
   --ease:cubic-bezier(.2,.8,.2,1);
-  /* A sheet of calendar days, and an eased fade for it. */
-  --days:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='448' height='256'%3E%3Cdefs%3E%3Cpattern id='d' width='64' height='64' patternUnits='userSpaceOnUse'%3E%3Crect x='4.5' y='4.5' width='55' height='55' rx='4' fill='none' stroke='%23ff5a1f' stroke-width='1.3'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='448' height='256' fill='url(%23d)'/%3E%3Cg fill='%23ff5a1f' fill-opacity='.22'%3E%3Crect x='132' y='4' width='56' height='56' rx='4'/%3E%3Crect x='324' y='68' width='56' height='56' rx='4'/%3E%3Crect x='68' y='132' width='56' height='56' rx='4'/%3E%3Crect x='388' y='196' width='56' height='56' rx='4'/%3E%3C/g%3E%3C/svg%3E");
+  /* Planner paper: a fine grid of dots. A few are filled in, like days with something on. */
+  --dots:radial-gradient(circle,rgb(201 61 5/.34) .8px,transparent 1.2px) 0 0/14px 14px;
+  --lit:radial-gradient(circle,var(--orange) 0 2.4px,transparent 3px);
+  /* A sheet of calendar days, for the front page, and an eased fade for it. */
+  --days:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='336' height='192'%3E%3Cdefs%3E%3Cpattern id='d' width='48' height='48' patternUnits='userSpaceOnUse'%3E%3Crect x='3.5' y='3.5' width='41' height='41' rx='4' fill='none' stroke='%23ff5a1f' stroke-width='1'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='336' height='192' fill='url(%23d)'/%3E%3C/svg%3E");
   --fade:rgb(0 0 0/.75) 0,rgb(0 0 0/.66) 22%,rgb(0 0 0/.44) 44%,rgb(0 0 0/.2) 66%,rgb(0 0 0/.05) 86%,transparent 100%;
   /* The bar at the bottom of a phone, and the room under it on newer ones. */
   --under:0px;

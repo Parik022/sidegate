@@ -7,9 +7,9 @@ import {ANY, legend, planFor, planTitle, sheet} from "../planner.js";
 import {drawWays, ways} from "../reminders.js";
 import {my, setYear} from "../store.js";
 
-/* The names people look for first. The rest are one press away. */
-const WALL = ["Google", "Amazon", "Microsoft", "Apple", "NVIDIA", "Goldman Sachs", "Jane Street", "JPMorgan", "Uber", "Adobe", "Samsung", "Texas Instruments", "Honda", "Flipkart", "Qualcomm", "Walmart", "D. E. Shaw"];
 const CAN_LEAD = [["bny-code-divas", "₹22 lakh", "a year, for women in final year"], ["outreachy", "$7,000", "for three months of open source work"], ["razorpay-ai-buildathon", "₹75,000", "a month, as an AI intern in Bengaluru"]];
+/* Days behind the title that fill in, one after another: [columns from the right, rows from the top]. */
+const FILLS = `<div class="fills" aria-hidden="true">${[[9, 1], [6, 8], [10, 4], [8, 6], [11, 2], [7, 10]].map(([x, y], i) => `<i style="right:${x * 48 + 3.5}px;top:${y * 48 + 3.5}px;animation-delay:${i * 2}s"></i>`).join("")}</div>`;
 /* Three stories from three kinds of event. */
 const STARTS = ["story-prathamesh-parit", "story-tarun-singh", "story-archita-saha"];
 
@@ -25,8 +25,9 @@ const QUESTIONS = [
 const myPlan = year => sheet(planFor({...ANY, year}, 2), planTitle(year), {learn: false});
 
 export function html() {
-  const soon = soonest().filter(x => daysTo(x.a.iso) <= 75).slice(0, 8).map(x => x.e), count = Object.keys(COMPANIES).length;
-  return `<header class="hero"><div class="wrap">
+  const soon = soonest().filter(x => daysTo(x.a.iso) <= 75).slice(0, 8).map(x => x.e);
+  const names = Object.keys(COMPANIES), belt = (more = "") => `<ul${more}>${names.map(c => `<li><a href="${companyLink(c)}"${more ? ' tabindex="-1"' : ""}>${logo(c)}${esc(c)}</a></li>`).join("")}</ul>`;
+  return `<header class="hero"><div class="wrap">${FILLS}
       <div><h1>Off-campus routes into <em>big companies</em></h1>
         <p class="sub">Hackathons, contests and programs you can enter without a campus drive.</p>
         <nav class="pick-year" aria-labelledby="pick"><p id="pick">Which year are you in? Get your next twelve months.</p>
@@ -35,7 +36,7 @@ export function html() {
       ${deck()}
     </div></header>
     <div class="content">
-    <section class="wall"><div class="wrap"><ul aria-label="Some of the companies">${WALL.map(c => `<li><a href="${companyLink(c)}">${logo(c)}${esc(c)}</a></li>`).join("")}<li><a class="all" href="/companies">and ${count - WALL.length} more</a></li></ul></div></section>
+    <section class="strip-of" id="strip" aria-label="The companies"><div class="belt">${belt()}${belt(' aria-hidden="true"')}</div><button class="hold" id="hold" aria-pressed="false" aria-label="Stop the moving row">${draw("pause")}${draw("play")}</button></section>
     ${part("Open now and closing next", `${eventLines(soon)}<p class="buttons"><a class="btn line" href="/events">See all ${EVENTS.length} events</a><button class="btn line" data-calendar="" data-name="Add every date">${draw("calendar")}Add these dates to your calendar</button></p>`, "soon")}
     ${part("Your year on one page", `<p class="lead">What is worth entering in each month, picked by what it can lead to and by the stories we found. The full plan also says what to learn first.</p>
       <form class="plan-year" id="home-year">${chips("home-year", "Your year of study", YEARS.slice(1).map(([v, t]) => [v, t]), "2")}</form><div id="home-plan">${myPlan("2")}</div>${legend()}
@@ -51,6 +52,7 @@ export function html() {
 
 export function start() {
   startDeck(); drawWays();
+  $("hold").onclick = () => $("hold").setAttribute("aria-pressed", $("strip").classList.toggle("held"));
   const show = year => { $("home-plan").innerHTML = myPlan(year); $("to-plan").href = `/${YEAR_PAGES[year]}`; };
   if (my.year && my.year !== "2") { document.querySelector(`#home-year-${my.year}`).checked = true; show(my.year); }
   $("home-year").addEventListener("change", ev => { setYear(ev.target.value); show(ev.target.value); });
